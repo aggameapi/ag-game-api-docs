@@ -1,0 +1,19 @@
+# Changelog
+
+All material public-content changes are recorded here. Dates use the Asia/Shanghai project timezone.
+
+## [1.0.0] - 2026-08-10
+
+### Added
+
+- Independent `ag-game-api-docs` public Git repository foundation.
+- English primary README and Chinese mirror with the official `https://aggameapi.com/` website.
+- Public guides for the V5.0.0 API surface, wallet models, integration workflow, reliability and reconciliation, integration acceptance, and frequently asked questions.
+- Security, contribution, governance, validation, and publication boundaries.
+- Bilingual AG company positioning built around `10 Years. 1 API. 1,200+ Games. More Control.`
+- Business overview covering the unified game API, wallet solutions, flexible RTP configuration, records, delivery workflow, and platform value.
+- Exact 35-country and region coverage list with global low-latency access and regional project planning.
+- Customer-facing copy refinement centered on onboarding, delivery, testing, and platform value.
+- Canonical 11-provider directory covering PGSoft, Pragmatic, Evoplay, CP Games, WG Games, JILI, TADA, JDB, FC, BG, and HSD, with README and API navigation.
+- Structured JSON and generated Markdown mapping of 1,194 named games across all 11 providers.
+- Completed the GitHub-ready company, business, API, provider, and full game-catalog content set.

@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+.artifacts/
+.idea/
+.vscode/
+
+# Workspace-local files.
+/.agents/
+/AGENTS.md
+/PROJECT.md
+/catalog-info.yaml
+/docs/decisions/

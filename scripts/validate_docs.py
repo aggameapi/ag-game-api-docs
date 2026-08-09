@@ -1,0 +1,361 @@
+#!/usr/bin/env python3
+"""Validate the public Markdown guide without third-party dependencies."""
+
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+OFFICIAL_SITE = "https://aggameapi.com/"
+
+REQUIRED_FILES = {
+    ".gitignore",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "data/game-catalog.json",
+    "scripts/validate_docs.py",
+    "scripts/generate_game_catalog.mjs",
+    "docs/api-surface.md",
+    "docs/about-ag.md",
+    "docs/about-ag.zh-CN.md",
+    "docs/business-overview.md",
+    "docs/global-coverage.md",
+    "docs/game-providers.md",
+    "docs/game-catalog.md",
+    "docs/wallet-models.md",
+    "docs/integration-workflow.md",
+    "docs/reliability-and-reconciliation.md",
+    "docs/integration-checklist.md",
+    "docs/faq.md",
+}
+
+PUBLIC_MARKDOWN = {
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "docs/api-surface.md",
+    "docs/about-ag.md",
+    "docs/about-ag.zh-CN.md",
+    "docs/business-overview.md",
+    "docs/global-coverage.md",
+    "docs/game-providers.md",
+    "docs/game-catalog.md",
+    "docs/wallet-models.md",
+    "docs/integration-workflow.md",
+    "docs/reliability-and-reconciliation.md",
+    "docs/integration-checklist.md",
+    "docs/faq.md",
+}
+
+SAFETY_PATTERNS = {
+    "hidden SEO markup": re.compile(
+        r"(?:meta\s+name=[\"']keywords|display\s*:\s*none|visibility\s*:\s*hidden)",
+        re.IGNORECASE,
+    ),
+    "credential-like assignment": re.compile(
+        r"(?:api[_-]?key|secret|private[_-]?key|access[_-]?token)\s*[:=]\s*[\"']?[A-Za-z0-9+/=_-]{12,}",
+        re.IGNORECASE,
+    ),
+}
+
+LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+
+EXPECTED_COUNTRIES = [
+    "Brazil",
+    "United Kingdom",
+    "Denmark",
+    "Germany",
+    "Spain",
+    "Finland",
+    "France",
+    "Indonesia",
+    "Italy",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Turkey",
+    "Vietnam",
+    "Myanmar",
+    "Singapore",
+    "Nigeria",
+    "United States",
+    "India",
+    "Pakistan",
+    "Colombia",
+    "Bangladesh",
+    "Mexico",
+    "Philippines",
+    "Chile",
+    "Kenya",
+    "Argentina",
+    "South Africa",
+    "Malaysia",
+    "Australia",
+    "Japan",
+    "Sri Lanka",
+    "Peru",
+    "Egypt",
+]
+
+EXPECTED_PROVIDERS = [
+    "PGSoft",
+    "Pragmatic",
+    "Evoplay",
+    "CP Games",
+    "WG Games",
+    "JILI",
+    "TADA",
+    "JDB",
+    "FC",
+    "BG",
+    "HSD",
+]
+
+EXPECTED_PROVIDER_COUNTS = {
+    "PGSoft": 140,
+    "Pragmatic": 457,
+    "Evoplay": 63,
+    "CP Games": 39,
+    "WG Games": 34,
+    "JILI": 94,
+    "TADA": 78,
+    "JDB": 59,
+    "FC": 36,
+    "BG": 93,
+    "HSD": 101,
+}
+
+PROVIDER_LINE = "PGSoft · Pragmatic · Evoplay · CP Games · WG Games · JILI · TADA · JDB · FC · BG · HSD"
+
+
+def fail(errors: list[str], message: str) -> None:
+    errors.append(message)
+
+
+def validate_markdown(path: Path, errors: list[str]) -> None:
+    relative = path.relative_to(ROOT).as_posix()
+    text = path.read_text(encoding="utf-8")
+    if not text.endswith("\n"):
+        fail(errors, f"{relative}: missing final newline")
+    for line_number, line in enumerate(text.splitlines(), start=1):
+        if line.rstrip() != line and not line.endswith("  "):
+            fail(errors, f"{relative}:{line_number}: trailing whitespace")
+    h1_count = sum(1 for line in text.splitlines() if line.startswith("# "))
+    if h1_count != 1:
+        fail(errors, f"{relative}: expected exactly one H1, found {h1_count}")
+
+    for target in LINK_RE.findall(text):
+        clean_target = target.strip().split("#", 1)[0]
+        if not clean_target or clean_target.startswith(("http://", "https://", "mailto:")):
+            continue
+        candidate = (path.parent / clean_target).resolve()
+        if ROOT not in candidate.parents and candidate != ROOT:
+            fail(errors, f"{relative}: link escapes repository: {target}")
+        elif not candidate.exists():
+            fail(errors, f"{relative}: unresolved local link: {target}")
+
+    if relative in PUBLIC_MARKDOWN:
+        for label, pattern in SAFETY_PATTERNS.items():
+            if pattern.search(text):
+                fail(errors, f"{relative}: matched {label}")
+
+
+def main() -> int:
+    errors: list[str] = []
+
+    for relative in sorted(REQUIRED_FILES):
+        if not (ROOT / relative).is_file():
+            fail(errors, f"missing required file: {relative}")
+
+    markdown_files = sorted(
+        ROOT / relative for relative in REQUIRED_FILES if relative.endswith(".md")
+    )
+    for path in markdown_files:
+        validate_markdown(path, errors)
+
+    for relative in ("README.md", "README.zh-CN.md"):
+        path = ROOT / relative
+        if path.is_file():
+            text = path.read_text(encoding="utf-8")
+            if OFFICIAL_SITE not in text:
+                fail(errors, f"{relative}: missing official website")
+            if "V5.0.0" not in text:
+                fail(errors, f"{relative}: missing public API baseline")
+            if "2026-08-09" not in text:
+                fail(errors, f"{relative}: missing review date")
+
+    exact_copy = {
+        "README.md": [
+            "10 Years. 1 API. 1,200+ Games. More Control.",
+            "Flexible API solutions built for slot platforms worldwide.",
+            "flexible RTP configuration",
+            "35 countries and regions",
+            "global low-latency access",
+            PROVIDER_LINE,
+            "1,194-entry game catalog mapping",
+        ],
+        "README.zh-CN.md": [
+            "十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。",
+            "RTP 灵活可调",
+            "35 个国家和地区",
+            "全球低延迟访问",
+            PROVIDER_LINE,
+            "1,194 条游戏名称映射",
+        ],
+        "docs/about-ag.md": [
+            "10 Years. 1 API. 1,200+ Games. More Control.",
+            "Flexible API solutions built for slot platforms worldwide.",
+            "RTP configuration is managed at project level",
+        ],
+        "docs/about-ag.zh-CN.md": [
+            "十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。",
+            "RTP 配置采用项目级管理方式",
+        ],
+    }
+    for relative, required_phrases in exact_copy.items():
+        path = ROOT / relative
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        for phrase in required_phrases:
+            if phrase not in text:
+                fail(errors, f"{relative}: missing required positioning: {phrase}")
+
+    api_surface = ROOT / "docs/api-surface.md"
+    if api_surface.is_file():
+        text = api_surface.read_text(encoding="utf-8")
+        endpoint_rows = len(re.findall(r"^\| `POST` \|", text, re.MULTILINE))
+        if endpoint_rows != 17:
+            fail(errors, f"docs/api-surface.md: expected 17 endpoint rows, found {endpoint_rows}")
+
+    global_coverage = ROOT / "docs/global-coverage.md"
+    if global_coverage.is_file():
+        text = global_coverage.read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (\d+) \| ([^|]+?) \|", text, re.MULTILINE)
+        numbers = [int(number) for number, _ in rows]
+        countries = [country.strip() for _, country in rows]
+        if numbers != list(range(1, 36)):
+            fail(errors, "docs/global-coverage.md: country numbering must be exactly 1-35")
+        if countries != EXPECTED_COUNTRIES:
+            fail(errors, "docs/global-coverage.md: country list differs from the confirmed 35-country set")
+
+    game_providers = ROOT / "docs/game-providers.md"
+    if game_providers.is_file():
+        text = game_providers.read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (\d+) \| ([^|]+?) \| (\d+) \|$", text, re.MULTILINE)
+        numbers = [int(number) for number, _, _ in rows]
+        providers = [provider.strip() for _, provider, _ in rows]
+        counts = [int(count) for _, _, count in rows]
+        if numbers != list(range(1, 12)):
+            fail(errors, "docs/game-providers.md: provider numbering must be exactly 1-11")
+        if providers != EXPECTED_PROVIDERS:
+            fail(errors, "docs/game-providers.md: provider list differs from the confirmed 11-provider set")
+        if counts != [EXPECTED_PROVIDER_COUNTS[provider] for provider in EXPECTED_PROVIDERS]:
+            fail(errors, "docs/game-providers.md: provider counts differ from the catalog")
+
+    game_catalog_data = ROOT / "data/game-catalog.json"
+    if game_catalog_data.is_file():
+        catalog = json.loads(game_catalog_data.read_text(encoding="utf-8"))
+        if set(catalog) != {"schemaVersion", "catalogDate", "officialWebsite", "providers"}:
+            fail(errors, "data/game-catalog.json: unexpected top-level keys")
+        if catalog.get("schemaVersion") != 1:
+            fail(errors, "data/game-catalog.json: expected schemaVersion 1")
+        if catalog.get("catalogDate") != "2026-08-07":
+            fail(errors, "data/game-catalog.json: unexpected catalog date")
+        if catalog.get("officialWebsite") != OFFICIAL_SITE:
+            fail(errors, "data/game-catalog.json: unexpected official website")
+        providers = catalog.get("providers", [])
+        provider_names = [provider.get("name") for provider in providers]
+        if provider_names != EXPECTED_PROVIDERS:
+            fail(errors, "data/game-catalog.json: provider order differs from confirmed set")
+        total_games = 0
+        missing_chinese = 0
+        for provider in providers:
+            provider_name = provider.get("name")
+            if set(provider) != {"name", "games"}:
+                fail(errors, f"data/game-catalog.json: unexpected provider keys for {provider_name}")
+            games = provider.get("games", [])
+            expected_count = EXPECTED_PROVIDER_COUNTS.get(provider_name)
+            if len(games) != expected_count:
+                fail(errors, f"data/game-catalog.json: {provider_name} expected {expected_count} games, found {len(games)}")
+            for index, game in enumerate(games, start=1):
+                if set(game) not in ({"name"}, {"name", "nameZh"}):
+                    fail(errors, f"data/game-catalog.json: unexpected game keys at {provider_name} #{index}")
+                if not isinstance(game.get("name"), str) or not game["name"]:
+                    fail(errors, f"data/game-catalog.json: missing English name at {provider_name} #{index}")
+                if "nameZh" not in game:
+                    missing_chinese += 1
+                elif not isinstance(game["nameZh"], str) or not game["nameZh"]:
+                    fail(errors, f"data/game-catalog.json: invalid Chinese name at {provider_name} #{index}")
+            total_games += len(games)
+        if total_games != 1194:
+            fail(errors, f"data/game-catalog.json: expected 1,194 games, found {total_games}")
+        if missing_chinese != 63:
+            fail(errors, f"data/game-catalog.json: expected 63 English-only games, found {missing_chinese}")
+
+        generator = subprocess.run(
+            ["node", "scripts/generate_game_catalog.mjs", "--check"],
+            cwd=ROOT,
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if generator.returncode != 0:
+            fail(errors, f"game catalog generator check failed: {generator.stderr.strip() or generator.stdout.strip()}")
+
+    for relative in ("docs/business-overview.md", "docs/api-surface.md"):
+        path = ROOT / relative
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        missing = [provider for provider in EXPECTED_PROVIDERS if provider not in text]
+        if missing:
+            fail(errors, f"{relative}: missing providers: {missing}")
+
+    gitignore = ROOT / ".gitignore"
+    if gitignore.is_file():
+        ignored_governance = {
+            "/.agents/",
+            "/AGENTS.md",
+            "/PROJECT.md",
+            "/catalog-info.yaml",
+            "/docs/decisions/",
+        }
+        rules = set(gitignore.read_text(encoding="utf-8").splitlines())
+        missing_rules = sorted(ignored_governance - rules)
+        if missing_rules:
+            fail(errors, f".gitignore: missing local-governance rules: {missing_rules}")
+
+    security = ROOT / "SECURITY.md"
+    if security.is_file():
+        text = security.read_text(encoding="utf-8")
+        for phrase in ("API keys", "player identifiers", "transaction records"):
+            if phrase not in text:
+                fail(errors, f"SECURITY.md: missing security guidance: {phrase}")
+
+    if errors:
+        print("Documentation validation failed:")
+        for error in errors:
+            print(f"- {error}")
+        return 1
+
+    print(
+        f"Documentation validation passed: {len(markdown_files)} public Markdown files, "
+        "11 providers, 1,194 mapped games, 17 public endpoint rows, all required links and safety guards valid."
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
