@@ -14,7 +14,7 @@ This guide complements the official API documentation with company context, solu
 
 > Public guide baseline: AG Game API V5.0.0
 >
-> Last reviewed: 2026-08-09
+> Last reviewed: 2026-08-10
 
 ## About AG
 
@@ -83,7 +83,7 @@ The current public V5.0.0 surface contains 17 endpoints in four functional group
 | Transfer wallet | Deposit, withdraw, query balance, inspect transactions, and recover funds | 5 |
 | Records and merchant | Query game records and merchant configuration | 2 |
 
-See [Public API surface](docs/api-surface.md) for the endpoint names and their integration purpose. The project technical package supplies complete schemas, callback mappings, credentials, and environment hosts for implementation.
+See [Public API surface](docs/api-surface.md) for the endpoint names and their integration purpose. The public website also provides the signing method, representative fields, and redacted examples for technical evaluation. These public materials are not the complete production protocol. The project technical package supplies the real Base URL, credentials, complete field constraints, final callback list, and production configuration.
 
 ## Start with the integration plan
 
@@ -112,7 +112,9 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 
 ## Security practices
 
-Keep API keys, merchant codes, secrets, allowlists, production hosts, callback hosts, player data, and real transaction records in the designated private technical channel. Public examples use placeholders.
+Keep API keys, merchant codes, secrets, allowlists, production hosts, callback hosts, player data, and real transaction records in the designated private technical channel. Signing keys belong only in a controlled server environment, never in browser code, client packages, logs, tickets, chat, or public issues. Public examples use placeholders.
+
+Before production, confirm and test timestamp and nonce replay protection, merchant-level authorization, rate and transaction limits, idempotency, uncertain-result reconciliation, and redacted operational logging in the final project protocol. This public guide does not state that a server has already enabled those controls.
 
 See [Security policy](SECURITY.md) before reporting a possible exposure.
 

@@ -2,7 +2,7 @@
 
 Network status and business status are separate integration states. A request can time out after the receiving system has committed a transaction, while a successful HTTP response can contain a rejected business result. The integration preserves enough identity and evidence to distinguish these cases.
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-08-10
 
 ## Give every operation a stable identity
 
@@ -16,7 +16,17 @@ For each money-changing operation, preserve:
 - request time, response time, and the final known state;
 - the balance or ledger effect that the system accepted.
 
-Exchange operational evidence through the designated support path with sensitive fields redacted.
+Exchange operational evidence through the designated support path with sensitive fields redacted. Diagnostic logs should retain only the time, result code, trace identifier, and masked business identifiers needed for investigation; do not record keys, full signatures, tokens, player details, or complete transaction payloads.
+
+## Confirm replay, authorization, and resource controls
+
+These controls must be confirmed in the final project protocol and tested before production. This public guide does not state that the server has already enabled them:
+
+- define the accepted timestamp skew, require nonce uniqueness, and reject expired or replayed requests;
+- authorize endpoint, wallet, player, and record access at the merchant boundary;
+- set rate, concurrency, pagination, and transaction-value limits with observable alerts;
+- keep signing keys in the designated server-side secret store and separate test from production credentials;
+- test expired timestamps, reused nonces, concurrent duplicates, unauthorized access, and limit enforcement.
 
 ## Separate transport status from business status
 

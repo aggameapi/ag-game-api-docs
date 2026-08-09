@@ -2,7 +2,7 @@
 
 Use this checklist to prepare the project technical review and collect implementation evidence.
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-08-10
 
 ## Scope and ownership
 
@@ -30,7 +30,7 @@ Last reviewed: 2026-08-09
 ## Records and operations
 
 - [ ] Game and wallet records can be queried for a bounded time range.
-- [ ] Logs preserve identifiers, timing, outcome, and useful context while secrets remain in their designated store.
+- [ ] Logs retain only the required timing, result code, trace identifier, and masked business identifiers; keys, full signatures, tokens, player details, and complete transaction payloads are excluded.
 - [ ] Reconciliation has an owner, schedule, evidence format, and escalation threshold.
 - [ ] Monitoring distinguishes transport errors, business errors, and record differences.
 - [ ] Support evidence uses redacted player and credential data through the designated channel.
@@ -38,8 +38,12 @@ Last reviewed: 2026-08-09
 ## Environment and security
 
 - [ ] Test and production hosts, credentials, and allowlists are stored separately.
-- [ ] Secrets are stored in the designated secret-management system.
-- [ ] Callback endpoints apply authentication, validation, rate protection, and observability appropriate to the project.
+- [ ] Signing keys and other secrets are stored only in the designated server-side secret-management system, not in browser code, client packages, logs, tickets, chat, or public issues.
+- [ ] The final protocol defines accepted timestamp skew, nonce uniqueness, and rejection of expired or replayed requests.
+- [ ] Merchant-level authorization limits access to the agreed endpoints, wallets, players, and records.
+- [ ] Rate, concurrency, pagination, and transaction-value limits and their alerts are confirmed.
+- [ ] Callback endpoints apply the agreed authentication, validation, replay protection, rate protection, and observability.
+- [ ] Expired timestamps, reused nonces, concurrent duplicates, unauthorized access, and limit enforcement are covered by tests.
 - [ ] Access rotation and revocation are independent from public documentation.
 
 ## Launch readiness

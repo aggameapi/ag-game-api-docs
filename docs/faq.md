@@ -2,7 +2,7 @@
 
 These answers help product, engineering, and operations teams prepare an AG Game Slots API project.
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-08-10
 
 ## What is a Slots API?
 
@@ -10,7 +10,11 @@ A Slots API is a system-to-system integration used by a platform to discover gam
 
 ## How should this repository be used?
 
-Use it to understand AG, the business solution, wallet models, integration responsibilities, reliability practices, and launch preparation. The official V5.0.0 API documentation and project implementation package provide the schemas, hosts, credentials, callback rules, and configuration used by the engineering team.
+Use it to understand AG, the business solution, wallet models, integration responsibilities, reliability practices, and launch preparation. The public V5.0.0 API documentation provides the endpoint catalog, signing method, representative fields, and redacted examples. It is not the complete production protocol. The project implementation package provides the real Base URL, credentials, complete field constraints, final callback list, and production configuration used by the engineering team.
+
+## Is it unsafe to publish endpoint paths and the HMAC algorithm?
+
+Endpoint paths and the HMAC algorithm do not need to be secret. Security depends on keeping the signing key in a controlled server environment and enforcing timestamp freshness, nonce uniqueness, authorization, resource limits, and monitoring on the server. Public examples contain placeholders, not usable credentials.
 
 ## How is the game delivery list defined?
 
@@ -38,4 +42,4 @@ The official project website is [https://aggameapi.com/](https://aggameapi.com/)
 
 ## Can credentials or transaction examples be posted in an issue?
 
-Keep secrets, merchant codes, production hosts, callback hosts, player data, and real transaction records in the designated private support channel. Follow the repository [security policy](../SECURITY.md).
+Keep secrets, merchant codes, production hosts, callback hosts, player data, and real transaction records in the designated private support channel. Do not post signing keys, full signatures, tokens, complete payloads, or unredacted logs in an issue, ticket, or chat. Follow the repository [security policy](../SECURITY.md).
