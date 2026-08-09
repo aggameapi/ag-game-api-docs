@@ -2,7 +2,13 @@
 
 The AG Game API V5.0.0 public documentation groups 17 endpoints by operational responsibility. This orientation map helps an integration team identify the systems and owners involved, then connect them to the implementation package.
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-08-10
+
+## Public reference boundary
+
+The public website provides this endpoint catalog together with the signing method, representative fields, and redacted examples for technical evaluation. Publishing endpoint paths and the HMAC algorithm does not make a signing key public: security depends on keeping the key secret and enforcing the protocol on the server.
+
+This public material is not the complete production protocol and contains no usable credentials. The real Base URL, merchant credentials, complete field constraints, final callback list, and production configuration are supplied only through the controlled project process. Do not send real player or transaction data through public issues or contact channels.
 
 ## Game catalog and sessions
 
@@ -53,6 +59,6 @@ Record queries complement the platform's accounting, monitoring, and audit recor
 
 ## Implementation package
 
-The project implementation package adds environment hosts, credentials, signing materials, allowlists, complete field schemas, and configuration to the [official API documentation](https://aggameapi.com/en/api-docs/).
+The project implementation package adds environment hosts, credentials, allowlists, complete field schemas, the final callback mapping, and production configuration to the [official API documentation](https://aggameapi.com/en/api-docs/). Signing keys remain in the designated server-side secret store and are not part of this repository.
 
 Next: choose the responsibility model in [Single wallet and transfer wallet](wallet-models.md).

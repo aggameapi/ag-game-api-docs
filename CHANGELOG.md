@@ -2,6 +2,15 @@
 
 All material public-content changes are recorded here. Dates use the Asia/Shanghai project timezone.
 
+## [1.0.1] - 2026-08-10
+
+### Changed
+
+- Aligned the public guide with the website's explicit boundary between public technical reference material and the complete production protocol.
+- Added server-side key handling, timestamp and nonce replay protection, merchant-level authorization, resource limits, idempotency, reconciliation, and redacted logging checks.
+- Expanded public-document validation for common credential and token patterns and required security-boundary language.
+- Kept the V5.0.0 public surface at 17 endpoints without publishing credentials, production hosts, complete schemas, or account-level configuration.
+
 ## [1.0.0] - 2026-08-10
 
 ### Added

@@ -66,6 +66,11 @@ SAFETY_PATTERNS = {
         r"(?:api[_-]?key|secret|private[_-]?key|access[_-]?token)\s*[:=]\s*[\"']?[A-Za-z0-9+/=_-]{12,}",
         re.IGNORECASE,
     ),
+    "AWS access key": re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
+    "GitHub token": re.compile(r"\b(?:ghp|github_pat)_[A-Za-z0-9_]{20,}\b"),
+    "Stripe secret key": re.compile(r"\bsk_(?:live|test)_[A-Za-z0-9]{16,}\b"),
+    "JWT": re.compile(r"\beyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\b"),
+    "private key": re.compile(r"BEGIN (?:RSA |OPENSSH )?PRIVATE KEY"),
 }
 
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
@@ -192,7 +197,7 @@ def main() -> int:
                 fail(errors, f"{relative}: missing official website")
             if "V5.0.0" not in text:
                 fail(errors, f"{relative}: missing public API baseline")
-            if "2026-08-09" not in text:
+            if "2026-08-10" not in text:
                 fail(errors, f"{relative}: missing review date")
 
     exact_copy = {
@@ -238,6 +243,57 @@ def main() -> int:
         endpoint_rows = len(re.findall(r"^\| `POST` \|", text, re.MULTILINE))
         if endpoint_rows != 17:
             fail(errors, f"docs/api-surface.md: expected 17 endpoint rows, found {endpoint_rows}")
+
+    security_contract = {
+        "README.md": [
+            "not the complete production protocol",
+            "timestamp and nonce replay protection",
+            "merchant-level authorization",
+        ],
+        "README.zh-CN.md": [
+            "不等于完整生产协议",
+            "时间戳与 nonce 防重放",
+            "商户级授权",
+        ],
+        "docs/api-surface.md": [
+            "Public reference boundary",
+            "Publishing endpoint paths and the HMAC algorithm",
+            "contains no usable credentials",
+        ],
+        "docs/reliability-and-reconciliation.md": [
+            "Confirm replay, authorization, and resource controls",
+            "nonce uniqueness",
+            "rate, concurrency, pagination, and transaction-value limits",
+            "complete transaction payloads",
+        ],
+        "docs/integration-checklist.md": [
+            "accepted timestamp skew",
+            "Merchant-level authorization",
+            "transaction-value limits",
+            "reused nonces",
+        ],
+        "docs/faq.md": [
+            "Is it unsafe to publish endpoint paths and the HMAC algorithm?",
+            "not the complete production protocol",
+            "full signatures",
+        ],
+        "SECURITY.md": [
+            "Public reference and production boundary",
+            "Signing keys belong only in the designated server-side secret store",
+            "This repository does not claim that a server has already enabled those controls",
+        ],
+    }
+    for relative, required_phrases in security_contract.items():
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        for phrase in required_phrases:
+            if phrase not in text:
+                fail(errors, f"{relative}: missing public security boundary: {phrase}")
+        if "sourceHash" in text or re.search(
+            r"Documentation baseline|文档基线|linha de base", text, re.IGNORECASE
+        ):
+            fail(errors, f"{relative}: exposes an internal documentation baseline")
+        if re.search(r"(?<!/game/v5)/cash/(?:deposit|withdraw)", text):
+            fail(errors, f"{relative}: contains a shortened wallet path")
 
     global_coverage = ROOT / "docs/global-coverage.md"
     if global_coverage.is_file():
