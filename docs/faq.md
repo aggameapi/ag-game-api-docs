@@ -2,7 +2,7 @@
 
 These answers help product, engineering, and operations teams prepare an AG Game Slots API project.
 
-Last reviewed: 2026-08-10
+Last reviewed: 2026-08-16
 
 ## What is a Slots API?
 
@@ -12,9 +12,9 @@ A Slots API is a system-to-system integration used by a platform to discover gam
 
 Use it to understand AG, the business solution, wallet models, integration responsibilities, reliability practices, and launch preparation. The public V5.0.0 API documentation provides the endpoint catalog, signing method, representative fields, and redacted examples. It is not the complete production protocol. The project implementation package provides the real Base URL, credentials, complete field constraints, final callback list, and production configuration used by the engineering team.
 
-## Is it unsafe to publish endpoint paths and the HMAC algorithm?
+## Is it unsafe to publish approved endpoint paths and the HMAC algorithm?
 
-Endpoint paths and the HMAC algorithm do not need to be secret. Security depends on keeping the signing key in a controlled server environment and enforcing timestamp freshness, nonce uniqueness, authorization, resource limits, and monitoring on the server. Public examples contain placeholders, not usable credentials.
+Approved endpoint paths and the HMAC algorithm do not need to be secret. Security depends on keeping the signing key in a controlled server environment and enforcing timestamp freshness, nonce uniqueness, authorization, resource limits, and monitoring on the server. The public guide withholds exact paths for the higher-risk fund-recovery and merchant-configuration operations; public examples contain placeholders, not usable credentials.
 
 ## How is the game delivery list defined?
 

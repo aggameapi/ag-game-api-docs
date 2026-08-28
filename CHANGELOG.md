@@ -2,6 +2,14 @@
 
 All material public-content changes are recorded here. Dates use the Asia/Shanghai project timezone.
 
+## [Unreleased]
+
+### Changed
+
+- Kept the V5.0.0 catalog at 17 capabilities while replacing two higher-risk exact paths with controlled-path labels.
+- Clarified that fund-recovery and merchant-configuration details are supplied only through the controlled implementation package.
+- Added validation that prevents either controlled path from returning to public Markdown.
+
 ## [1.0.1] - 2026-08-10
 
 ### Changed

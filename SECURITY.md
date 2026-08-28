@@ -1,10 +1,10 @@
 # Security policy
 
-Last reviewed: 2026-08-10
+Last reviewed: 2026-08-16
 
 ## Public reference and production boundary
 
-The public website and this repository may describe endpoint paths, the signing method, representative fields, and redacted examples. These are integration references, not usable credentials or a complete production protocol. Publishing the HMAC algorithm does not expose the signing key.
+The public website and this repository may describe approved endpoint paths, the signing method, representative fields, and redacted examples. The exact paths for higher-risk fund-recovery and merchant-configuration operations remain controlled. These are integration references, not usable credentials or a complete production protocol. Publishing the HMAC algorithm does not expose the signing key.
 
 The real Base URL, credentials, complete field constraints, final callback list, allowlists, and production configuration are supplied only through the controlled project process. Signing keys belong only in the designated server-side secret store.
 

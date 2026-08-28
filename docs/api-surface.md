@@ -2,11 +2,11 @@
 
 The AG Game API V5.0.0 public documentation groups 17 endpoints by operational responsibility. This orientation map helps an integration team identify the systems and owners involved, then connect them to the implementation package.
 
-Last reviewed: 2026-08-10
+Last reviewed: 2026-08-16
 
 ## Public reference boundary
 
-The public website provides this endpoint catalog together with the signing method, representative fields, and redacted examples for technical evaluation. Publishing endpoint paths and the HMAC algorithm does not make a signing key public: security depends on keeping the key secret and enforcing the protocol on the server.
+The public website provides this capability catalog together with the signing method, representative fields, and redacted examples for technical evaluation. Approved endpoint paths and the HMAC algorithm do not make a signing key public: security depends on keeping the key secret and enforcing the protocol on the server. The higher-risk fund-recovery and merchant-configuration capabilities disclose their purpose publicly, while their exact paths are supplied only in the controlled implementation package.
 
 This public material is not the complete production protocol and contains no usable credentials. The real Base URL, merchant credentials, complete field constraints, final callback list, and production configuration are supplied only through the controlled project process. Do not send real player or transaction data through public issues or contact channels.
 
@@ -44,7 +44,7 @@ The project technical mapping defines the callback set and response behavior use
 | `POST` | `/game/v5/cash/withdraw` | Transfer funds out of a player game wallet. |
 | `POST` | `/game/v5/cash/balance` | Query the player game-wallet balance. |
 | `POST` | `/game/v5/cash/transaction` | Query wallet transaction records with pagination. |
-| `POST` | `/game/v5/cash/force/withdraw/all` | Recover all funds from a player game wallet through the configured recovery flow. |
+| `POST` | `{CONTROLLED-PATH:FUND-RECOVERY}` | Recover all funds from a player game wallet through the configured recovery flow. |
 
 Money-moving requests require a unique business identity, a defined retry policy, and a reconciliation path. After an HTTP timeout, the status query and reconciliation path determine the original transfer outcome.
 
@@ -53,7 +53,7 @@ Money-moving requests require a unique business identity, a defined retry policy
 | Method | Path | Integration purpose |
 | --- | --- | --- |
 | `POST` | `/game/v5/game/record` | Query game records with pagination. |
-| `POST` | `/game/v5/merchant/info` | Query current merchant configuration and wallet information. |
+| `POST` | `{CONTROLLED-PATH:MERCHANT-CONFIGURATION}` | Query current merchant configuration and wallet information. |
 
 Record queries complement the platform's accounting, monitoring, and audit records with operational lookup and reconciliation data.
 

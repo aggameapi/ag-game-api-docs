@@ -142,6 +142,14 @@ EXPECTED_PROVIDER_COUNTS = {
 }
 
 PROVIDER_LINE = "PGSoft · Pragmatic · Evoplay · CP Games · WG Games · JILI · TADA · JDB · FC · BG · HSD"
+CONTROLLED_PUBLIC_PATHS = (
+    "/game/v5/cash/" "force/withdraw/all",
+    "/game/v5/" "merchant/info",
+)
+CONTROLLED_PATH_LABELS = (
+    "{CONTROLLED-PATH:FUND-RECOVERY}",
+    "{CONTROLLED-PATH:MERCHANT-CONFIGURATION}",
+)
 
 
 def fail(errors: list[str], message: str) -> None:
@@ -174,6 +182,9 @@ def validate_markdown(path: Path, errors: list[str]) -> None:
         for label, pattern in SAFETY_PATTERNS.items():
             if pattern.search(text):
                 fail(errors, f"{relative}: matched {label}")
+        for controlled_path in CONTROLLED_PUBLIC_PATHS:
+            if controlled_path in text:
+                fail(errors, f"{relative}: exposes a controlled API path")
 
 
 def main() -> int:
@@ -197,7 +208,7 @@ def main() -> int:
                 fail(errors, f"{relative}: missing official website")
             if "V5.0.0" not in text:
                 fail(errors, f"{relative}: missing public API baseline")
-            if "2026-08-10" not in text:
+            if "2026-08-16" not in text:
                 fail(errors, f"{relative}: missing review date")
 
     exact_copy = {
@@ -243,6 +254,9 @@ def main() -> int:
         endpoint_rows = len(re.findall(r"^\| `POST` \|", text, re.MULTILINE))
         if endpoint_rows != 17:
             fail(errors, f"docs/api-surface.md: expected 17 endpoint rows, found {endpoint_rows}")
+        for controlled_label in CONTROLLED_PATH_LABELS:
+            if text.count(controlled_label) != 1:
+                fail(errors, f"docs/api-surface.md: expected one {controlled_label} row")
 
     security_contract = {
         "README.md": [
@@ -257,8 +271,9 @@ def main() -> int:
         ],
         "docs/api-surface.md": [
             "Public reference boundary",
-            "Publishing endpoint paths and the HMAC algorithm",
+            "Approved endpoint paths and the HMAC algorithm",
             "contains no usable credentials",
+            "their exact paths are supplied only in the controlled implementation package",
         ],
         "docs/reliability-and-reconciliation.md": [
             "Confirm replay, authorization, and resource controls",
@@ -273,7 +288,7 @@ def main() -> int:
             "reused nonces",
         ],
         "docs/faq.md": [
-            "Is it unsafe to publish endpoint paths and the HMAC algorithm?",
+            "Is it unsafe to publish approved endpoint paths and the HMAC algorithm?",
             "not the complete production protocol",
             "full signatures",
         ],

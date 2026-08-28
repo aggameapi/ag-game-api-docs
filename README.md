@@ -14,7 +14,7 @@ This guide complements the official API documentation with company context, solu
 
 > Public guide baseline: AG Game API V5.0.0
 >
-> Last reviewed: 2026-08-10
+> Last reviewed: 2026-08-16
 
 ## About AG
 
@@ -83,7 +83,7 @@ The current public V5.0.0 surface contains 17 endpoints in four functional group
 | Transfer wallet | Deposit, withdraw, query balance, inspect transactions, and recover funds | 5 |
 | Records and merchant | Query game records and merchant configuration | 2 |
 
-See [Public API surface](docs/api-surface.md) for the endpoint names and their integration purpose. The public website also provides the signing method, representative fields, and redacted examples for technical evaluation. These public materials are not the complete production protocol. The project technical package supplies the real Base URL, credentials, complete field constraints, final callback list, and production configuration.
+See [Public API surface](docs/api-surface.md) for the endpoint capabilities and their integration purpose. The public website also provides the signing method, representative fields, and redacted examples for technical evaluation. The exact paths for the higher-risk fund-recovery and merchant-configuration operations remain in the controlled implementation package, together with the real Base URL, credentials, complete field constraints, final callback list, and production configuration. These public materials are not the complete production protocol.
 
 ## Start with the integration plan
 
@@ -103,7 +103,7 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 - [Global coverage](docs/global-coverage.md) — the published list of 35 supported countries and regions.
 - [Game providers](docs/game-providers.md) — all 11 provider names and their place in the unified API flow.
 - [Complete game catalog](docs/game-catalog.md) — 1,194 named games mapped to their providers with available English and Chinese names.
-- [Public API surface](docs/api-surface.md) — the 17 public endpoints grouped by responsibility.
+- [Public API surface](docs/api-surface.md) — the 17 public capabilities grouped by responsibility, with two higher-risk paths withheld.
 - [Single wallet and transfer wallet](docs/wallet-models.md) — how the two models change ownership and testing.
 - [Integration workflow](docs/integration-workflow.md) — a bounded path from discovery to launch review.
 - [Reliability and reconciliation](docs/reliability-and-reconciliation.md) — idempotency, retries, callbacks, and evidence.
