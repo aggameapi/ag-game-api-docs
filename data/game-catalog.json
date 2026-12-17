@@ -1,22 +1,34 @@
 {
   "schemaVersion": 1,
-  "catalogDate": "2026-08-07",
+  "catalogDate": "2026-12-15",
   "officialWebsite": "https://aggameapi.com/",
   "providers": [
     {
       "name": "PGSoft",
       "games": [
         {
+          "name": "Fortune Horse",
+          "nameZh": "马上赢"
+        },
+        {
           "name": "Fortune Tiger",
           "nameZh": "虎虎生财"
+        },
+        {
+          "name": "Mythical Guardians",
+          "nameZh": "四大神兽"
         },
         {
           "name": "Fortune Ox",
           "nameZh": "十倍金牛"
         },
         {
-          "name": "Fortune Mouse",
-          "nameZh": "鼠鼠福福"
+          "name": "Dragon Hatch",
+          "nameZh": "寻龙探宝"
+        },
+        {
+          "name": "Ganesha Gold",
+          "nameZh": "象财神"
         },
         {
           "name": "Fortune Rabbit",
@@ -27,35 +39,15 @@
           "nameZh": "金龙送宝"
         },
         {
-          "name": "Double Fortune",
-          "nameZh": "双囍临门"
-        },
-        {
-          "name": "Dragon Hatch",
-          "nameZh": "寻龙探宝"
+          "name": "Cash Mania",
+          "nameZh": "快钱来了"
         },
         {
           "name": "Shaolin Soccer",
           "nameZh": "少林足球"
         },
         {
-          "name": "Cash Mania",
-          "nameZh": "快钱来了"
-        },
-        {
-          "name": "The Great Icescape",
-          "nameZh": "冰雪大冲关"
-        },
-        {
-          "name": "Dragon Tiger Luck",
-          "nameZh": "龙虎争霸"
-        },
-        {
-          "name": "Ganesha Gold",
-          "nameZh": "象财神"
-        },
-        {
-          "name": "Fortune Snake",
+          "name": "FortuneSnake",
           "nameZh": "金蛇招财"
         },
         {
@@ -63,208 +55,132 @@
           "nameZh": "墨西哥狂欢"
         },
         {
+          "name": "Bikini Paradise",
+          "nameZh": "比基尼天堂"
+        },
+        {
+          "name": "Double Fortune",
+          "nameZh": "双囍临门"
+        },
+        {
+          "name": "The Great Icescape",
+          "nameZh": "冰雪大冲关"
+        },
+        {
           "name": "Wild Bandito",
           "nameZh": "亡灵大盗"
         },
         {
-          "name": "Three Crazy Piggies",
-          "nameZh": "三只疯狂小猪"
-        },
-        {
-          "name": "MuayThaiChampion",
-          "nameZh": "拳霸"
-        },
-        {
-          "name": "GemSaviourSword",
-          "nameZh": "宝石侠 - 大宝剑"
-        },
-        {
-          "name": "Forge of Wealth",
-          "nameZh": "铸造大师"
-        },
-        {
-          "name": "Mystical Spirits",
-          "nameZh": "元素精灵"
-        },
-        {
-          "name": "Oriental Prosperity",
-          "nameZh": "江山美景图"
-        },
-        {
-          "name": "SantasGift Rush",
-          "nameZh": "圣诞欢乐送"
-        },
-        {
-          "name": "Prosperity Lion",
-          "nameZh": "舞狮进宝"
-        },
-        {
-          "name": "Plushie Frenzy",
-          "nameZh": "抓抓乐"
-        },
-        {
-          "name": "Museum Wonders",
-          "nameZh": "世界珍宝馆"
-        },
-        {
-          "name": "Ultimate Striker",
-          "nameZh": "金球射手"
-        },
-        {
-          "name": "The Queens Banquet",
-          "nameZh": "韩宫御宴"
-        },
-        {
-          "name": "Wings Of Iguazu",
-          "nameZh": "南美之翼"
-        },
-        {
-          "name": "Emperors Favour",
-          "nameZh": "皇上吉祥"
-        },
-        {
-          "name": "WinWinWon",
-          "nameZh": "旺旺旺"
+          "name": "Fortune Mouse",
+          "nameZh": "鼠鼠福福"
         },
         {
           "name": "Wild Bounty Showdown",
           "nameZh": "赏金大对决"
         },
         {
-          "name": "Wild Heist Cashout",
-          "nameZh": "怪盗神偷"
+          "name": "Dragon Tiger Luck",
+          "nameZh": "龙虎争霸"
         },
         {
-          "name": "Mermaid Riches",
-          "nameZh": "人鱼公主"
+          "name": "Midas Fortune",
+          "nameZh": "点石成金"
         },
         {
-          "name": "Piggy Gold",
-          "nameZh": "金猪报财"
+          "name": "Three Crazy Piggies",
+          "nameZh": "三只疯狂小猪"
         },
         {
-          "name": "Jungle Delight",
-          "nameZh": "水果丛林"
-        },
-        {
-          "name": "Captain's Bounty",
-          "nameZh": "赏金船长"
-        },
-        {
-          "name": "Vampire's Charm",
-          "nameZh": "德古拉女爵"
-        },
-        {
-          "name": "Gem Saviour Conquest",
-          "nameZh": "宝石侠 - 宝藏征途"
-        },
-        {
-          "name": "Mahjong Ways",
-          "nameZh": "麻将胡了"
-        },
-        {
-          "name": "Bikini Paradise",
-          "nameZh": "比基尼天堂"
-        },
-        {
-          "name": "Candy Burst",
-          "nameZh": "糖果连连爆"
-        },
-        {
-          "name": "Mahjong Ways 2",
-          "nameZh": "麻将胡了2"
-        },
-        {
-          "name": "Ganesha Fortune",
-          "nameZh": "福运象财神"
-        },
-        {
-          "name": "Phoenix Rises",
-          "nameZh": "凤凰传奇"
-        },
-        {
-          "name": "Wild Fireworks",
-          "nameZh": "火树赢花"
-        },
-        {
-          "name": "Galactic Gems",
-          "nameZh": "星旅淘金"
-        },
-        {
-          "name": "Treasures of Aztec",
-          "nameZh": "寻宝黄金城"
-        },
-        {
-          "name": "Jewels of Prosperity",
-          "nameZh": "金玉满堂"
+          "name": "Dragon Hatch2",
+          "nameZh": "寻龙探宝2"
         },
         {
           "name": "Lucky Neko",
           "nameZh": "招财喵"
         },
         {
-          "name": "Guardians of Ice and Fire",
-          "nameZh": "冰火双娇"
+          "name": "Ganesha Fortune",
+          "nameZh": "福运象财神"
         },
         {
-          "name": "Bali Vacation",
-          "nameZh": "巴厘之旅"
+          "name": "Wild Ape #3258",
+          "nameZh": "猿宇宙#3258"
         },
         {
-          "name": "Majestic Treasures",
-          "nameZh": "宝石传奇"
+          "name": "Mr. Treasure's Fortune",
+          "nameZh": "宝藏大冒险"
         },
         {
-          "name": "Jack Frost's Winter",
-          "nameZh": "冰锋奇侠"
+          "name": "Anubis Wrath",
+          "nameZh": "阿努比斯"
         },
         {
-          "name": "Candy Bonanza",
-          "nameZh": "糖心风暴"
+          "name": "Legend of Perseus",
+          "nameZh": "珀尔修斯传奇"
         },
         {
-          "name": "Heist Stakes",
+          "name": "Treasures of Aztec",
+          "nameZh": "寻宝黄金城"
+        },
+        {
+          "name": "Lucky Piggy",
+          "nameZh": "电玩金猪"
+        },
+        {
+          "name": "Candy Burst",
+          "nameZh": "糖果连连爆"
+        },
+        {
+          "name": "Heist  Stakes",
           "nameZh": "霹雳神偷"
         },
         {
-          "name": "Legendary Monkey King",
-          "nameZh": "美猴王传奇"
+          "name": "Songkran Splash",
+          "nameZh": "泰嗨泼水节"
         },
         {
-          "name": "Buffalo Win",
-          "nameZh": "美洲野牛"
+          "name": "Graffiti Rush",
+          "nameZh": "街头涂鸦"
         },
         {
-          "name": "Raider Jane's Crypt of Fortune",
-          "nameZh": "丽影奇兵之探秘埃及"
+          "name": "Mystical Spirits",
+          "nameZh": "元素精灵"
         },
         {
-          "name": "Emoji Riches",
-          "nameZh": "钞级表情包"
+          "name": "Leprechaun Riches",
+          "nameZh": "爱尔兰精灵"
         },
         {
           "name": "Supermarket Spree",
           "nameZh": "超市大血拼"
         },
         {
-          "name": "Spirited Wonders",
-          "nameZh": "百鬼夜行"
+          "name": "Ways of the Qilin",
+          "nameZh": "麒麟送宝"
         },
         {
-          "name": "Destiny of Sun & Moon",
-          "nameZh": "日月星辰"
+          "name": "Mahjong Ways 2",
+          "nameZh": "麻将胡了2"
         },
         {
-          "name": "Garuda Gems",
-          "nameZh": "神鹰宝石"
+          "name": "Jungle Delight",
+          "nameZh": "水果丛林"
         },
         {
-          "name": "Rooster Rumble",
-          "nameZh": "斗鸡"
+          "name": "Cocktail Nights",
+          "nameZh": "夜醉佳人"
         },
         {
-          "name": "Battleground Royale",
-          "nameZh": "绝地大逃杀"
+          "name": "Rave Party Fever",
+          "nameZh": "电音派对"
+        },
+        {
+          "name": "Wings of Iguazu",
+          "nameZh": "南美之翼"
+        },
+        {
+          "name": "Speed Winner",
+          "nameZh": "极速赢家"
         },
         {
           "name": "Butterfly Blossom",
@@ -275,236 +191,324 @@
           "nameZh": "黄金摇钱树"
         },
         {
+          "name": "The Queen's Banquet",
+          "nameZh": "韩宫御宴"
+        },
+        {
           "name": "Asgardian Rising",
           "nameZh": "维京纪元"
         },
         {
-          "name": "Alchemy Gold",
-          "nameZh": "炼金工坊"
-        },
-        {
-          "name": "Diner Delights",
-          "nameZh": "美食美刻"
-        },
-        {
-          "name": "Midas Fortune",
-          "nameZh": "点石成金"
-        },
-        {
-          "name": "Bakery Bonanza",
-          "nameZh": "烘焙总动员"
-        },
-        {
-          "name": "Songkran Splash",
-          "nameZh": "泰嗨泼水节"
-        },
-        {
-          "name": "Dragon Hatch2",
-          "nameZh": "寻龙探宝2"
-        },
-        {
-          "name": "Cruise Royale",
-          "nameZh": "皇家游轮"
-        },
-        {
-          "name": "Wild Ape #3258",
-          "nameZh": "猿宇宙#3258"
-        },
-        {
-          "name": "Super Golf Drive",
-          "nameZh": "超级高尔夫"
-        },
-        {
-          "name": "Anubis Wrath",
-          "nameZh": "阿努比斯"
-        },
-        {
-          "name": "Zombie Outbreak",
-          "nameZh": "丧尸危机"
-        },
-        {
-          "name": "Journey to the Wealth",
-          "nameZh": "嘻游记"
-        },
-        {
-          "name": "Mystic Potion",
-          "nameZh": "魔法药水"
-        },
-        {
-          "name": "Medusa",
-          "nameZh": "美杜莎1:雅典娜的诅咒"
-        },
-        {
-          "name": "Gemstones Gold",
-          "nameZh": "宝石矿工"
-        },
-        {
-          "name": "Legend of Hou Yi",
-          "nameZh": "后羿射日"
-        },
-        {
-          "name": "Hawaiian Tiki",
-          "nameZh": "夏威夷探奇"
-        },
-        {
-          "name": "Leprechaun Riches",
-          "nameZh": "爱尔兰精灵"
-        },
-        {
-          "name": "Fortune Gods",
-          "nameZh": "横财来啦"
-        },
-        {
-          "name": "Ways of the Qilin",
-          "nameZh": "麒麟送宝"
-        },
-        {
-          "name": "Jurassic Kingdom",
-          "nameZh": "恐龙帝国"
-        },
-        {
-          "name": "Legend of Perseus",
-          "nameZh": "珀尔修斯传奇"
-        },
-        {
-          "name": "Reel Love",
-          "nameZh": "亲爱的"
-        },
-        {
-          "name": "Totem Wonders",
-          "nameZh": "图腾奇迹"
-        },
-        {
-          "name": "Rave Party Fever",
-          "nameZh": "电音派对"
-        },
-        {
-          "name": "Mask Carnival",
-          "nameZh": "假面嘉年华"
-        },
-        {
-          "name": "Chocolate Deluxe",
-          "nameZh": "真爱巧克力"
-        },
-        {
-          "name": "Opera Dynasty",
-          "nameZh": "新国粹"
-        },
-        {
-          "name": "Rise of the Sun God",
-          "nameZh": "太阳神传说"
-        },
-        {
-          "name": "Shark Bounty",
-          "nameZh": "鲨鱼赏金"
-        },
-        {
-          "name": "Speed Winner",
-          "nameZh": "极速赢家"
-        },
-        {
-          "name": "Tsar Treasures",
-          "nameZh": "沙皇宝藏"
-        },
-        {
-          "name": "Werewolfs Hunt",
-          "nameZh": "狼人传奇"
-        },
-        {
-          "name": "Dragon Legend",
-          "nameZh": "鱼跃龙门"
-        },
-        {
-          "name": "Lucky Clover Riches",
-          "nameZh": "幸运草之恋"
-        },
-        {
-          "name": "Gladiator's Glory",
-          "nameZh": "角斗士荣耀"
-        },
-        {
-          "name": "Geishas Revenge",
-          "nameZh": "艺伎之刃"
-        },
-        {
-          "name": "Fruity Candy",
-          "nameZh": "水果甜心"
-        },
-        {
-          "name": "Flirting Scholar",
-          "nameZh": "唐伯虎点秋香"
-        },
-        {
-          "name": "Honey Trap Of Diao Chan",
-          "nameZh": "夜戏貂蝉"
-        },
-        {
-          "name": "Oishi Delights",
-          "nameZh": "美食夏日祭"
-        },
-        {
-          "name": "Ninja vs Samurai",
-          "nameZh": "忍者vs武侍"
-        },
-        {
-          "name": "Cocktail Nights",
-          "nameZh": "夜醉佳人"
-        },
-        {
-          "name": "Crypto Gold",
-          "nameZh": "比特淘金"
-        },
-        {
-          "name": "Mr. HallowWin",
-          "nameZh": "万胜狂欢夜"
+          "name": "Forge of Wealth",
+          "nameZh": "铸造大师"
         },
         {
           "name": "Mafia Mayhem",
           "nameZh": "黑帮风云"
         },
         {
-          "name": "Thai River Wonders",
-          "nameZh": "水上泰神奇"
+          "name": "Gemstones Gold",
+          "nameZh": "宝石矿工"
         },
         {
-          "name": "Yakuza Honor",
-          "nameZh": "极道荣耀"
+          "name": "Super Golf Drive",
+          "nameZh": "超级高尔夫"
         },
         {
-          "name": "Rio Fantasia",
-          "nameZh": "里约嘉年华"
+          "name": "Museum Mystery",
+          "nameZh": "世界珍宝馆"
         },
         {
-          "name": "Ninja Raccoon Frenzy",
-          "nameZh": "忍者小浣熊"
+          "name": "Wild Fireworks",
+          "nameZh": "火树赢花"
+        },
+        {
+          "name": "Majestic Treasures",
+          "nameZh": "宝石传奇"
+        },
+        {
+          "name": "Muay Thai Champion",
+          "nameZh": "拳霸"
+        },
+        {
+          "name": "Mahjong Ways",
+          "nameZh": "麻将胡了"
+        },
+        {
+          "name": "Fruity Candy",
+          "nameZh": "水果甜心"
+        },
+        {
+          "name": "Mystic Potion",
+          "nameZh": "魔法药水"
+        },
+        {
+          "name": "Rise of Apollo",
+          "nameZh": "太阳神传说"
+        },
+        {
+          "name": "Santa's Gift Rush",
+          "nameZh": "圣诞欢乐送"
+        },
+        {
+          "name": "Diner Delights",
+          "nameZh": "美食美刻"
+        },
+        {
+          "name": "Chocolate Deluxe",
+          "nameZh": "真爱巧克力"
+        },
+        {
+          "name": "Buffalo Win",
+          "nameZh": "美洲野牛"
+        },
+        {
+          "name": "Captain's Bounty",
+          "nameZh": "赏金船长"
+        },
+        {
+          "name": "Ultimate Striker",
+          "nameZh": "金球射手"
+        },
+        {
+          "name": "Phoenix Rises",
+          "nameZh": "凤凰传奇"
+        },
+        {
+          "name": "Piggy Gold",
+          "nameZh": "金猪报财"
+        },
+        {
+          "name": "Destiny of Sun & Moon",
+          "nameZh": "日月星辰"
+        },
+        {
+          "name": "Werewolf's Hunt",
+          "nameZh": "狼人传奇"
+        },
+        {
+          "name": "Rooster Rumble",
+          "nameZh": "斗鸡"
+        },
+        {
+          "name": "Candy Bonanza",
+          "nameZh": "糖心风暴"
+        },
+        {
+          "name": "Zombie Outbreak",
+          "nameZh": "丧尸危机"
         },
         {
           "name": "Dreams of Macau",
           "nameZh": "澳门壕梦"
         },
         {
-          "name": "Incan Wonders",
-          "nameZh": "印加奇迹"
+          "name": "Ninja Raccoon Frenzy",
+          "nameZh": "忍者小浣熊"
         },
         {
-          "name": "Graffiti Rush",
-          "nameZh": "街头涂鸦"
+          "name": "Cruise Royale",
+          "nameZh": "皇家游轮"
         },
         {
-          "name": "Mr. Treasure's Fortune",
-          "nameZh": "宝藏大冒险"
+          "name": "Lucky Clover Riches",
+          "nameZh": "幸运草之恋"
+        },
+        {
+          "name": "Mermaid Riches",
+          "nameZh": "人鱼公主"
+        },
+        {
+          "name": "Yakuza Honor",
+          "nameZh": "极道荣耀"
+        },
+        {
+          "name": "Tsar Treasures",
+          "nameZh": "沙皇宝藏"
+        },
+        {
+          "name": "Oishi Delights",
+          "nameZh": "美食夏日祭"
+        },
+        {
+          "name": "Oriental Prosperity",
+          "nameZh": "江山美景图"
+        },
+        {
+          "name": "Bakery Bonanza",
+          "nameZh": "烘焙总动员"
+        },
+        {
+          "name": "Wild Coaster",
+          "nameZh": "疯赚过山车"
+        },
+        {
+          "name": "Shark Bounty",
+          "nameZh": "鲨鱼赏金"
+        },
+        {
+          "name": "Thai River Wonders",
+          "nameZh": "水上泰神奇"
+        },
+        {
+          "name": "Win Win Won",
+          "nameZh": "旺旺旺"
+        },
+        {
+          "name": "Raider Jane's Crypt of Fortune",
+          "nameZh": "丽影奇兵之探秘埃及"
+        },
+        {
+          "name": "Rio Fantasia",
+          "nameZh": "里约嘉年华"
+        },
+        {
+          "name": "Jewels of Prosperity",
+          "nameZh": "金玉满堂"
+        },
+        {
+          "name": "Battleground Royale",
+          "nameZh": "绝地大逃杀"
+        },
+        {
+          "name": "Spirited Wonders",
+          "nameZh": "百鬼夜行"
+        },
+        {
+          "name": "Galactic Gems",
+          "nameZh": "星旅淘金"
+        },
+        {
+          "name": "Guardians of Ice and Fire",
+          "nameZh": "冰火双娇"
+        },
+        {
+          "name": "Alchemy Gold",
+          "nameZh": "炼金工坊"
+        },
+        {
+          "name": "Legendary Monkey King",
+          "nameZh": "美猴王传奇"
+        },
+        {
+          "name": "Hawaiian Tiki",
+          "nameZh": "夏威夷探奇"
+        },
+        {
+          "name": "Opera Dynasty",
+          "nameZh": "新国粹"
+        },
+        {
+          "name": "Gem Saviour Sword",
+          "nameZh": "宝石侠 - 大宝剑"
+        },
+        {
+          "name": "Honey Trap Of Diao Chan",
+          "nameZh": "夜戏貂蝉"
+        },
+        {
+          "name": "Crypto Gold",
+          "nameZh": "比特淘金"
+        },
+        {
+          "name": "Prosperity Lion",
+          "nameZh": "舞狮进宝"
+        },
+        {
+          "name": "Plushie Frenzy",
+          "nameZh": "抓抓乐"
+        },
+        {
+          "name": "Journey to the Wealth",
+          "nameZh": "嘻游记"
+        },
+        {
+          "name": "Vampire's Charm",
+          "nameZh": "德古拉女爵"
+        },
+        {
+          "name": "Gem Saviour Conquest",
+          "nameZh": "宝石侠 - 宝藏征途"
+        },
+        {
+          "name": "Geisha's Revenge",
+          "nameZh": "艺伎之刃"
+        },
+        {
+          "name": "Totem Wonders",
+          "nameZh": "图腾奇迹"
+        },
+        {
+          "name": "Emperor's Favour",
+          "nameZh": "皇上吉祥"
         },
         {
           "name": "Win Win Fish Prawn Crab",
           "nameZh": "发财鱼虾蟹"
         },
         {
-          "name": "Lucky Piggy",
-          "nameZh": "电玩金猪"
+          "name": "Gladiator's Glory",
+          "nameZh": "角斗士荣耀"
         },
         {
-          "name": "Wild Coaster",
-          "nameZh": "疯赚过山车"
+          "name": "Medusa",
+          "nameZh": "美杜莎1:雅典娜的诅咒"
+        },
+        {
+          "name": "Fortune Gods",
+          "nameZh": "横财来啦"
+        },
+        {
+          "name": "Mask Carnival",
+          "nameZh": "假面嘉年华"
+        },
+        {
+          "name": "Dragon Legend",
+          "nameZh": "鱼跃龙门"
+        },
+        {
+          "name": "Reel Love",
+          "nameZh": "亲爱的"
+        },
+        {
+          "name": "Emoji Riches",
+          "nameZh": "钞级表情包"
+        },
+        {
+          "name": "Bali Vacation",
+          "nameZh": "巴厘之旅"
+        },
+        {
+          "name": "Legend of Hou Yi",
+          "nameZh": "后羿射日"
+        },
+        {
+          "name": "Jack Frost's Winter",
+          "nameZh": "冰锋奇侠"
+        },
+        {
+          "name": "Mr. Hallow-Win",
+          "nameZh": "万圣狂欢夜"
+        },
+        {
+          "name": "Wild Heist Cashout",
+          "nameZh": "怪盗神偷"
+        },
+        {
+          "name": "Ninja vs Samurai",
+          "nameZh": "忍者vs武侍"
+        },
+        {
+          "name": "Incan Wonders",
+          "nameZh": "印加奇迹"
+        },
+        {
+          "name": "Flirting Scholar",
+          "nameZh": "唐伯虎点秋香"
+        },
+        {
+          "name": "Jurassic Kingdom",
+          "nameZh": "恐龙帝国"
         },
         {
           "name": "Skylight Wonders",
@@ -531,10 +535,6 @@
           "nameZh": "格林赏金糖果屋"
         },
         {
-          "name": "Safari Wilds",
-          "nameZh": "非洲大冒险"
-        },
-        {
           "name": "Galaxy Miner",
           "nameZh": "银河宝藏"
         },
@@ -547,24 +547,52 @@
           "nameZh": "魔豆传奇"
         },
         {
-          "name": "knockout Riches",
+          "name": "Knockout Riches",
           "nameZh": "拳击玫瑰"
-        },
-        {
-          "name": "Secrets Of Cleopatra",
-          "nameZh": "艳后之谜"
         },
         {
           "name": "Futebol Fever",
           "nameZh": "热血足球"
         },
         {
-          "name": "Fortune Horse",
-          "nameZh": "马上赢"
+          "name": "Secrets Of Cleopatra",
+          "nameZh": "艳后之谜"
         },
         {
-          "name": "Mythical Guardians",
-          "nameZh": "四大神兽"
+          "name": "Safari Wilds",
+          "nameZh": "非洲大冒险"
+        },
+        {
+          "name": "Cai Shen Wins"
+        },
+        {
+          "name": "Garuda Gems",
+          "nameZh": "神鹰宝石"
+        },
+        {
+          "name": "Hip Hop Panda"
+        },
+        {
+          "name": "Tree Of fortune"
+        },
+        {
+          "name": "Medusa 2"
+        },
+        {
+          "name": "Hood Wolf"
+        },
+        {
+          "name": "Symbols Of Egypt"
+        },
+        {
+          "name": "Lucky Clover Lady"
+        },
+        {
+          "name": "Pinata Wins",
+          "nameZh": "墨西哥狂欢"
+        },
+        {
+          "name": "Gem Saviour"
         }
       ]
     },
@@ -572,204 +600,112 @@
       "name": "Pragmatic",
       "games": [
         {
-          "name": "Shield of Sparta",
-          "nameZh": "斯巴达之盾"
-        },
-        {
-          "name": "Tigre Sortudo 1000",
-          "nameZh": "幸运虎1000"
-        },
-        {
-          "name": "Santa's Great Gifts",
-          "nameZh": "圣诞惊喜礼物"
-        },
-        {
           "name": "Touro Sortudo",
           "nameZh": "幸运牛"
         },
         {
-          "name": "Aztec Gems Megaways",
-          "nameZh": "古时代宝石 Megaways"
-        },
-        {
-          "name": "Ride The Lightning",
-          "nameZh": "驰骋闪电"
-        },
-        {
-          "name": "Blitz Super Wheel",
-          "nameZh": "疾风超级轮盘"
-        },
-        {
-          "name": "Viking Forge",
-          "nameZh": "维京锻造"
-        },
-        {
-          "name": "Big Bass Bonanza",
-          "nameZh": "疯狂大鲈鱼™"
-        },
-        {
-          "name": "The Money Men Megaways",
-          "nameZh": "大富豪Megaways™"
-        },
-        {
-          "name": "Demon Pots",
-          "nameZh": "魔法之壶"
-        },
-        {
-          "name": "8 Golden Dragon Challenge",
-          "nameZh": "8金龙挑战"
-        },
-        {
-          "name": "Fortunes of Aztec",
-          "nameZh": "啊兹特克财宝"
-        },
-        {
-          "name": "Infective Wild",
-          "nameZh": "狂野感染"
-        },
-        {
-          "name": "The Hand of Midas",
-          "nameZh": "迈达斯之手"
-        },
-        {
-          "name": "Gates of Olympus",
-          "nameZh": "奥林匹斯之门"
-        },
-        {
-          "name": "Wisdom of Athena",
-          "nameZh": "雅典娜的智慧"
-        },
-        {
-          "name": "Wild West Gold",
-          "nameZh": "西部牛仔黄金地段"
-        },
-        {
-          "name": "Cyclops Smash",
-          "nameZh": "独眼巨人猛击"
-        },
-        {
-          "name": "Pub Kings",
-          "nameZh": "酒吧之王"
-        },
-        {
-          "name": "Mustang Trail",
-          "nameZh": "野马踪迹"
-        },
-        {
-          "name": "Diamond Cascade",
-          "nameZh": "钻石瀑布"
-        },
-        {
-          "name": "The Dog House Multihold",
-          "nameZh": "汪汪之家多方位特控"
-        },
-        {
-          "name": "Spellbinding Mystery",
-          "nameZh": "魔法的奥秘"
-        },
-        {
-          "name": "Cash Box",
-          "nameZh": "金库宝藏"
-        },
-        {
-          "name": "Sky Bounty",
-          "nameZh": "海怪的高额赏金"
-        },
-        {
-          "name": "Sweet Bonanza",
-          "nameZh": "甜入心扉"
-        },
-        {
-          "name": "Hellvis Wild",
-          "nameZh": "野蛮恶魔"
-        },
-        {
-          "name": "Heist for the Golden Nuggets",
-          "nameZh": "金块大劫案"
-        },
-        {
-          "name": "888 Gold",
-          "nameZh": "888富贵"
+          "name": "Ratinho Sortudo",
+          "nameZh": "幸运鼠"
         },
         {
           "name": "Wild Wild Joker",
           "nameZh": "超狂野的小丑"
         },
         {
-          "name": "Jewel Rush",
-          "nameZh": "珍宝粉碎"
+          "name": "Fire Portals",
+          "nameZh": "火焰之界"
+        },
+        {
+          "name": "Red Hot Luck",
+          "nameZh": "红热好运"
+        },
+        {
+          "name": "Jeitinho Brasileiro",
+          "nameZh": "巴西方式"
+        },
+        {
+          "name": "Year Of The Dragon King",
+          "nameZh": "龙王之年"
+        },
+        {
+          "name": "Lucky S Wild Pub",
+          "nameZh": "疯狂好运酒吧"
+        },
+        {
+          "name": "Emotiwins",
+          "nameZh": "情绪双胞胎"
+        },
+        {
+          "name": "Big Bass Bonanza3 Reeler",
+          "nameZh": "疯狂大鲈鱼3轴轮"
+        },
+        {
+          "name": "Big Bass Vegas Double Down Deluxe",
+          "nameZh": "至尊双赢疯狂大鲈鱼"
+        },
+        {
+          "name": "Wheel O Gold",
+          "nameZh": "黄金之轮"
+        },
+        {
+          "name": "Lobster Bob SSea Food And Win It",
+          "nameZh": "鲍勃龙虾海鲜大餐"
+        },
+        {
+          "name": "Frozen Charms Megaways"
+        },
+        {
+          "name": "Money Stacks Megaways"
+        },
+        {
+          "name": "Chase For Glory"
+        },
+        {
+          "name": "5 Lions Megaways 2"
+        },
+        {
+          "name": "Release The Kraken Megaways"
+        },
+        {
+          "name": "5 Frozen Charms Megaways"
+        },
+        {
+          "name": "Elemental Gems Megaways",
+          "nameZh": "五行宝石 Megaways"
+        },
+        {
+          "name": "Snakes Ladders Snake Eyes",
+          "nameZh": "蛇和梯子：蛇眼"
+        },
+        {
+          "name": "The Dragon Tiger",
+          "nameZh": "龙虎榜"
+        },
+        {
+          "name": "Dancing Monkeys"
+        },
+        {
+          "name": "Big Bass Halloween 2",
+          "nameZh": "疯狂大鲈鱼万圣节2"
+        },
+        {
+          "name": "The Dog House Royal Hunt",
+          "nameZh": "汪汪之家 – 皇家狩猎"
+        },
+        {
+          "name": "Sleeping Dragon",
+          "nameZh": "沉睡之龙"
         },
         {
           "name": "Wild Wild Pearls",
           "nameZh": "狂暴珍珠"
         },
         {
-          "name": "Pirates Pub",
-          "nameZh": "海盗酒吧"
-        },
-        {
-          "name": "Aztec Treasure Hunt",
-          "nameZh": "阿兹特克秘密狩猎"
-        },
-        {
-          "name": "Congo Cash XL",
-          "nameZh": "刚果财富XL"
-        },
-        {
-          "name": "Gem Elevator",
-          "nameZh": "宝石天梯"
-        },
-        {
-          "name": "Greedy Fortune Pig",
-          "nameZh": "贪财猪"
-        },
-        {
-          "name": "Mystery Mice",
-          "nameZh": "神鼠"
-        },
-        {
-          "name": "Sticky Bees",
-          "nameZh": "黏性蜜蜂"
-        },
-        {
-          "name": "Savannah Legend",
-          "nameZh": "萨凡纳传奇"
-        },
-        {
-          "name": "Knight Hot Spotz",
-          "nameZh": "骑士热点"
-        },
-        {
-          "name": "Wild Wildebeest Wins",
-          "nameZh": "狂野羚羊大胜"
-        },
-        {
-          "name": "Excalibur Unleashed",
-          "nameZh": "圣剑出鞘"
-        },
-        {
-          "name": "Irish Crown",
-          "nameZh": "爱尔兰王冠"
-        },
-        {
-          "name": "Mining Rush",
-          "nameZh": "采矿热"
-        },
-        {
-          "name": "Oodles of Noodles",
-          "nameZh": "面面相趣"
-        },
-        {
-          "name": "Jasmine Dreams",
-          "nameZh": "阿拉伯之梦"
+          "name": "Big Bass Mission Fishin"
         },
         {
           "name": "Big Burger Load It up with Xtra Cheese",
           "nameZh": "汉堡巨无霸"
-        },
-        {
-          "name": "Wild Celebrity Bus Megaways",
-          "nameZh": "狂野名人大巴"
         },
         {
           "name": "Blade & Fangs",
@@ -780,247 +716,254 @@
           "nameZh": "炽热狂野"
         },
         {
-          "name": "Candy Jar Cluster",
+          "name": "Candy Jar Clusters",
           "nameZh": "糖果罐派对"
-        },
-        {
-          "name": "Aztec Powernudge",
-          "nameZh": "阿兹特克"
-        },
-        {
-          "name": "Christmas Big Bass Bonanza",
-          "nameZh": "圣诞大鲈鱼™"
-        },
-        {
-          "name": "Barnyard Megahays Megaways™",
-          "nameZh": "疯狂谷仓"
-        },
-        {
-          "name": "Big Bass Bonanza - Reel Action",
-          "nameZh": "疯狂大鲈鱼 – 即刻出动"
         },
         {
           "name": "Devilicious",
           "nameZh": "超级恶魔"
         },
         {
-          "name": "Dwarf & Dragon",
+          "name": "Dwarf Dragon",
           "nameZh": "矮人和龙"
         },
         {
-          "name": "Fire Stampede",
-          "nameZh": "热火暴走"
+          "name": "Resurrecting Riches",
+          "nameZh": "重振财富"
         },
         {
-          "name": "Heroic Spins",
-          "nameZh": "英雄旋转"
+          "name": "WitchHeart Megaways",
+          "nameZh": "魔女之心Megaways"
         },
         {
-          "name": "Ice Lobster",
-          "nameZh": "急冻龙虾"
+          "name": "Aztec Gems Megaways",
+          "nameZh": "古时代宝石 Megaways"
         },
         {
-          "name": "Club Tropicana",
-          "nameZh": "热带俱乐部"
+          "name": "Book Of Monsters"
         },
         {
-          "name": "Juicy Fruits Multihold",
-          "nameZh": "多汁水果多方持控"
+          "name": "CashSurge",
+          "nameZh": "现金暴增"
         },
         {
-          "name": "Loki’s Riches",
-          "nameZh": "洛基财富"
+          "name": "Blitz Super Wheel",
+          "nameZh": "疾风超级轮盘"
         },
         {
-          "name": "Mighty Munching Melons",
-          "nameZh": "大啖甜瓜"
+          "name": "Peppes Pepperoni Pizza Plaza"
         },
         {
-          "name": "Ripe Rewards",
-          "nameZh": "甜蜜奖赏"
-        },
-        {
-          "name": "The Dog House - Dog or Alive",
-          "nameZh": "汪汪之家 狗狗神气"
-        },
-        {
-          "name": "Fruity Treats",
-          "nameZh": "水果盛宴"
-        },
-        {
-          "name": "Frozen Tropics",
-          "nameZh": "冰冻热带"
-        },
-        {
-          "name": "Gold Oasis",
-          "nameZh": "黄金绿洲"
-        },
-        {
-          "name": "Wildies",
-          "nameZh": "甜蜜派对"
-        },
-        {
-          "name": "Moleionaire",
-          "nameZh": "百万富鼠"
-        },
-        {
-          "name": "Sugar Rush Xmas",
-          "nameZh": "极速糖果圣诞"
-        },
-        {
-          "name": "Ancient Island Megaways",
-          "nameZh": "远古岛"
-        },
-        {
-          "name": "Ding Dong Christmas Bells",
-          "nameZh": "圣诞响叮当"
-        },
-        {
-          "name": "Gates of Olympus 1000",
-          "nameZh": "奥林匹斯之门 1000"
-        },
-        {
-          "name": "Fangtastic Freespins",
-          "nameZh": "超劲爆免费旋转"
-        },
-        {
-          "name": "Medusa's Stone",
-          "nameZh": "美杜莎之石"
-        },
-        {
-          "name": "The Dog House – Royal Hunt",
-          "nameZh": "汪汪之家 – 皇家狩猎"
-        },
-        {
-          "name": "Badge Blitz",
-          "nameZh": "徽章闪电"
-        },
-        {
-          "name": "Sugar Supreme Powernudge",
-          "nameZh": "顶级糖果Powernudge"
-        },
-        {
-          "name": "Aztec Smash",
-          "nameZh": "阿兹特克猛击"
-        },
-        {
-          "name": "Sugar Rush 1000",
-          "nameZh": "极速糖果1000"
-        },
-        {
-          "name": "Joker's Jewels",
-          "nameZh": "小丑珠宝™"
-        },
-        {
-          "name": "Pot of Fortune",
-          "nameZh": "幸运之壶"
-        },
-        {
-          "name": "Timber Stacks",
-          "nameZh": "森林大冒险"
-        },
-        {
-          "name": "Fonzo’s Feline Fortunes",
-          "nameZh": "猫的丰盛财富"
-        },
-        {
-          "name": "Joker's Jewels Wild",
-          "nameZh": "百搭小丑珠宝"
+          "name": "Gates Of Olympus Super Scatter",
+          "nameZh": "奥林匹斯之门超神力"
         },
         {
           "name": "Big Bass Bonanza 1000",
           "nameZh": "疯狂大鲈鱼 1000"
         },
         {
-          "name": "Starlight Princess Pachi",
-          "nameZh": "星光公主帕奇"
+          "name": "Ancient Is land Megaways",
+          "nameZh": "远古岛"
         },
         {
-          "name": "Sweet Bonanza 1000",
-          "nameZh": "甜入心扉 1000"
+          "name": "Aztec Smash",
+          "nameZh": "阿兹特克猛击"
         },
         {
-          "name": "Buffalo King Untamed Megaways",
-          "nameZh": "王者野牛奔放Megaways™"
+          "name": "Badge Blitz",
+          "nameZh": "徽章闪电"
         },
         {
-          "name": "Hot To Burn Multiplier",
-          "nameZh": "热火燃烧暴增"
+          "name": "7 Clovers Of Fortune",
+          "nameZh": "7幸运草"
         },
         {
-          "name": "Hand of Midas 2",
-          "nameZh": "迈达斯之手 2"
-        },
-        {
-          "name": "Sweet Kingdom",
-          "nameZh": "甜心王国"
-        },
-        {
-          "name": "Crank it Up",
-          "nameZh": "全面启动"
-        },
-        {
-          "name": "Samurai Code",
-          "nameZh": "武士密码"
-        },
-        {
-          "name": "Dynamite Diggin Doug",
-          "nameZh": "劲爆矿工德哥"
-        },
-        {
-          "name": "Jackpot Hunter",
-          "nameZh": "奖金猎人"
+          "name": "Escape The Pyramid Fire Ice",
+          "nameZh": "逃脱金字塔 – 火与冰"
         },
         {
           "name": "Dragon King Hot Pots",
           "nameZh": "龙王火锅"
         },
         {
-          "name": "Yeti Quest",
-          "nameZh": "雪人探索"
+          "name": "Floating Dragon Year Of The Snake",
+          "nameZh": "鱼跃龙门 – 喜迎蛇年"
         },
         {
-          "name": "Wisdom of Athena 1000",
-          "nameZh": "雅典娜的智慧 1000"
+          "name": "Fangtastic Freespins",
+          "nameZh": "超劲爆免费旋转"
         },
         {
-          "name": "Eternal Empress – Freeze Time",
+          "name": "Fortune Hitn Roll",
+          "nameZh": "财富打带跑"
+        },
+        {
+          "name": "Release The Bison",
+          "nameZh": "释放野牛"
+        },
+        {
+          "name": "BigBass Secrets Of The Golden Lake"
+        },
+        {
+          "name": "Revenge Of Loki Megaways"
+        },
+        {
+          "name": "Bigger Bass Splash"
+        },
+        {
+          "name": "Eternal Empress Freeze Time",
           "nameZh": "永恒女皇 – 急冻时刻"
         },
         {
-          "name": "Gates Of Olympus 1000 Dice",
-          "nameZh": "奥林匹斯之门骰子"
+          "name": "Might of Freya Megaways"
         },
         {
-          "name": "Tigre Sortudo",
-          "nameZh": "幸运虎"
+          "name": "Mining Rush",
+          "nameZh": "采矿热"
         },
         {
-          "name": "Angel vs Sinner",
-          "nameZh": "天使与罪人"
+          "name": "Moleionaire",
+          "nameZh": "百万富鼠"
+        },
+        {
+          "name": "Oodles of Noodles",
+          "nameZh": "面面相趣"
+        },
+        {
+          "name": "Wild Wilde beest Wins",
+          "nameZh": "狂野羚羊大胜"
+        },
+        {
+          "name": "Wolf Gold Ultimate",
+          "nameZh": "野狼黄金终极"
+        },
+        {
+          "name": "Savannah Legend",
+          "nameZh": "萨凡纳传奇"
+        },
+        {
+          "name": "Fire Stampede",
+          "nameZh": "热火暴走"
+        },
+        {
+          "name": "Gem Elevator",
+          "nameZh": "宝石天梯"
+        },
+        {
+          "name": "Greedy Fortune Pig",
+          "nameZh": "贪财猪"
+        },
+        {
+          "name": "Heroic Spins",
+          "nameZh": "英雄旋转"
+        },
+        {
+          "name": "OViralata Caramelo",
+          "nameZh": "焦糖杂种"
+        },
+        {
+          "name": "Peppes Pepperoni Pizza Plaz"
+        },
+        {
+          "name": "Ice Lobster",
+          "nameZh": "急冻龙虾"
+        },
+        {
+          "name": "Juicy Fruits Multihold",
+          "nameZh": "多汁水果多方持控"
+        },
+        {
+          "name": "Lokis Riches",
+          "nameZh": "洛基财富"
+        },
+        {
+          "name": "Hot To Burn 7 Deadly Free Spins",
+          "nameZh": "热火燃烧 – 大力七旋斩"
+        },
+        {
+          "name": "Pot of Fortune",
+          "nameZh": "幸运之壶"
+        },
+        {
+          "name": "Ride The Lightning",
+          "nameZh": "驰骋闪电"
+        },
+        {
+          "name": "Mystery Mice",
+          "nameZh": "神鼠"
         },
         {
           "name": "Nile Fortune",
           "nameZh": "尼罗河财富"
         },
         {
-          "name": "7 Clovers of Fortune",
-          "nameZh": "7幸运草"
+          "name": "Ripe Rewards",
+          "nameZh": "甜蜜奖赏"
         },
         {
-          "name": "Himalayan Wild",
+          "name": "The Dog House Dogor Alive",
+          "nameZh": "汪汪之家 狗狗神气"
+        },
+        {
+          "name": "Sugar Supreme Powernudge",
+          "nameZh": "顶级糖果Powernudge"
+        },
+        {
+          "name": "Trees of Treasure",
+          "nameZh": "招财树"
+        },
+        {
+          "name": "Volcano Goddess"
+        },
+        {
+          "name": "Wildies",
+          "nameZh": "甜蜜派对"
+        },
+        {
+          "name": "Timber Stacks",
+          "nameZh": "森林大冒险"
+        },
+        {
+          "name": "Twilight Princess",
+          "nameZh": "暮光公主"
+        },
+        {
+          "name": "HimalayanWild",
           "nameZh": "喜马拉雅疯狂"
         },
         {
-          "name": "Candy Corner",
+          "name": "BigBassAmazonXtreme",
+          "nameZh": "疯狂大鲈鱼 – 亚马逊极限"
+        },
+        {
+          "name": "MedusasStone",
+          "nameZh": "美杜莎之石"
+        },
+        {
+          "name": "BrickHouseBonanza",
+          "nameZh": "财富堆砌"
+        },
+        {
+          "name": "CandyCorner",
           "nameZh": "糖果堆"
         },
         {
-          "name": "Chests of Cai Shen",
+          "name": "ChestsofCaiShen",
           "nameZh": "财神聚宝盒"
         },
         {
-          "name": "Tiny Toads",
+          "name": "ForgingWilds",
+          "nameZh": "狂野锻造"
+        },
+        {
+          "name": "Mustang Gold Megaways"
+        },
+        {
+          "name": "TheDogHouseMuttleyCrew-AG",
+          "nameZh": "汪汪之家 – 穆特利伙伴"
+        },
+        {
+          "name": "TinyToads",
           "nameZh": "小小蟾蜍"
         },
         {
@@ -1028,15 +971,32 @@
           "nameZh": "金字塔崛起"
         },
         {
-          "name": "Wolf Gold Ultimate",
-          "nameZh": "野狼黄金终极"
+          "name": "Fruity Treats",
+          "nameZh": "水果盛宴"
         },
         {
-          "name": "Gates of Olympus Xmas 1000",
-          "nameZh": "奥林匹斯之门圣诞 1000"
+          "name": "Strawberry Cocktail"
         },
         {
-          "name": "Good Luck & Good Fortune",
+          "name": "The Alter Ego"
+        },
+        {
+          "name": "Big Bass Keeping It Reel",
+          "nameZh": "疯狂大鲈鱼持续旋转"
+        },
+        {
+          "name": "Book Of Fallen"
+        },
+        {
+          "name": "Firebird Spirit",
+          "nameZh": "火鸟精神连接和搜集"
+        },
+        {
+          "name": "Triple Pot Gold",
+          "nameZh": "三金壶"
+        },
+        {
+          "name": "Good Luck Good Fortune",
           "nameZh": "鸿运当头"
         },
         {
@@ -1048,336 +1008,35 @@
           "nameZh": "大人物"
         },
         {
-          "name": "Towering Fortunes",
-          "nameZh": "摩天大楼"
-        },
-        {
-          "name": "Treasure Wild",
-          "nameZh": "疯狂宝藏™"
-        },
-        {
-          "name": "Gold Party®",
-          "nameZh": "黄金派对"
-        },
-        {
-          "name": "Rock Vegas Mega Hold & Spin",
-          "nameZh": "石头族赌城"
-        },
-        {
-          "name": "Queenie",
-          "nameZh": "女王"
-        },
-        {
-          "name": "Wild West Gold Megaways",
-          "nameZh": "西部牛仔黄金地段 Megaways™"
-        },
-        {
-          "name": "Clover Gold",
-          "nameZh": "黄金三叶草"
-        },
-        {
-          "name": "Sugar Rush",
-          "nameZh": "极速糖果"
-        },
-        {
-          "name": "Cleocatra",
-          "nameZh": "埃及神猫"
-        },
-        {
-          "name": "Gorilla Mayhem",
-          "nameZh": "暴怒猩猩"
-        },
-        {
-          "name": "Octobeer Fortunes",
-          "nameZh": "十月啤酒嘉年华"
-        },
-        {
-          "name": "Candy Stars",
-          "nameZh": "糖果星星"
-        },
-        {
-          "name": "Ratinho Sortudo",
-          "nameZh": "幸运鼠"
-        },
-        {
-          "name": "Hot Pepper™",
-          "nameZh": "辣椒狂热"
-        },
-        {
-          "name": "Cowboys Gold",
-          "nameZh": "黄金叛变™"
-        },
-        {
-          "name": "Wild Wild Riches",
-          "nameZh": "爱尔兰人宝藏™"
-        },
-        {
-          "name": "Rainbow Reels",
-          "nameZh": "彩虹转轴"
-        },
-        {
-          "name": "Lucky Lightning",
-          "nameZh": "幸运雷神™"
-        },
-        {
-          "name": "Zeus vs Hades - Gods of War",
-          "nameZh": "宙斯vs哈迪斯 众神之战"
-        },
-        {
-          "name": "Mochimon",
-          "nameZh": "麻糬宝贝"
-        },
-        {
-          "name": "Mystic Chief",
-          "nameZh": "神秘的酋长"
-        },
-        {
-          "name": "Wild Wild Bananas",
-          "nameZh": "狂野美味香蕉"
-        },
-        {
-          "name": "Aztec Gems",
-          "nameZh": "古时代宝石™"
-        },
-        {
-          "name": "Running Sushi",
-          "nameZh": "奔跑寿司"
-        },
-        {
-          "name": "Triple Tigers",
-          "nameZh": "三只老虎™"
-        },
-        {
-          "name": "Santa's Xmas Rush",
-          "nameZh": "极速圣诞快乐"
-        },
-        {
-          "name": "Curse of the Werewolf Megaways",
-          "nameZh": "狼人的诅咒 Megaways™"
-        },
-        {
-          "name": "Triple Pot Gold",
-          "nameZh": "三金壶"
-        },
-        {
-          "name": "Trees of Treasure",
-          "nameZh": "招财树"
-        },
-        {
-          "name": "Tundra's Fortune",
-          "nameZh": "极地财富"
-        },
-        {
-          "name": "Big Bass - Keeping it Reel",
-          "nameZh": "疯狂大鲈鱼持续旋转"
-        },
-        {
-          "name": "Firebird Spirit",
-          "nameZh": "火鸟精神连接和搜集"
-        },
-        {
-          "name": "The Dog House – Muttley Crew",
-          "nameZh": "汪汪之家 – 穆特利伙伴"
-        },
-        {
-          "name": "Sleeping Dragon",
-          "nameZh": "沉睡之龙"
-        },
-        {
           "name": "The Wild Gang",
           "nameZh": "野蛮帮派"
         },
         {
-          "name": "Twilight Princess",
-          "nameZh": "暮光公主"
+          "name": "Towering Fortunes",
+          "nameZh": "摩天大楼"
         },
         {
-          "name": "Gates Of Olympus Super Scatter",
-          "nameZh": "奥林匹斯之门超神力"
+          "name": "Angel Vs Sinner",
+          "nameZh": "天使与罪人"
         },
         {
-          "name": "Rainbow Gold",
-          "nameZh": "黄金彩虹"
+          "name": "Aztec Powernudge",
+          "nameZh": "阿兹特克"
         },
         {
-          "name": "Shining Hot 40",
-          "nameZh": "闪亮热火 40"
+          "name": "Barnyard Megahays Megaways",
+          "nameZh": "疯狂谷仓"
         },
         {
-          "name": "O Vira-lata Caramelo",
-          "nameZh": "焦糖杂种"
+          "name": "Aztec Treasure Hunt",
+          "nameZh": "阿兹特克秘密狩猎"
         },
         {
-          "name": "Jeitinho Brasileiro",
-          "nameZh": "巴西方式"
+          "name": "Congo Cash Xl",
+          "nameZh": "刚果财富XL"
         },
         {
-          "name": "Fire Portals",
-          "nameZh": "火焰之界"
-        },
-        {
-          "name": "Wheel O’Gold",
-          "nameZh": "黄金之轮"
-        },
-        {
-          "name": "Big Bass Vegas Double Down Deluxe",
-          "nameZh": "至尊双赢疯狂大鲈鱼"
-        },
-        {
-          "name": "Hot to Burn - 7 Deadly Free Spins",
-          "nameZh": "热火燃烧 – 大力七旋斩"
-        },
-        {
-          "name": "Year of the Dragon King",
-          "nameZh": "龙王之年"
-        },
-        {
-          "name": "Lucky’s Wild Pub",
-          "nameZh": "疯狂好运酒吧"
-        },
-        {
-          "name": "Dwarven Gold Deluxe",
-          "nameZh": "矮人黄金™"
-        },
-        {
-          "name": "Big Bass Bonanza 3 Reeler",
-          "nameZh": "疯狂大鲈鱼3轴轮"
-        },
-        {
-          "name": "Lobster Bob's Sea Food and Win lt",
-          "nameZh": "鲍勃龙虾海鲜大餐"
-        },
-        {
-          "name": "Red Hot Luck",
-          "nameZh": "红热好运"
-        },
-        {
-          "name": "Resurrecting Riches",
-          "nameZh": "重振财富"
-        },
-        {
-          "name": "Witch Heart Megaways",
-          "nameZh": "魔女之心Megaways"
-        },
-        {
-          "name": "Cash Surge",
-          "nameZh": "现金暴增"
-        },
-        {
-          "name": "Forging Wilds",
-          "nameZh": "狂野锻造"
-        },
-        {
-          "name": "Emotiwins",
-          "nameZh": "情绪双胞胎"
-        },
-        {
-          "name": "Ultra Hold and Spin",
-          "nameZh": "超级持续旋转™"
-        },
-        {
-          "name": "Three Star Fortune",
-          "nameZh": "三星报喜"
-        },
-        {
-          "name": "Wolf Gold",
-          "nameZh": "野狼黄金™"
-        },
-        {
-          "name": "3 Genie Wishes",
-          "nameZh": "3 个精灵愿望™"
-        },
-        {
-          "name": "Aztec Bonanza",
-          "nameZh": "阿兹特克 获利之道™"
-        },
-        {
-          "name": "Aztec Gems Deluxe",
-          "nameZh": "古时代宝石 加强版"
-        },
-        {
-          "name": "Barn Festival",
-          "nameZh": "农场嘉年华"
-        },
-        {
-          "name": "Zombie Carnival",
-          "nameZh": "丧尸嘉年华"
-        },
-        {
-          "name": "Big Bass Halloween 2",
-          "nameZh": "疯狂大鲈鱼万圣节2"
-        },
-        {
-          "name": "Floating Dragon Year of the Snake",
-          "nameZh": "鱼跃龙门 – 喜迎蛇年"
-        },
-        {
-          "name": "Brick House Bonanza",
-          "nameZh": "财富堆砌"
-        },
-        {
-          "name": "Release the Bison",
-          "nameZh": "释放野牛"
-        },
-        {
-          "name": "Big Bass Splash",
-          "nameZh": "大鲈鱼溅水"
-        },
-        {
-          "name": "Gems of Serengeti™",
-          "nameZh": "塞伦盖蒂之宝石"
-        },
-        {
-          "name": "Sweet Power Nudge",
-          "nameZh": "甜品派对"
-        },
-        {
-          "name": "Gravity Bonanza",
-          "nameZh": "重力鸿运"
-        },
-        {
-          "name": "Forge of Olympus",
-          "nameZh": "奥林匹斯锻造"
-        },
-        {
-          "name": "Piggy Bankers",
-          "nameZh": "小猪银行家"
-        },
-        {
-          "name": "Lobster Bob's Crazy Crab Shack",
-          "nameZh": "鲍勃龙虾的疯狂螃蟹屋"
-        },
-        {
-          "name": "Big Bass Amazon Xtreme",
-          "nameZh": "疯狂大鲈鱼 – 亚马逊极限"
-        },
-        {
-          "name": "Big Bass - Hold & Spinner",
-          "nameZh": "疯狂大鲈鱼 – 持控旋转"
-        },
-        {
-          "name": "Rabbit Garden",
-          "nameZh": "兔子乐园"
-        },
-        {
-          "name": "Bow of Artemis",
-          "nameZh": "狩猎女神之弓"
-        },
-        {
-          "name": "Big Bass Xmas Xtreme",
-          "nameZh": "疯狂大鲈鱼圣诞极限"
-        },
-        {
-          "name": "Penguins Christmas Party Time",
-          "nameZh": "企鹅圣诞派对"
-        },
-        {
-          "name": "Fortune Hit’n Roll",
-          "nameZh": "财富打带跑"
-        },
-        {
-          "name": "Escape the Pyramid - Fire & Ice",
-          "nameZh": "逃脱金字塔 – 火与冰"
+          "name": "Ding Dong Christmas Bells -AG"
         },
         {
           "name": "Monkey Warrior",
@@ -1412,6 +1071,10 @@
           "nameZh": "超级燃烧™"
         },
         {
+          "name": "Ultra Hold and Spin",
+          "nameZh": "超级持续旋转™"
+        },
+        {
           "name": "Joker King",
           "nameZh": "小丑王国"
         },
@@ -1436,12 +1099,26 @@
           "nameZh": "法力无边"
         },
         {
+          "name": "Cowboys Gold",
+          "nameZh": "黄金叛变™"
+        },
+        {
+          "name": "The Tiger Warrior"
+        },
+        {
           "name": "Mustang Gold",
           "nameZh": "黄金野马"
         },
         {
+          "name": "Hotfiesta"
+        },
+        {
           "name": "Dance Party",
           "nameZh": "跳舞趴"
+        },
+        {
+          "name": "Wild Wild Riches",
+          "nameZh": "爱尔兰人宝藏™"
         },
         {
           "name": "Hot to Burn Hold and Spin",
@@ -1450,6 +1127,10 @@
         {
           "name": "Empty the Bank",
           "nameZh": "盗空银行"
+        },
+        {
+          "name": "Lucky Lightning",
+          "nameZh": "幸运雷神™"
         },
         {
           "name": "Vegas Magic",
@@ -1480,6 +1161,10 @@
           "nameZh": "王者野牛Megaways"
         },
         {
+          "name": "Wild West Gold",
+          "nameZh": "西部牛仔黄金地段"
+        },
+        {
           "name": "Chicken Drop",
           "nameZh": "金鸡下蛋"
         },
@@ -1490,6 +1175,9 @@
         {
           "name": "Great Rhino Megaways",
           "nameZh": "巨大犀牛Megaways"
+        },
+        {
+          "name": "Sweet Bonanza Xmas"
         },
         {
           "name": "Extra Juicy",
@@ -1510,6 +1198,9 @@
         {
           "name": "The Tweety House",
           "nameZh": "禽鸟之屋"
+        },
+        {
+          "name": "5 Lions Megaways"
         },
         {
           "name": "Rise of Samurai Megaways",
@@ -1544,8 +1235,16 @@
           "nameZh": "招财鼠"
         },
         {
+          "name": "Three Star Fortune",
+          "nameZh": "三星报喜"
+        },
+        {
           "name": "Lucky Dragon Ball",
           "nameZh": "金龙吐珠"
+        },
+        {
+          "name": "5 Lions",
+          "nameZh": "雄狮"
         },
         {
           "name": "Ancient Egypt Classic",
@@ -1558,6 +1257,10 @@
         {
           "name": "Aztec Treasure",
           "nameZh": "阿兹特克秘宝"
+        },
+        {
+          "name": "Wolf Gold",
+          "nameZh": "野狼黄金™"
         },
         {
           "name": "Safari King",
@@ -1592,6 +1295,9 @@
           "nameZh": "百万$小猪"
         },
         {
+          "name": "Eight Dragons"
+        },
+        {
           "name": "5 Lions Dance",
           "nameZh": "五狮团拜"
         },
@@ -1616,11 +1322,11 @@
           "nameZh": "赏金猎人"
         },
         {
-          "name": "Hockey Attack™",
+          "name": "Hockey Attack?",
           "nameZh": "冰球竞赛"
         },
         {
-          "name": "Big Bass Bonanza Megaways™",
+          "name": "Big Bass Bonanza Megaways?",
           "nameZh": "疯狂大鲈鱼 Megaways"
         },
         {
@@ -1638,6 +1344,10 @@
         {
           "name": "Star Pirates Code",
           "nameZh": "星际海盗代码"
+        },
+        {
+          "name": "Mystic Chief",
+          "nameZh": "神秘的酋长"
         },
         {
           "name": "Day of Dead",
@@ -1716,6 +1426,9 @@
           "nameZh": "招财福猪"
         },
         {
+          "name": "Gold Rush"
+        },
+        {
           "name": "Dragon Kingdom",
           "nameZh": "龙之国度"
         },
@@ -1768,8 +1481,16 @@
           "nameZh": "吸血鬼vs狼"
         },
         {
+          "name": "3 Genie Wishes",
+          "nameZh": "3 个精灵愿望™"
+        },
+        {
           "name": "Hercules Son of Zeus",
           "nameZh": "宙斯之子赫拉克勒斯"
+        },
+        {
+          "name": "Aztec Bonanza",
+          "nameZh": "阿兹特克 获利之道™"
         },
         {
           "name": "Triple Dragons",
@@ -1800,12 +1521,20 @@
           "nameZh": "猴子狂想曲"
         },
         {
+          "name": "Triple Tigers",
+          "nameZh": "三只老虎™"
+        },
+        {
           "name": "Master Chen's Fortune",
           "nameZh": "陈师傅的财富"
         },
         {
           "name": "Hot to burn",
           "nameZh": "热火燃烧"
+        },
+        {
+          "name": "Dwarven Gold Deluxe",
+          "nameZh": "矮人黄金™"
         },
         {
           "name": "Great Reef",
@@ -1876,8 +1605,16 @@
           "nameZh": "街头赛车"
         },
         {
+          "name": "Aztec Gems Deluxe",
+          "nameZh": "古时代宝石 加强版"
+        },
+        {
           "name": "Jungle Gorilla",
           "nameZh": "深林之猩"
+        },
+        {
+          "name": "Curse of the Werewolf Megaways",
+          "nameZh": "狼人的诅咒 Megaways™"
         },
         {
           "name": "Star Bounty",
@@ -1992,36 +1729,40 @@
           "nameZh": "财神驾到"
         },
         {
-          "name": "New Year Tiger Treasures ™",
+          "name": "New Year Tiger Treasures ?",
           "nameZh": "虎虎生财"
         },
         {
-          "name": "Fortune of Giza™",
+          "name": "Fortune of Giza?",
           "nameZh": "埃及财富"
         },
         {
-          "name": "Gates of Valhalla™",
+          "name": "Gates of Valhalla?",
           "nameZh": "瓦尔哈拉之门"
         },
         {
-          "name": "Extra Juicy Megaways™",
+          "name": "Extra Juicy Megaways?",
           "nameZh": "额外多汁Megaways"
         },
         {
-          "name": "Magician's Secrets™",
+          "name": "Magician's Secrets?",
           "nameZh": "神秘的巫师"
         },
         {
-          "name": "Smugglers Cove™",
+          "name": "Smugglers Cove?",
           "nameZh": "走私者海湾"
         },
         {
-          "name": "Crystal Caverns Megaways™",
+          "name": "Crystal Caverns Megaways?",
           "nameZh": "水晶洞穴Megaways"
         },
         {
-          "name": "Super X™",
+          "name": "Super X?",
           "nameZh": "超级X"
+        },
+        {
+          "name": "Rock Vegas Mega Hold & Spin",
+          "nameZh": "石头族赌城"
         },
         {
           "name": "Cash Patrol",
@@ -2052,6 +1793,10 @@
           "nameZh": "斗牛嘉年华"
         },
         {
+          "name": "Rainbow Gold",
+          "nameZh": "黄金彩虹"
+        },
+        {
           "name": "Tic Tac Take",
           "nameZh": "井字游戏"
         },
@@ -2060,8 +1805,20 @@
           "nameZh": "迪斯科女士"
         },
         {
+          "name": "Queenie",
+          "nameZh": "女王"
+        },
+        {
+          "name": "Barn Festival",
+          "nameZh": "农场嘉年华"
+        },
+        {
           "name": "Chicken Chase",
           "nameZh": "农场追逐"
+        },
+        {
+          "name": "Wild West Gold Megaways",
+          "nameZh": "西部牛仔黄金地段 Megaways™"
         },
         {
           "name": "Drill That Gold",
@@ -2088,8 +1845,16 @@
           "nameZh": "城市大盗"
         },
         {
+          "name": "Zombie Carnival",
+          "nameZh": "丧尸嘉年华"
+        },
+        {
           "name": "North Guardians",
           "nameZh": "北境守护者"
+        },
+        {
+          "name": "Cleocatra",
+          "nameZh": "埃及神猫"
         },
         {
           "name": "Little Gem Hold and Spin",
@@ -2132,6 +1897,10 @@
           "nameZh": "闪亮热火 20"
         },
         {
+          "name": "Shining Hot 40",
+          "nameZh": "闪亮热火 40"
+        },
+        {
           "name": "Shining Hot 5",
           "nameZh": "闪亮热火 5"
         },
@@ -2146,6 +1915,18 @@
         {
           "name": "Hot To Burn Extreme",
           "nameZh": "极度热火燃烧"
+        },
+        {
+          "name": "Gorilla Mayhem",
+          "nameZh": "暴怒猩猩"
+        },
+        {
+          "name": "Octobeer Fortunes",
+          "nameZh": "十月啤酒嘉年华"
+        },
+        {
+          "name": "Big Bass Splash",
+          "nameZh": "大鲈鱼溅水"
         },
         {
           "name": "Fire Hot 100",
@@ -2184,12 +1965,19 @@
           "nameZh": "黑公牛"
         },
         {
+          "name": "Candy Stars",
+          "nameZh": "糖果星星"
+        },
+        {
           "name": "Crown of Fire",
           "nameZh": "王冠之火"
         },
         {
           "name": "Muertos Multiplier Megaways",
           "nameZh": "墨西哥亡灵节 Megaways"
+        },
+        {
+          "name": "Legend of Heroes"
         },
         {
           "name": "Striking Hot 5",
@@ -2220,15 +2008,33 @@
           "nameZh": "超级大鲈鱼暴风雨 – 圣诞鱼获"
         },
         {
+          "name": "Sweet PowerNudge?",
+          "nameZh": "甜品派对"
+        },
+        {
           "name": "Starlight Christmas",
           "nameZh": "星光圣诞系列"
         },
         {
-          "name": "Lucky Fishing Megaways™",
+          "name": "Gates of Gatotkaca?"
+        },
+        {
+          "name": "Gems of Serengeti?",
+          "nameZh": "塞伦盖蒂之宝石"
+        },
+        {
+          "name": "Shield of Sparta",
+          "nameZh": "斯巴达之盾"
+        },
+        {
+          "name": "Big Bass Bonanza Keeping it Reel"
+        },
+        {
+          "name": "Lucky Fishing Megaways?",
           "nameZh": "幸运捕鱼 Megaways"
         },
         {
-          "name": "5 Rabbits Megaways™",
+          "name": "5 Rabbits Megaways?",
           "nameZh": "5金兔 Megaways"
         },
         {
@@ -2236,12 +2042,24 @@
           "nameZh": "比萨！比萨？比萨"
         },
         {
-          "name": "Gates of Aztec™",
+          "name": "Gates of Aztec?",
           "nameZh": "阿茲特克之门"
         },
         {
-          "name": "Fury of Odin Megaways™",
+          "name": "Hot Pepper?",
+          "nameZh": "辣椒狂热"
+        },
+        {
+          "name": "Sweet PowerNudge",
+          "nameZh": "甜品派对"
+        },
+        {
+          "name": "Fury of Odin Megaways?",
           "nameZh": "奥丁之怒 Megaways"
+        },
+        {
+          "name": "Viking Forge",
+          "nameZh": "维京锻造"
         },
         {
           "name": "Grace of Ebisu",
@@ -2252,8 +2070,20 @@
           "nameZh": "星光公主 1000"
         },
         {
+          "name": "The Money Men Megaways",
+          "nameZh": "大富豪Megaways™"
+        },
+        {
+          "name": "Demon Pots",
+          "nameZh": "魔法之壶"
+        },
+        {
           "name": "John Hunter and the Book of Tut Megaways",
           "nameZh": "约翰 ・ 亨特之图特之书 Megaways"
+        },
+        {
+          "name": "8 Golden Dragon Challenge",
+          "nameZh": "8金龙挑战"
         },
         {
           "name": "Yi Sun Shin",
@@ -2264,12 +2094,28 @@
           "nameZh": "糖果闪电"
         },
         {
+          "name": "Fortunes of Aztec",
+          "nameZh": "啊兹特克财宝"
+        },
+        {
+          "name": "Infective Wild",
+          "nameZh": "狂野感染"
+        },
+        {
+          "name": "Gravity Bonanza",
+          "nameZh": "重力鸿运"
+        },
+        {
+          "name": "Rainbow Reels",
+          "nameZh": "彩虹转轴"
+        },
+        {
           "name": "Sweet Bonanza Dice",
           "nameZh": "甜入心扉骰子"
         },
         {
-          "name": "Big Bass Halloween",
-          "nameZh": "疯狂大鲈鱼万圣节"
+          "name": "Tundra's Fortune",
+          "nameZh": "极地财富"
         },
         {
           "name": "Cash Chips",
@@ -2288,116 +2134,492 @@
           "nameZh": "疯狂大鲈鱼持控旋转Megaways™"
         },
         {
+          "name": "Cyclops Smash",
+          "nameZh": "独眼巨人猛击"
+        },
+        {
           "name": "Saiyan Mania",
           "nameZh": "赛亚狂热"
         },
         {
-          "name": "Tundra's Fortune",
-          "nameZh": "极地财富"
+          "name": "Piggy Bankers",
+          "nameZh": "小猪银行家"
         },
         {
-          "name": "Fish Eye",
-          "nameZh": "埃及鱼之眼"
+          "name": "Pub Kings",
+          "nameZh": "酒吧之王"
         },
         {
-          "name": "Gods of Giza",
-          "nameZh": "吉萨之神"
-        },
-        {
-          "name": "Kingdom of the Dead",
-          "nameZh": "亡者王国"
-        },
-        {
-          "name": "Peak Power",
-          "nameZh": "极限能量"
-        },
-        {
-          "name": "Thunder vs Underworld",
-          "nameZh": "雷神大战冥界"
-        },
-        {
-          "name": "Fat Panda",
-          "nameZh": "肥宝熊猫"
-        },
-        {
-          "name": "Cyber Heist",
-          "nameZh": "赛博劫案"
-        },
-        {
-          "name": "Fruits of the Amazon",
-          "nameZh": "亚马逊果实"
-        },
-        {
-          "name": "Gates of Gatot Kaca 1000",
-          "nameZh": "印尼传奇迦多铎卡 1000"
-        },
-        {
-          "name": "African Elephant",
-          "nameZh": "非洲大象"
-        },
-        {
-          "name": "Lamp Of Infinity",
-          "nameZh": "无限神灯"
-        },
-        {
-          "name": "Mahjong X",
-          "nameZh": "麻将X"
-        },
-        {
-          "name": "The Knight King",
-          "nameZh": "骑士之王"
-        },
-        {
-          "name": "Monster Superlanche",
-          "nameZh": "怪物超人"
+          "name": "Mustang Trail",
+          "nameZh": "野马踪迹"
         },
         {
           "name": "Supermania",
           "nameZh": "超级狂热"
         },
         {
-          "name": "Fire Archer",
-          "nameZh": "热火弓箭手"
+          "name": "Diamond Cascade",
+          "nameZh": "钻石瀑布"
         },
         {
-          "name": "Holiday Ride",
-          "nameZh": "兜风假期"
+          "name": "Lobster Bob's Crazy Crab Shack",
+          "nameZh": "鲍勃龙虾的疯狂螃蟹屋"
+        },
+        {
+          "name": "3 Buzzing Wilds"
+        },
+        {
+          "name": "The Dog House Multihold",
+          "nameZh": "汪汪之家多方位特控"
+        },
+        {
+          "name": "Spellbinding Mystery",
+          "nameZh": "魔法的奥秘"
+        },
+        {
+          "name": "Cash Box",
+          "nameZh": "金库宝藏"
+        },
+        {
+          "name": "Sky Bounty",
+          "nameZh": "海怪的高额赏金"
+        },
+        {
+          "name": "Hellvis Wild",
+          "nameZh": "野蛮恶魔"
         },
         {
           "name": "Joker Race",
           "nameZh": "小丑赛跑"
         },
         {
-          "name": "Secret City Gold",
-          "nameZh": "神秘黄金之城"
+          "name": "Big Bass Amazon Xtreme",
+          "nameZh": "疯狂大鲈鱼 – 亚马逊极限"
         },
         {
-          "name": "Moonshot",
-          "nameZh": "登陆月球"
+          "name": "Heist for the Golden Nuggets",
+          "nameZh": "金块大劫案"
+        },
+        {
+          "name": "Fat Panda",
+          "nameZh": "肥宝熊猫"
+        },
+        {
+          "name": "Jewel Rush",
+          "nameZh": "珍宝粉碎"
+        },
+        {
+          "name": "Pirates Pub",
+          "nameZh": "海盗酒吧"
+        },
+        {
+          "name": "Frogs & Bugs"
+        },
+        {
+          "name": "Lamp Of Infinity",
+          "nameZh": "无限神灯"
         },
         {
           "name": "Robber Strike",
           "nameZh": "大盗反击"
         },
         {
-          "name": "Mahjong Wins 2",
-          "nameZh": "麻将大胜2"
+          "name": "Floating Dragon - Dragon Boat Festival"
+        },
+        {
+          "name": "Sticky Bees",
+          "nameZh": "黏性蜜蜂"
+        },
+        {
+          "name": "Knight Hot Spotz",
+          "nameZh": "骑士热点"
+        },
+        {
+          "name": "Excalibur Unleashed",
+          "nameZh": "圣剑出鞘"
+        },
+        {
+          "name": "Wild Bison Charge"
+        },
+        {
+          "name": "Holiday Ride",
+          "nameZh": "兜风假期"
+        },
+        {
+          "name": "Jasmine Dreams",
+          "nameZh": "阿拉伯之梦"
+        },
+        {
+          "name": "Kingdom of the Dead",
+          "nameZh": "亡者王国"
+        },
+        {
+          "name": "Cowboy Coins",
+          "nameZh": "牛仔金币"
+        },
+        {
+          "name": "Gods of Giza",
+          "nameZh": "吉萨之神"
+        },
+        {
+          "name": "Wild Celebrity Bus Megaways",
+          "nameZh": "狂野名人大巴"
         },
         {
           "name": "3 Dancing Monkeys",
           "nameZh": "3舞蹈猴子"
         },
         {
-          "name": "Mystery of the Orient",
-          "nameZh": "东方的奥妙"
+          "name": "African Elephant",
+          "nameZh": "非洲大象"
+        },
+        {
+          "name": "Big Bass - Hold & Spinner",
+          "nameZh": "疯狂大鲈鱼 – 持控旋转"
+        },
+        {
+          "name": "Moonshot",
+          "nameZh": "登陆月球"
         },
         {
           "name": "The Red Queen",
           "nameZh": "红桃王后"
         },
         {
-          "name": "Cowboy Coins",
-          "nameZh": "牛仔金币"
+          "name": "Fruits of the Amazon",
+          "nameZh": "亚马逊果实"
+        },
+        {
+          "name": "The Knight King",
+          "nameZh": "骑士之王"
+        },
+        {
+          "name": "Rabbit Garden",
+          "nameZh": "兔子乐园"
+        },
+        {
+          "name": "Mystery of the Orient",
+          "nameZh": "东方的奥妙"
+        },
+        {
+          "name": "Peak Power",
+          "nameZh": "极限能量"
+        },
+        {
+          "name": "Fire Archer",
+          "nameZh": "热火弓箭手"
+        },
+        {
+          "name": "Gatot Kaca's Fury"
+        },
+        {
+          "name": "Mochimon",
+          "nameZh": "麻糬宝贝"
+        },
+        {
+          "name": "Fish Eye",
+          "nameZh": "埃及鱼之眼"
+        },
+        {
+          "name": "Monster Superlanche",
+          "nameZh": "怪物超人"
+        },
+        {
+          "name": "Frozen Tropics",
+          "nameZh": "冰冻热带"
+        },
+        {
+          "name": "Gold Oasis",
+          "nameZh": "黄金绿洲"
+        },
+        {
+          "name": "Secret City Gold",
+          "nameZh": "神秘黄金之城"
+        },
+        {
+          "name": "Mammoth Gold Megaways"
+        },
+        {
+          "name": "Wild Wild Bananas",
+          "nameZh": "狂野美味香蕉"
+        },
+        {
+          "name": "Rujak Bonanza"
+        },
+        {
+          "name": "Big Bass Christmas Bash"
+        },
+        {
+          "name": "Mahjong X",
+          "nameZh": "麻将X"
+        },
+        {
+          "name": "Sugar Rush Xmas",
+          "nameZh": "极速糖果圣诞"
+        },
+        {
+          "name": "Ding Dong Christmas Bells",
+          "nameZh": "圣诞响叮当"
+        },
+        {
+          "name": "Gates of Olympus Dice"
+        },
+        {
+          "name": "Power of Ninja"
+        },
+        {
+          "name": "Train to Seoul"
+        },
+        {
+          "name": "Gates of Gatot Kaca 1000",
+          "nameZh": "印尼传奇迦多铎卡 1000"
+        },
+        {
+          "name": "Big Bass Day at the Races"
+        },
+        {
+          "name": "Rise of Samurai 4"
+        },
+        {
+          "name": "Cyber Heist",
+          "nameZh": "赛博劫案"
+        },
+        {
+          "name": "Starlight Princess Pachi",
+          "nameZh": "星光公主帕奇"
+        },
+        {
+          "name": "Buffalo King Untamed Megaways",
+          "nameZh": "王者野牛奔放Megaways™"
+        },
+        {
+          "name": "Hot To Burn Multiplier",
+          "nameZh": "热火燃烧暴增"
+        },
+        {
+          "name": "Hand of Midas 2",
+          "nameZh": "迈达斯之手 2"
+        },
+        {
+          "name": "Sweet Kingdom",
+          "nameZh": "甜心王国"
+        },
+        {
+          "name": "Crank it Up",
+          "nameZh": "全面启动"
+        },
+        {
+          "name": "Samurai Code",
+          "nameZh": "武士密码"
+        },
+        {
+          "name": "Dynamite Diggin Doug",
+          "nameZh": "劲爆矿工德哥"
+        },
+        {
+          "name": "Joker's Jewels Hot"
+        },
+        {
+          "name": "Jackpot Hunter",
+          "nameZh": "奖金猎人"
+        },
+        {
+          "name": "Bow of Artemis",
+          "nameZh": "狩猎女神之弓"
+        },
+        {
+          "name": "Money Stacks"
+        },
+        {
+          "name": "Dragon Gold 88"
+        },
+        {
+          "name": "Running Sushi",
+          "nameZh": "奔跑寿司"
+        },
+        {
+          "name": "Yeti Quest",
+          "nameZh": "雪人探索"
+        },
+        {
+          "name": "Wisdom of Athena 1000",
+          "nameZh": "雅典娜的智慧 1000"
+        },
+        {
+          "name": "Mahjong Wins 3 - Black Scatter"
+        },
+        {
+          "name": "River of Styx"
+        },
+        {
+          "name": "Barbar"
+        },
+        {
+          "name": "Thunder vs Underworld",
+          "nameZh": "雷神大战冥界"
+        },
+        {
+          "name": "Games in Olympus"
+        },
+        {
+          "name": "Devil Joker"
+        },
+        {
+          "name": "Gates of LeoVegas 1000"
+        },
+        {
+          "name": "Mahjong Wins 2",
+          "nameZh": "麻将大胜2"
+        },
+        {
+          "name": "Puffers vs Sharks"
+        },
+        {
+          "name": "The Green Sun"
+        },
+        {
+          "name": "Big Bass Xmas Xtreme",
+          "nameZh": "疯狂大鲈鱼圣诞极限"
+        },
+        {
+          "name": "Penguins Christmas Party Time",
+          "nameZh": "企鹅圣诞派对"
+        },
+        {
+          "name": "Santa's Xmas Rush",
+          "nameZh": "极速圣诞快乐"
+        },
+        {
+          "name": "Jajanan Pasar"
+        },
+        {
+          "name": "Pirate Quest 1000"
+        },
+        {
+          "name": "Mighty Hercules"
+        },
+        {
+          "name": "Zeus vs Hades - Gods of War",
+          "nameZh": "宙斯vs哈迪斯 众神之战"
+        },
+        {
+          "name": "Gates of Olympus",
+          "nameZh": "奥林匹斯之门"
+        },
+        {
+          "name": "Tigre Sortudo",
+          "nameZh": "幸运虎"
+        },
+        {
+          "name": "Sweet Bonanza 1000",
+          "nameZh": "甜入心扉 1000"
+        },
+        {
+          "name": "Sugar Rush 1000",
+          "nameZh": "极速糖果1000"
+        },
+        {
+          "name": "Sugar Rush",
+          "nameZh": "极速糖果"
+        },
+        {
+          "name": "Gold Party®",
+          "nameZh": "黄金派对"
+        },
+        {
+          "name": "Gates of Olympus 1000",
+          "nameZh": "奥林匹斯之门 1000"
+        },
+        {
+          "name": "Sweet Bonanza",
+          "nameZh": "甜入心扉"
+        },
+        {
+          "name": "Santas Great Gifts",
+          "nameZh": "圣诞惊喜礼物"
+        },
+        {
+          "name": "Big Bass Bonanza",
+          "nameZh": "疯狂大鲈鱼™"
+        },
+        {
+          "name": "Clover Gold",
+          "nameZh": "黄金三叶草"
+        },
+        {
+          "name": "Joker's Jewels",
+          "nameZh": "小丑珠宝™"
+        },
+        {
+          "name": "Treasure Wild",
+          "nameZh": "疯狂宝藏™"
+        },
+        {
+          "name": "Christmas Big Bass Bonanza",
+          "nameZh": "圣诞大鲈鱼™"
+        },
+        {
+          "name": "Tigre Sortudo 1000",
+          "nameZh": "幸运虎1000"
+        },
+        {
+          "name": "Gates Of Olympus 1000 Dice",
+          "nameZh": "奥林匹斯之门骰子"
+        },
+        {
+          "name": "Fonzos Feline Fortunes",
+          "nameZh": "猫的丰盛财富"
+        },
+        {
+          "name": "Irish Crown",
+          "nameZh": "爱尔兰王冠"
+        },
+        {
+          "name": "Gates of Olympus Xmas 1000",
+          "nameZh": "奥林匹斯之门圣诞 1000"
+        },
+        {
+          "name": "888 Gold",
+          "nameZh": "888富贵"
+        },
+        {
+          "name": "Joker's Jewels Wild",
+          "nameZh": "百搭小丑珠宝"
+        },
+        {
+          "name": "Big Bass Bonanza Reel Action",
+          "nameZh": "疯狂大鲈鱼 – 即刻出动"
+        },
+        {
+          "name": "Mighty Munching Melons",
+          "nameZh": "大啖甜瓜"
+        },
+        {
+          "name": "Big Bass Halloween",
+          "nameZh": "疯狂大鲈鱼万圣节"
+        },
+        {
+          "name": "Wisdom of Athena",
+          "nameZh": "雅典娜的智慧"
+        },
+        {
+          "name": "Club Tropicana",
+          "nameZh": "热带俱乐部"
+        },
+        {
+          "name": "The Hand of Midas",
+          "nameZh": "迈达斯之手"
+        },
+        {
+          "name": "Aztec Gems",
+          "nameZh": "古时代宝石™"
+        },
+        {
+          "name": "Forge of Olympus",
+          "nameZh": "奥林匹斯锻造"
+        },
+        {
+          "name": "Lucky Tiger"
         }
       ]
     },
@@ -2405,103 +2627,135 @@
       "name": "Evoplay",
       "games": [
         {
-          "name": "Budai Reels"
+          "name": "Budai Reels",
+          "nameZh": "布袋和尚"
         },
         {
-          "name": "Elven Princesses"
+          "name": "Elven Princesses",
+          "nameZh": "精灵公主"
         },
         {
-          "name": "Wild Overlords Bonus Buy"
+          "name": "Wild Overlords Bonus Buy",
+          "nameZh": "狂野霸主"
         },
         {
-          "name": "The Greatest Catch Bonus Buy"
+          "name": "The Greatest Catch Bonus Buy",
+          "nameZh": "终极捕获"
         },
         {
-          "name": "Gold Of Sirens"
+          "name": "Gold Of Sirens",
+          "nameZh": "塞壬黄金"
         },
         {
-          "name": "Tree of Light: Fabled Fruits"
+          "name": "Tree of Light: Fabled Fruits",
+          "nameZh": "光之树：传奇水果"
         },
         {
-          "name": "The Greatest Catch"
+          "name": "The Greatest Catch",
+          "nameZh": "终极捕获"
         },
         {
-          "name": "Sweet Sugar"
+          "name": "Sweet Sugar",
+          "nameZh": "甜蜜糖果"
         },
         {
           "name": "Candy Dreams Sweet Planet"
         },
         {
-          "name": "Dragons Tavern Bonus Buy"
+          "name": "Dragons Tavern Bonus Buy",
+          "nameZh": "巨龙酒馆"
         },
         {
-          "name": "Temple Of Thunder"
+          "name": "Temple Of Thunder",
+          "nameZh": "雷霆神殿"
         },
         {
-          "name": "Camino De Chili"
+          "name": "Camino De Chili",
+          "nameZh": "辣椒之路"
         },
         {
-          "name": "Money Minter"
+          "name": "Money Minter",
+          "nameZh": "财富铸造者"
         },
         {
-          "name": "Fruit Super Nova 100"
+          "name": "Fruit Super Nova 100",
+          "nameZh": "水果超新星100"
         },
         {
-          "name": "Unlimited Wishes"
+          "name": "Unlimited Wishes",
+          "nameZh": "无限愿望"
         },
         {
-          "name": "Christmas Reach"
+          "name": "Christmas Reach",
+          "nameZh": "圣诞奇缘"
         },
         {
-          "name": "Wild Overlords"
+          "name": "Wild Overlords",
+          "nameZh": "狂野霸主"
         },
         {
-          "name": "Juicy Gems Bonus Buy"
+          "name": "Juicy Gems Bonus Buy",
+          "nameZh": "多汁宝石"
         },
         {
-          "name": "Juicy Gems"
+          "name": "Juicy Gems",
+          "nameZh": "多汁宝石"
         },
         {
-          "name": "Fruit Super Nova 80"
+          "name": "Fruit Super Nova 80",
+          "nameZh": "水果超新星80"
         },
         {
-          "name": "Ice Mania"
+          "name": "Ice Mania",
+          "nameZh": "冰雪狂欢"
         },
         {
-          "name": "Fruit Super Nova 60"
+          "name": "Fruit Super Nova 60",
+          "nameZh": "水果超新星60"
         },
         {
-          "name": "Shadow Of Luxor"
+          "name": "Shadow Of Luxor",
+          "nameZh": "卢克索之影"
         },
         {
-          "name": "Wealth Bells 40"
+          "name": "Wealth Bells 40",
+          "nameZh": "财富铃铛40"
         },
         {
-          "name": "Young Buffalo Coins Special"
+          "name": "Young Buffalo Coins Special",
+          "nameZh": "小野牛金币"
         },
         {
-          "name": "Flame of Ra"
+          "name": "Flame of Ra",
+          "nameZh": "拉神之焰"
         },
         {
-          "name": "Safari Coins"
+          "name": "Safari Coins",
+          "nameZh": "丛林金币"
         },
         {
-          "name": "Crimson Crown"
+          "name": "Crimson Crown",
+          "nameZh": "绯红王冠"
         },
         {
-          "name": "Budai Reels Bonus Buy"
+          "name": "Budai Reels Bonus Buy",
+          "nameZh": "布袋和尚"
         },
         {
-          "name": "Valley Of Dreams"
+          "name": "Valley Of Dreams",
+          "nameZh": "梦幻山谷"
         },
         {
-          "name": "Temple Of Dead"
+          "name": "Temple Of Dead",
+          "nameZh": "亡者神殿"
         },
         {
-          "name": "Curse Of The Pharaoh"
+          "name": "Curse Of The Pharaoh",
+          "nameZh": "法老诅咒"
         },
         {
-          "name": "Ellens Fortune"
+          "name": "Ellens Fortune",
+          "nameZh": "艾伦的财富"
         },
         {
           "name": "Curse Of The Pharaoh Bonus Buy"
@@ -2510,34 +2764,42 @@
           "name": "Christmas Reach Bonus Buy"
         },
         {
-          "name": "Liberty Fireworks"
+          "name": "Liberty Fireworks",
+          "nameZh": "自由烟火"
         },
         {
           "name": "Lu Fu Vortex"
         },
         {
-          "name": "Juicy Fruit Coins Hold and Win"
+          "name": "Juicy Fruit Coins Hold and Win",
+          "nameZh": "多汁水果金币"
         },
         {
-          "name": "Penalty Shoot-Out: Super Spin"
+          "name": "Penalty Shoot-Out: Super Spin",
+          "nameZh": "点球大战"
         },
         {
           "name": "Temple of Thunder III"
         },
         {
-          "name": "Ultra Reels Fruteria"
+          "name": "Ultra Reels Fruteria",
+          "nameZh": "水果乐园"
         },
         {
-          "name": "Heart of Africa: Lion Way"
+          "name": "Heart of Africa: Lion Way",
+          "nameZh": "非洲之心：狮王之路"
         },
         {
-          "name": "Jackmaster Fruits"
+          "name": "Jackmaster Fruits",
+          "nameZh": "杰克大师水果乐"
         },
         {
-          "name": "3 Bunny Pots Bonanza"
+          "name": "3 Bunny Pots Bonanza",
+          "nameZh": "三兔聚宝盆"
         },
         {
-          "name": "Jolt Circuit"
+          "name": "Jolt Circuit",
+          "nameZh": "电击赛道"
         },
         {
           "name": "Mystic Totems"
@@ -2552,348 +2814,242 @@
           "name": "Love and Luck Joker"
         },
         {
-          "name": "Three Trojan Horses"
+          "name": "Three Trojan Horses",
+          "nameZh": "三匹特洛伊木马"
         },
         {
-          "name": "Train of Riches: Capital Express"
+          "name": "Train of Riches: Capital Express",
+          "nameZh": "财富列车：首都快车"
         },
         {
           "name": "Luck Reactor"
         },
         {
-          "name": "3 Crowns: Coin Hunt"
+          "name": "3 Crowns: Coin Hunt",
+          "nameZh": "三皇冠：金币猎手"
         },
         {
-          "name": "Imperial Relics: Three Pots"
+          "name": "Imperial Relics: Three Pots",
+          "nameZh": "帝国遗珍：三壶奇宝"
         },
         {
           "name": "Young Deer Song"
         },
         {
-          "name": "Basket Bounty"
+          "name": "Basket Bounty",
+          "nameZh": "丰收之篮"
         },
         {
-          "name": "Young Eagle Song"
+          "name": "Young Eagle Song",
+          "nameZh": "幼鹰之歌"
         },
         {
           "name": "Beanstalk Magic Treasures"
         },
         {
-          "name": "Trick or Treat Joker"
+          "name": "Trick or Treat Joker",
+          "nameZh": "不给糖就捣蛋：小丑"
         },
         {
-          "name": "Fogo Do Brasil 777"
+          "name": "Fogo Do Brasil 777",
+          "nameZh": "巴西烈焰777"
         },
         {
-          "name": "Ignis Rex"
+          "name": "Ignis Rex",
+          "nameZh": "烈焰之王"
         },
         {
-          "name": "Winter Star"
+          "name": "Winter Star",
+          "nameZh": "冬日之星"
         },
         {
-          "name": "Hot Mania"
+          "name": "Hot Mania",
+          "nameZh": "火辣狂欢"
         }
       ]
     },
     {
-      "name": "CP Games",
+      "name": "3 Oaks Gaming",
       "games": [
         {
-          "name": "LuckyCat II",
-          "nameZh": "SLOT"
+          "name": "Supreme Diamond Xxl"
         },
         {
-          "name": "Crazy Birds",
-          "nameZh": "SLOT"
+          "name": "Super Hotfire Diamonds"
         },
         {
-          "name": "Sunshine Coast",
-          "nameZh": "SLOT"
+          "name": "4 Fortune Clovers"
         },
         {
-          "name": "Beach Fun",
-          "nameZh": "SLOT"
+          "name": "4 Clover Pots"
         },
         {
-          "name": "Jurassic Jungle",
-          "nameZh": "SLOT"
+          "name": "3 Olymp Fortunes"
         },
         {
-          "name": "Lucky Cat",
-          "nameZh": "SLOT"
+          "name": "Purple Diamond"
         },
         {
-          "name": "Jungle Kings",
-          "nameZh": "SLOT"
+          "name": "4 Fairy Flowers"
         },
         {
-          "name": "Magic Scroll",
-          "nameZh": "SLOT"
+          "name": "4 Wolf Drums"
         },
         {
-          "name": "Bee Workshop",
-          "nameZh": "SLOT"
+          "name": "Chili Coins"
         },
         {
-          "name": "Club Goddess",
-          "nameZh": "SLOT"
+          "name": "4 Pots Of Egypt"
         },
         {
-          "name": "Lucky Santa",
-          "nameZh": "SLOT"
+          "name": "Lord Of Thunder"
         },
         {
-          "name": "Lucky Dragon",
-          "nameZh": "SLOT"
+          "name": "4 African Drums"
         },
         {
-          "name": "Crazy Piggy",
-          "nameZh": "SLOT"
+          "name": "Power Sun Xxl"
         },
         {
-          "name": "Farm Town",
-          "nameZh": "SLOT"
+          "name": "Magic Clovers"
         },
         {
-          "name": "Crazy 777",
-          "nameZh": "SLOT"
+          "name": "Dancing Joker"
         },
         {
-          "name": "Lucky777",
-          "nameZh": "SLOT"
+          "name": "3 Aztec Temples"
         },
         {
-          "name": "Mermaid",
-          "nameZh": "SLOT"
+          "name": "Power Sun"
         },
         {
-          "name": "Ocean GO",
-          "nameZh": "SLOT"
+          "name": "3 Clover Pots Extra"
         },
         {
-          "name": "Christmas Gift",
-          "nameZh": "SLOT"
+          "name": "3 African Drums"
         },
         {
-          "name": "Crazy Gems",
-          "nameZh": "SLOT"
+          "name": "Lava Coins"
         },
         {
-          "name": "Halloween Meow",
-          "nameZh": "SLOT"
+          "name": "3 Pots Of Egypt"
         },
         {
-          "name": "Sharpshooter",
-          "nameZh": "SLOT"
+          "name": "Hot Fire Fruits"
         },
         {
-          "name": "Maya Treasure",
-          "nameZh": "SLOT"
+          "name": "Fortune Globe"
         },
         {
-          "name": "Jungle Party",
-          "nameZh": "SLOT"
+          "name": "Super Hot Chilli"
         },
         {
-          "name": "Treasure Hunt",
-          "nameZh": "SLOT"
+          "name": "Golden Teapot"
         },
         {
-          "name": "Jungle Gems",
-          "nameZh": "SLOT"
+          "name": "3 China Pots"
         },
         {
-          "name": "Lucky Wheel",
-          "nameZh": "SLOT"
+          "name": "3 Clover Pots"
         },
         {
-          "name": "Cyber GO",
-          "nameZh": "SLOT"
+          "name": "Little Farm"
         },
         {
-          "name": "Fishing Go",
-          "nameZh": "SLOT"
+          "name": "3 Egypt Chests"
         },
         {
-          "name": "Coin Master Go",
-          "nameZh": "SLOT"
+          "name": "Sun Of Egypt 4"
         },
         {
-          "name": "Jungle Treasure",
-          "nameZh": "SLOT"
+          "name": "Gold Nuggets"
         },
         {
-          "name": "Lucky Panda",
-          "nameZh": "SLOT"
+          "name": "Grab More Gold"
         },
         {
-          "name": "Crazy Halloween",
-          "nameZh": "SLOT"
+          "name": "3 Hot Chillies"
         },
         {
-          "name": "Jungle Fruit",
-          "nameZh": "SLOT"
+          "name": "777 Coins"
         },
         {
-          "name": "EDM Mania",
-          "nameZh": "SLOT"
+          "name": "Black Wolf 2"
         },
         {
-          "name": "Freedom Day",
-          "nameZh": "SLOT"
+          "name": "Green Chilli 2"
         },
         {
-          "name": "Blessing of Ice and Fire",
-          "nameZh": "SLOT"
+          "name": "More Magic Apple"
         },
         {
-          "name": "Fortune Panda",
-          "nameZh": "SLOT"
+          "name": "Sunlight Princess"
         },
         {
-          "name": "Rio Carnival",
-          "nameZh": "SLOT"
-        }
-      ]
-    },
-    {
-      "name": "WG Games",
-      "games": [
-        {
-          "name": "Mahjong Ways 2",
-          "nameZh": "麻将胡了2"
-        },
-        {
-          "name": "Super máquina de frutas",
-          "nameZh": "超级水果机"
-        },
-        {
-          "name": "Margem da Água",
-          "nameZh": "水浒传"
-        },
-        {
-          "name": "Mais fortuna e riqueza",
-          "nameZh": "多福多财"
-        },
-        {
-          "name": "Leopard of Gold",
-          "nameZh": "金钱豹"
-        },
-        {
-          "name": "Fortune Toucan",
-          "nameZh": "巨富鸟"
-        },
-        {
-          "name": "Mr Turtle",
-          "nameZh": "海龟先生"
-        },
-        {
-          "name": "Lucky Dog",
-          "nameZh": "旺财狗"
-        },
-        {
-          "name": "Dragon vs Tiger",
-          "nameZh": "龙争虎斗"
-        },
-        {
-          "name": "Treasure Marmosets",
-          "nameZh": "狨猴寻宝"
-        },
-        {
-          "name": "Samba Dance",
-          "nameZh": "桑巴舞会"
-        },
-        {
-          "name": "Festival of the Saints",
-          "nameZh": "圣徒狂欢"
-        },
-        {
-          "name": "Animal Kingdom",
-          "nameZh": "动物王国"
+          "name": "Rio Gems"
         },
         {
-          "name": "Fishing Master",
-          "nameZh": "钓鱼大师"
+          "name": "Hit More Gold"
         },
         {
-          "name": "Black Myth: Wukong",
-          "nameZh": "黑神话悟空"
+          "name": "Green Chilli"
         },
         {
-          "name": "Fortune Tiger",
-          "nameZh": "虎虎生财"
+          "name": "Big Heist"
         },
         {
-          "name": "Fortune Ox",
-          "nameZh": "十倍金牛"
+          "name": "Gold Express"
         },
         {
-          "name": "Fortune Rabbit",
-          "nameZh": "金钱兔"
+          "name": "Tiger Jungle"
         },
         {
-          "name": "Dragon's Treasure",
-          "nameZh": "寻龙夺宝"
+          "name": "Wolf Night"
         },
         {
-          "name": "Dragon's Treasure 2",
-          "nameZh": "寻龙夺宝2"
+          "name": "Hit The Gold"
         },
         {
-          "name": "Mahjong Ways",
-          "nameZh": "麻将胡了"
+          "name": "3 Coins"
         },
         {
-          "name": "Treasure Dragon",
-          "nameZh": "金龙宝藏"
+          "name": "Sun Of Egypt 2"
         },
         {
-          "name": "Treasure Bowl",
-          "nameZh": "聚宝盆"
+          "name": "Scarab Temple"
         },
         {
-          "name": "Fortune Rabbit 2",
-          "nameZh": "金钱兔 2"
+          "name": "15 Dragon Pearls"
         },
         {
-          "name": "Fortune Mouse",
-          "nameZh": "鼠鼠福福"
+          "name": "Aztec Sun"
         },
         {
-          "name": "Coco’s Riches",
-          "nameZh": "寻梦亡灵节"
+          "name": "Moon Sisters"
         },
         {
-          "name": "Wild Bounty Showdown",
-          "nameZh": "赏金大对决"
+          "name": "Sun Of Egypt"
         },
         {
-          "name": "Super Fruits Slot 2",
-          "nameZh": "超级水果机2"
+          "name": "Super China Pots"
         },
         {
-          "name": "Pirates Treasure",
-          "nameZh": "海盗宝藏"
+          "name": "Space Coins"
         },
         {
-          "name": "Crazy777",
-          "nameZh": "疯狂777"
+          "name": "3 Super Hot Chillies"
         },
         {
-          "name": "Dragon Hatch",
-          "nameZh": "寻龙探宝"
+          "name": "Grab The Gold"
         },
         {
-          "name": "Fortune Snake",
-          "nameZh": "金蛇招财"
+          "name": "Magic Apple 2"
         },
         {
-          "name": "Super Ace",
-          "nameZh": "超级王牌"
+          "name": "Sun Of Egypt 3"
         },
         {
-          "name": "Fortune Gems",
-          "nameZh": "迦罗宝石"
+          "name": "Book Of Sun Multichance"
         }
       ]
     },
@@ -2901,36 +3057,11 @@
       "name": "JILI",
       "games": [
         {
-          "name": "Roma X",
-          "nameZh": "罗马X"
+          "name": "fortuneGems1",
+          "nameZh": "迦罗宝石"
         },
         {
-          "name": "SevenSevenSeven",
-          "nameZh": "极速777"
-        },
-        {
-          "name": "Wild Racer",
-          "nameZh": "极速狂飙"
-        },
-        {
-          "name": "Golden Empire",
-          "nameZh": "黄金帝国"
-        },
-        {
-          "name": "Ali Baba",
-          "nameZh": "阿里巴巴"
-        },
-        {
-          "name": "Bone Fortune",
-          "nameZh": "庆典之月"
-        },
-        {
-          "name": "World Cup",
-          "nameZh": "世界杯"
-        },
-        {
-          "name": "Book Of Gold",
-          "nameZh": "黄金之书"
+          "name": "superAce"
         },
         {
           "name": "Charge Buffalo",
@@ -2941,48 +3072,111 @@
           "nameZh": "疯狂777"
         },
         {
+          "name": "Boxing King",
+          "nameZh": "拳王"
+        },
+        {
           "name": "Fa Fa Fa",
           "nameZh": "极速发发发"
         },
         {
-          "name": "Neko Fortune",
-          "nameZh": "招财猫"
+          "name": "fortuneGems2",
+          "nameZh": "迦罗宝石2"
+        },
+        {
+          "name": "Ali Baba",
+          "nameZh": "阿里巴巴"
+        },
+        {
+          "name": "moneyComing",
+          "nameZh": "疯狂钱来也"
+        },
+        {
+          "name": "Money Coming",
+          "nameZh": "疯狂钱来也"
+        },
+        {
+          "name": "superRich",
+          "nameZh": "真有钱"
+        },
+        {
+          "name": "crazyFaFaFa",
+          "nameZh": "疯狂一路发"
+        },
+        {
+          "name": "Crazy Fa Fa Fa",
+          "nameZh": "疯狂一路发"
+        },
+        {
+          "name": "Jungle King",
+          "nameZh": "丛林之王"
+        },
+        {
+          "name": "Golden Empire",
+          "nameZh": "黄金帝国"
+        },
+        {
+          "name": "Roma X",
+          "nameZh": "罗马X"
+        },
+        {
+          "name": "Golden Bank",
+          "nameZh": "疯狂抢金乐"
+        },
+        {
+          "name": "Mega Ace",
+          "nameZh": "无限王牌"
         },
         {
           "name": "Samba",
           "nameZh": "森巴嘉年华"
         },
         {
-          "name": "God Of Martial",
-          "nameZh": "关云长"
+          "name": "Magic Lamp",
+          "nameZh": "阿拉丁"
         },
         {
-          "name": "Fortune Pig",
-          "nameZh": "极速猪来了"
-        },
-        {
-          "name": "Golden Joker",
-          "nameZh": "黃金小丑"
-        },
-        {
-          "name": "Bonus Hunter",
-          "nameZh": "赏金猎人"
-        },
-        {
-          "name": "Boxing King",
-          "nameZh": "拳王"
-        },
-        {
-          "name": "Hot Chilli",
-          "nameZh": "火热辣椒"
+          "name": "Medusa"
         },
         {
           "name": "Pharaoh Treasure",
           "nameZh": "法老秘宝"
         },
         {
+          "name": "Bonus Hunter",
+          "nameZh": "赏金猎人"
+        },
+        {
+          "name": "Seven Seven Seven",
+          "nameZh": "极速777"
+        },
+        {
           "name": "Wild Ace",
           "nameZh": "百搭王牌"
+        },
+        {
+          "name": "luckyComing",
+          "nameZh": "象财神"
+        },
+        {
+          "name": "Lucky Coming",
+          "nameZh": "象财神"
+        },
+        {
+          "name": "Book of Gold",
+          "nameZh": "黄金之书"
+        },
+        {
+          "name": "World Cup",
+          "nameZh": "世界杯"
+        },
+        {
+          "name": "Mayan Empire",
+          "nameZh": "玛雅帝国"
+        },
+        {
+          "name": "Pirate Queen",
+          "nameZh": "海盜女王"
         },
         {
           "name": "Gold Rush",
@@ -2993,68 +3187,104 @@
           "nameZh": "快乐计程车"
         },
         {
-          "name": "Agent Ace",
-          "nameZh": "王牌特务"
-        },
-        {
-          "name": "Mayan Empire",
-          "nameZh": "玛雅帝国"
-        },
-        {
-          "name": "Bao Boon Chin",
-          "nameZh": "包青天"
-        },
-        {
-          "name": "Chin Shi Huang",
-          "nameZh": "秦皇传说"
+          "name": "Bone Fortune",
+          "nameZh": "庆典之月"
         },
         {
           "name": "Golden Queen",
           "nameZh": "黄金艳后"
         },
         {
-          "name": "Jungle King",
-          "nameZh": "丛林之王"
+          "name": "Fortune Pig",
+          "nameZh": "极速猪来了"
         },
         {
-          "name": "Lucky Coming",
-          "nameZh": "象财神"
+          "name": "Bao Boon Chin",
+          "nameZh": "包青天"
         },
         {
-          "name": "Fortune Gems",
-          "nameZh": "迦罗宝石"
+          "name": "Neko Fortune",
+          "nameZh": "招财猫"
         },
         {
-          "name": "Magic Lamp",
-          "nameZh": "阿拉丁"
+          "name": "God Of Martial",
+          "nameZh": "关云长"
         },
         {
-          "name": "Crazy FaFaFa",
-          "nameZh": "疯狂一路发"
+          "name": "Wild Racer",
+          "nameZh": "极速狂飙"
         },
         {
-          "name": "Pirate Queen",
-          "nameZh": "海盜女王"
+          "name": "Agent Ace",
+          "nameZh": "王牌特务"
         },
         {
-          "name": "Mega Ace",
-          "nameZh": "无限王牌"
+          "name": "Hot Chilli",
+          "nameZh": "火热辣椒"
         },
         {
-          "name": "Fortune tree",
-          "nameZh": "发财树"
+          "name": "Chin Shi Huang",
+          "nameZh": "秦皇传说"
+        },
+        {
+          "name": "Thor X"
+        },
+        {
+          "name": "Hawaii beauty",
+          "nameZh": "海岛甜心"
         },
         {
           "name": "Golden Bank",
           "nameZh": "疯狂抢金乐"
         },
         {
+          "name": "Dragon Treasure"
+        },
+        {
+          "name": "Book Of Gold",
+          "nameZh": "黄金之书"
+        },
+        {
+          "name": "Golden Joker",
+          "nameZh": "黃金小丑"
+        },
+        {
+          "name": "Hyper Burst",
+          "nameZh": "超爆"
+        },
+        {
+          "name": "Devil Fire",
+          "nameZh": "恶魔之火"
+        },
+        {
+          "name": "fortuneTree",
+          "nameZh": "发财树"
+        },
+        {
+          "name": "Fortune Monkey",
+          "nameZh": "丛林派对"
+        },
+        {
+          "name": "War Of Dragons"
+        },
+        {
           "name": "Lucky Ball",
           "nameZh": "球好运"
         },
         {
+          "name": "Hyper Burst",
+          "nameZh": "超爆"
+        },
+        {
           "name": "Shanghai Beauty",
           "nameZh": "上海甜心"
+        },
+        {
+          "name": "Candy Baby"
+        },
+        {
+          "name": "Hawaii Beauty",
+          "nameZh": "海岛甜心"
         },
         {
           "name": "Bubble Beauty",
@@ -3065,6 +3295,18 @@
           "nameZh": "夜上海"
         },
         {
+          "name": "Fengshen",
+          "nameZh": "封神"
+        },
+        {
+          "name": "XiYangYang",
+          "nameZh": "喜洋洋"
+        },
+        {
+          "name": "DiamondParty",
+          "nameZh": "钻石派对"
+        },
+        {
           "name": "Lucky Goldbricks",
           "nameZh": "霸金砖"
         },
@@ -3073,12 +3315,23 @@
           "nameZh": "嗨翻夜"
         },
         {
+          "name": "Twin Wins",
+          "nameZh": "双赢"
+        },
+        {
           "name": "Sin City",
           "nameZh": "罪恶都市"
         },
         {
+          "name": "Elf Bingo"
+        },
+        {
           "name": "Master Tiger",
           "nameZh": "功夫虎"
+        },
+        {
+          "name": "Legacy of Egypt",
+          "nameZh": "埃及遗产"
         },
         {
           "name": "Golden Temple",
@@ -3103,6 +3356,10 @@
         {
           "name": "King Arthur",
           "nameZh": "亚瑟王"
+        },
+        {
+          "name": "Fortune Gems 2",
+          "nameZh": "迦罗宝石2"
         },
         {
           "name": "Cricket King 18",
@@ -3133,11 +3390,23 @@
           "nameZh": "派对明星"
         },
         {
+          "name": "Zeus",
+          "nameZh": "宙斯"
+        },
+        {
           "name": "Devil Fire 2",
           "nameZh": "恶魔之火2"
         },
         {
-          "name": "Egypt's Glow",
+          "name": "Charge Buffalo Ascent",
+          "nameZh": "冲锋野牛 Ascent"
+        },
+        {
+          "name": "The Pig House",
+          "nameZh": "三只小猪"
+        },
+        {
+          "name": "Egypts Glow",
           "nameZh": "埃及之光"
         },
         {
@@ -3149,40 +3418,16 @@
           "nameZh": "迦罗宝石 3"
         },
         {
-          "name": "superRich",
-          "nameZh": "真有钱"
+          "name": "Jackpot Joker",
+          "nameZh": "彩金小丑"
         },
         {
           "name": "Fortune Monkey",
           "nameZh": "丛林派对"
         },
         {
-          "name": "Lucky Doggy",
-          "nameZh": "旺旺来"
-        },
-        {
-          "name": "Poseidon",
-          "nameZh": "波赛冬"
-        },
-        {
-          "name": "Fruity Wheel",
-          "nameZh": "水果轮盘"
-        },
-        {
-          "name": "The Pig House",
-          "nameZh": "三只小猪"
-        },
-        {
-          "name": "Pirate Queen 2",
-          "nameZh": "海盜女王2"
-        },
-        {
           "name": "Treasure Quest",
           "nameZh": "寻宝任务"
-        },
-        {
-          "name": "Roma X Deluxe",
-          "nameZh": "罗马X 豪华版"
         },
         {
           "name": "Nightfall Hunting",
@@ -3193,8 +3438,33 @@
           "nameZh": "三重瑞龙"
         },
         {
+          "name": "Lucky Doggy",
+          "nameZh": "旺旺来"
+        },
+        {
+          "name": "Poseidon",
+          "nameZh": "波赛冬"
+        },
+        {
           "name": "Safari Mystery",
           "nameZh": "狮王历险"
+        },
+        {
+          "name": "Golden Bank 2"
+        },
+        {
+          "name": "Money Pot"
+        },
+        {
+          "name": "Coin Tree",
+          "nameZh": "摇钱树"
+        },
+        {
+          "name": "3 Coin Treasures"
+        },
+        {
+          "name": "3 Lucky Piggy",
+          "nameZh": "幸运猪"
         },
         {
           "name": "Super Ace Deluxe",
@@ -3205,8 +3475,23 @@
           "nameZh": "超级王牌 小丑版"
         },
         {
+          "name": "Lucky Jaguar",
+          "nameZh": "幸运捷豹"
+        },
+        {
+          "name": "Fruity Wheel",
+          "nameZh": "水果轮盘"
+        },
+        {
           "name": "3 Charge Buffalo",
           "nameZh": "冲锋水牛3"
+        },
+        {
+          "name": "Pirate Queen 2",
+          "nameZh": "海盜女王2"
+        },
+        {
+          "name": "3 Lucky Lion"
         },
         {
           "name": "3 Coin Treasures 2",
@@ -3217,98 +3502,546 @@
           "nameZh": "三币宝马"
         },
         {
+          "name": "Roma X Deluxe",
+          "nameZh": "罗马X 豪华版"
+        },
+        {
           "name": "Fortune Coins",
           "nameZh": "幸运金币"
         },
         {
-          "name": "Legacy of Egypt",
-          "nameZh": "埃及遗产"
+          "name": "Circus Joker 4096",
+          "nameZh": "马戏团小丑"
+        }
+      ]
+    },
+    {
+      "name": "CQ9",
+      "games": [
+        {
+          "name": "Sung Wukong",
+          "nameZh": "孙大圣"
         },
         {
-          "name": "Fengshen",
-          "nameZh": "封神"
+          "name": "Black Wukong",
+          "nameZh": "黑悟空"
         },
         {
-          "name": "XiYangYang",
-          "nameZh": "喜洋洋"
+          "name": "Mahjong Break"
         },
         {
-          "name": "Diamond Party",
-          "nameZh": "钻石派对"
+          "name": "Sugar Combo",
+          "nameZh": "糖果连萌"
         },
         {
-          "name": "Hawaii Beauty",
-          "nameZh": "海岛甜心"
+          "name": "Wild Disco Night"
         },
         {
-          "name": "Zeus",
-          "nameZh": "宙斯"
+          "name": "Disco Night",
+          "nameZh": "蹦迪"
         },
         {
-          "name": "Jackpot Joker",
-          "nameZh": "彩金小丑"
+          "name": "The Chicken House",
+          "nameZh": "小鸡之家"
         },
         {
-          "name": "3 Lucky Piggy",
-          "nameZh": "幸运猪"
+          "name": "Hero Of The 3 Kingdoms CaoCao",
+          "nameZh": "三国英雄-曹操"
         },
         {
-          "name": "Lucky Jaguar",
-          "nameZh": "幸运捷豹"
+          "name": "Treasure Pirate",
+          "nameZh": "海盗寻宝"
         },
         {
-          "name": "Twin Wins",
-          "nameZh": "双赢"
+          "name": "Football FeverM",
+          "nameZh": "直式足球狂热"
         },
         {
-          "name": "Hyper Burst",
-          "nameZh": "超爆"
+          "name": "Myeong Ryang",
+          "nameZh": "鸣梁"
         },
         {
-          "name": "Coin Tree",
-          "nameZh": "摇钱树"
+          "name": "Night City",
+          "nameZh": "不夜城"
         },
         {
-          "name": "Charge Buffalo Ascent",
-          "nameZh": "冲锋野牛 Ascent"
+          "name": "Mirror Mirror",
+          "nameZh": "魔镜魔镜"
         },
         {
-          "name": "Fortune Gems 2",
-          "nameZh": "迦罗宝石2"
+          "name": "Mr Miser",
+          "nameZh": "吝啬先生"
+        },
+        {
+          "name": "Hot DJ",
+          "nameZh": "火爆DJ"
+        },
+        {
+          "name": "Floating Market",
+          "nameZh": "水上市场"
+        },
+        {
+          "name": "Aladdins Lamp",
+          "nameZh": "阿拉丁神灯"
+        },
+        {
+          "name": "King Of Atlantis",
+          "nameZh": "亚特兰蒂斯之王"
+        },
+        {
+          "name": "Golden Eggs",
+          "nameZh": "黄金蛋"
+        },
+        {
+          "name": "Treasure House",
+          "nameZh": "金玉满堂"
+        },
+        {
+          "name": "Zhong Kui",
+          "nameZh": "钟馗运财"
+        },
+        {
+          "name": "So Sweet",
+          "nameZh": "甜蜜蜜"
+        },
+        {
+          "name": "Mr Rich",
+          "nameZh": "金大款"
+        },
+        {
+          "name": "Football Fever",
+          "nameZh": "足球狂热"
+        },
+        {
+          "name": "Chameleon",
+          "nameZh": "变色龙"
+        },
+        {
+          "name": "Treasure Bowl",
+          "nameZh": "聚宝盆"
+        },
+        {
+          "name": "Fa Cai Shen",
+          "nameZh": "发财神"
+        },
+        {
+          "name": "All Wilds",
+          "nameZh": "全野性"
+        },
+        {
+          "name": "God Of War"
+        },
+        {
+          "name": "Water World",
+          "nameZh": "水世界"
+        },
+        {
+          "name": "Super 5",
+          "nameZh": "五行"
+        },
+        {
+          "name": "Gu Gu Gu",
+          "nameZh": "咕咕咕"
+        },
+        {
+          "name": "888 Cai Shen",
+          "nameZh": "888 财神"
+        },
+        {
+          "name": "Acrobatics"
+        },
+        {
+          "name": "Money Tree"
+        },
+        {
+          "name": "Fire Queen 2",
+          "nameZh": "火之女王2"
+        },
+        {
+          "name": "Dragon Ball",
+          "nameZh": "龙珠"
+        },
+        {
+          "name": "Cricket Fever",
+          "nameZh": "板球狂热"
+        },
+        {
+          "name": "Rave Jump Mobile",
+          "nameZh": "跳起来（移动版）"
+        },
+        {
+          "name": "Thor",
+          "nameZh": "雷神"
+        },
+        {
+          "name": "Sweet POP",
+          "nameZh": "甜蜜暴击"
+        },
+        {
+          "name": "Wing Chun"
+        },
+        {
+          "name": "Wolf Disco",
+          "nameZh": "野狼Disco"
+        },
+        {
+          "name": "Six Toro",
+          "nameZh": "666.0"
+        },
+        {
+          "name": "Hercules",
+          "nameZh": "大力神"
+        },
+        {
+          "name": "Kronos",
+          "nameZh": "九连宝灯"
+        },
+        {
+          "name": "Double Fly",
+          "nameZh": "双飞"
+        },
+        {
+          "name": "Six Candy",
+          "nameZh": "六颗糖"
+        },
+        {
+          "name": "Sky Lanterns",
+          "nameZh": "九连宝灯"
+        },
+        {
+          "name": "Flower Fortunes",
+          "nameZh": "花开富贵"
+        },
+        {
+          "name": "Fortune Totem",
+          "nameZh": "有如神柱"
+        },
+        {
+          "name": "Five Boxing",
+          "nameZh": "五形拳"
+        },
+        {
+          "name": "Hephaestus",
+          "nameZh": "火神"
+        },
+        {
+          "name": "Gold Stealer",
+          "nameZh": "偷金妹子"
+        },
+        {
+          "name": "Snow Queen",
+          "nameZh": "冰雪女王"
+        },
+        {
+          "name": "FaCai FuWa"
+        },
+        {
+          "name": "Jump Higher"
+        }
+      ]
+    },
+    {
+      "name": "CP Games",
+      "games": [
+        {
+          "name": "Lucky Cat"
+        },
+        {
+          "name": "Saci"
+        },
+        {
+          "name": "Magic Scroll"
+        },
+        {
+          "name": "Electro Fiesta"
+        },
+        {
+          "name": "Treasure Hunt"
+        },
+        {
+          "name": "Halloween Meow"
+        },
+        {
+          "name": "Coin Master Go"
+        },
+        {
+          "name": "Crazy Birds"
+        },
+        {
+          "name": "Lucky Wheel"
+        },
+        {
+          "name": "Fortune Panda"
+        },
+        {
+          "name": "Hidden Realm"
+        },
+        {
+          "name": "Lucky Seven"
+        },
+        {
+          "name": "Churrasco"
+        },
+        {
+          "name": "Jungle Kings"
+        },
+        {
+          "name": "Crazy Seven"
+        },
+        {
+          "name": "Jungle Fruit"
+        },
+        {
+          "name": "Lucky Dragon"
+        },
+        {
+          "name": "Blessing Of Ice And Fire"
+        },
+        {
+          "name": "Sharpshooter"
+        },
+        {
+          "name": "Lucky Santa"
+        },
+        {
+          "name": "Christmas Gift"
+        },
+        {
+          "name": "Crazy Halloween"
+        },
+        {
+          "name": "Lucky Cat 2"
+        },
+        {
+          "name": "BeachFun"
+        },
+        {
+          "name": "Ocean GO"
+        },
+        {
+          "name": "Jungle Gems"
+        },
+        {
+          "name": "Crazy Gems"
+        },
+        {
+          "name": "Sunshine Coast"
+        },
+        {
+          "name": "Crazy Piggy"
+        },
+        {
+          "name": "Lucky Panda"
+        },
+        {
+          "name": "Rio Carnival"
+        },
+        {
+          "name": "Jungle Party"
+        },
+        {
+          "name": "Cyber GO"
+        },
+        {
+          "name": "Jurassic Jungle"
+        },
+        {
+          "name": "Farm Town"
+        },
+        {
+          "name": "Mermaid"
+        },
+        {
+          "name": "Fishing Go"
+        },
+        {
+          "name": "Edm Mania"
+        },
+        {
+          "name": "Maya Treasure"
+        },
+        {
+          "name": "Glacier Treasure"
+        },
+        {
+          "name": "Club Goddess"
+        },
+        {
+          "name": "Freedom Day"
+        },
+        {
+          "name": "Bee Work shop"
+        },
+        {
+          "name": "Samba Sensation"
+        },
+        {
+          "name": "Curupira"
+        },
+        {
+          "name": "Hotpot"
+        },
+        {
+          "name": "Jungle Treasure"
+        }
+      ]
+    },
+    {
+      "name": "WG Games",
+      "games": [
+        {
+          "name": "Super Maquina De Frutas",
+          "nameZh": "超级水果机"
+        },
+        {
+          "name": "Dragon's Treasure",
+          "nameZh": "寻龙夺宝"
+        },
+        {
+          "name": "Dragon's Treasure2",
+          "nameZh": "寻龙夺宝2"
+        },
+        {
+          "name": "Mahjong Ways",
+          "nameZh": "麻将胡了"
+        },
+        {
+          "name": "Mahjong Ways2",
+          "nameZh": "麻将胡了2"
+        },
+        {
+          "name": "Treasure Bowl",
+          "nameZh": "聚宝盆"
+        },
+        {
+          "name": "Treasure Dragon",
+          "nameZh": "金龙宝藏"
+        },
+        {
+          "name": "Crazy 777",
+          "nameZh": "疯狂777"
+        },
+        {
+          "name": "Dragon Hatch",
+          "nameZh": "寻龙探宝"
+        },
+        {
+          "name": "Super Fruits Slot 2",
+          "nameZh": "超级水果机2"
+        },
+        {
+          "name": "Pirates Treasure",
+          "nameZh": "海盗宝藏"
+        },
+        {
+          "name": "Fortune Snake",
+          "nameZh": "金蛇招财"
+        },
+        {
+          "name": "Coco��s Riches",
+          "nameZh": "寻梦亡灵节"
+        },
+        {
+          "name": "Super Ace",
+          "nameZh": "超级王牌"
+        },
+        {
+          "name": "Fortune Mouse",
+          "nameZh": "鼠鼠福福"
+        },
+        {
+          "name": "Fortune Rabbit 2",
+          "nameZh": "金钱兔 2"
+        },
+        {
+          "name": "Fortune Gems",
+          "nameZh": "迦罗宝石"
+        },
+        {
+          "name": "Wild Bounty Showdown",
+          "nameZh": "赏金大对决"
+        },
+        {
+          "name": "Margem da ��gua",
+          "nameZh": "水浒传"
+        },
+        {
+          "name": "Ca?a ao tesouro em s��rie"
+        },
+        {
+          "name": "Festa dos doces"
+        },
+        {
+          "name": "Mais fortuna e riqueza",
+          "nameZh": "多福多财"
+        },
+        {
+          "name": "Fortune Toucan",
+          "nameZh": "巨富鸟"
+        },
+        {
+          "name": "Leopard of Gold",
+          "nameZh": "金钱豹"
+        },
+        {
+          "name": "Mr Turtle",
+          "nameZh": "海龟先生"
+        },
+        {
+          "name": "World Cup"
+        },
+        {
+          "name": "Lucky Dog",
+          "nameZh": "旺财狗"
+        },
+        {
+          "name": "Dragon vs Tiger",
+          "nameZh": "龙争虎斗"
+        },
+        {
+          "name": "Treasure Marmosets",
+          "nameZh": "狨猴寻宝"
+        },
+        {
+          "name": "Samba Dance",
+          "nameZh": "桑巴舞会"
+        },
+        {
+          "name": "The Vault"
+        },
+        {
+          "name": "Festival of the Saints",
+          "nameZh": "圣徒狂欢"
+        },
+        {
+          "name": "Animal Kingdom",
+          "nameZh": "动物王国"
+        },
+        {
+          "name": "Fishing Master",
+          "nameZh": "钓鱼大师"
+        },
+        {
+          "name": "Black Myth: Wukong",
+          "nameZh": "黑神话悟空"
+        },
+        {
+          "name": "Fortune Tiger",
+          "nameZh": "虎虎生财"
+        },
+        {
+          "name": "Fortune Ox",
+          "nameZh": "十倍金牛"
+        },
+        {
+          "name": "Fortune Rabbit",
+          "nameZh": "金钱兔"
         }
       ]
     },
     {
       "name": "TADA",
       "games": [
-        {
-          "name": "Wild Ace",
-          "nameZh": "百搭王牌"
-        },
-        {
-          "name": "Book Of Gold",
-          "nameZh": "黄金之书"
-        },
-        {
-          "name": "Fa Fa Fa",
-          "nameZh": "发发发"
-        },
-        {
-          "name": "Neko Fortune",
-          "nameZh": "招财猫"
-        },
-        {
-          "name": "Agent Ace",
-          "nameZh": "王牌特务"
-        },
-        {
-          "name": "Pirate Queen",
-          "nameZh": "海盗女王"
-        },
-        {
-          "name": "Chin Shi Huang",
-          "nameZh": "秦皇传说"
-        },
         {
           "name": "Fortune Gems",
           "nameZh": "迦罗宝石"
@@ -3330,16 +4063,68 @@
           "nameZh": "黄金小丑"
         },
         {
-          "name": "Sweet Magic",
-          "nameZh": "甜蜜魔法"
+          "name": "FortunePig",
+          "nameZh": "极速猪来了"
         },
         {
-          "name": "Diamond Party",
-          "nameZh": "钻石派对"
+          "name": "World Cup"
+        },
+        {
+          "name": "Ali Baba",
+          "nameZh": "阿里巴巴"
+        },
+        {
+          "name": "Wild Ace",
+          "nameZh": "百搭王牌"
+        },
+        {
+          "name": "Book Of Gold",
+          "nameZh": "黄金之书"
+        },
+        {
+          "name": "Fa Fa Fa",
+          "nameZh": "发发发"
+        },
+        {
+          "name": "Neko Fortune",
+          "nameZh": "招财猫"
+        },
+        {
+          "name": "Samba",
+          "nameZh": "森巴嘉年华"
+        },
+        {
+          "name": "Agent Ace",
+          "nameZh": "王牌特务"
+        },
+        {
+          "name": "Pirate Queen",
+          "nameZh": "海盗女王"
+        },
+        {
+          "name": "Chin Shi Huang",
+          "nameZh": "秦皇传说"
+        },
+        {
+          "name": "SevenSevenSeven",
+          "nameZh": "极速777"
+        },
+        {
+          "name": "Dragon Treasure"
+        },
+        {
+          "name": "Jungle King"
+        },
+        {
+          "name": "Roma X",
+          "nameZh": "罗马X"
         },
         {
           "name": "Mega Ace",
           "nameZh": "无限王牌"
+        },
+        {
+          "name": "Medusa"
         },
         {
           "name": "Happy Taxi",
@@ -3358,8 +4143,60 @@
           "nameZh": "极速狂飙"
         },
         {
+          "name": "Fortune Gems 2",
+          "nameZh": "迦罗宝石2"
+        },
+        {
+          "name": "Crazy777",
+          "nameZh": "疯狂777"
+        },
+        {
+          "name": "Charge Buffalo",
+          "nameZh": "冲锋野牛"
+        },
+        {
+          "name": "Boxing King",
+          "nameZh": "拳王"
+        },
+        {
+          "name": "Bone Fortune",
+          "nameZh": "庆典之月"
+        },
+        {
+          "name": "Pharaoh Treasure",
+          "nameZh": "法老秘宝"
+        },
+        {
+          "name": "Super Rich",
+          "nameZh": "真有钱"
+        },
+        {
+          "name": "Bonus Hunter",
+          "nameZh": "赏金猎人"
+        },
+        {
+          "name": "Golden Bank",
+          "nameZh": "疯狂抢金乐"
+        },
+        {
+          "name": "Golden Queen",
+          "nameZh": "黄金艳后"
+        },
+        {
+          "name": "Lucky Coming",
+          "nameZh": "象财神"
+        },
+        {
+          "name": "Magic Lamp",
+          "nameZh": "阿拉丁"
+        },
+        {
           "name": "Thor X",
           "nameZh": "雷神X"
+        },
+        {
+          "name": "Super Ace",
+          "nameZh": "超级王牌"
         },
         {
           "name": "Fortune Gems 3",
@@ -3382,6 +4219,9 @@
           "nameZh": "糖果乐园"
         },
         {
+          "name": "Candy Baby"
+        },
+        {
           "name": "Night City",
           "nameZh": "夜上海"
         },
@@ -3392,6 +4232,13 @@
         {
           "name": "Party Night",
           "nameZh": "嗨翻夜"
+        },
+        {
+          "name": "Master Tiger",
+          "nameZh": "功夫虎"
+        },
+        {
+          "name": "Elf Bingo"
         },
         {
           "name": "Golden Temple",
@@ -3418,32 +4265,38 @@
           "nameZh": "冲锋野牛 Ascent"
         },
         {
-          "name": "Roma X",
-          "nameZh": "罗马X"
+          "name": "Witches Night",
+          "nameZh": "魔女之夜"
         },
         {
-          "name": "Bonus Hunter",
-          "nameZh": "赏金猎人"
+          "name": "Trial of Phoenix",
+          "nameZh": "凤凰试炼"
         },
         {
-          "name": "Golden Bank",
-          "nameZh": "疯狂抢金乐"
+          "name": "Zeus",
+          "nameZh": "宙斯"
         },
         {
-          "name": "Golden Queen",
-          "nameZh": "黄金艳后"
+          "name": "Jackpot Joker"
         },
         {
-          "name": "Lucky Coming",
-          "nameZh": "象财神"
+          "name": "Potion Wizard",
+          "nameZh": "魔药巫师"
         },
         {
-          "name": "Super Ace",
-          "nameZh": "超级王牌"
+          "name": "The Pig House",
+          "nameZh": "三只小猪"
         },
         {
-          "name": "Master Tiger",
-          "nameZh": "功夫虎"
+          "name": "Legacy of Egypt",
+          "nameZh": "埃及遗产"
+        },
+        {
+          "name": "Money Coming Expanded Bets"
+        },
+        {
+          "name": "Party Star",
+          "nameZh": "派对明星"
         },
         {
           "name": "3 Lucky Piggy",
@@ -3460,6 +4313,10 @@
         {
           "name": "Shogun",
           "nameZh": "幕府将军"
+        },
+        {
+          "name": "Lucky Jaguar",
+          "nameZh": "幸运捷豹"
         },
         {
           "name": "Lucky Jaguar 2",
@@ -3494,6 +4351,10 @@
           "nameZh": "三币瑞龙2"
         },
         {
+          "name": "Clover Coins 3x3",
+          "nameZh": "幸运草金币3x3"
+        },
+        {
           "name": "Joker Coins",
           "nameZh": "小丑金币"
         },
@@ -3510,88 +4371,38 @@
           "nameZh": "777音速"
         },
         {
-          "name": "Fortune Gems 2",
-          "nameZh": "迦罗宝石2"
+          "name": "Bikini Lady"
         },
         {
-          "name": "Crazy777",
-          "nameZh": "疯狂777"
+          "name": "Sweet Magic",
+          "nameZh": "甜蜜魔法"
         },
         {
-          "name": "Charge Buffalo",
-          "nameZh": "冲锋野牛"
+          "name": "Fortune Hook",
+          "nameZh": "财富鱼钩"
         },
         {
-          "name": "Boxing King",
-          "nameZh": "拳王"
+          "name": "Diamond Party",
+          "nameZh": "钻石派对"
         },
         {
-          "name": "Bone Fortune",
-          "nameZh": "庆典之月"
+          "name": "Pirate Queen 2",
+          "nameZh": "海盗女王2"
         },
         {
-          "name": "Pharaoh Treasure",
-          "nameZh": "法老秘宝"
+          "name": "Money Coming 2"
         },
         {
-          "name": "Super Rich",
-          "nameZh": "真有钱"
+          "name": "Fortune Garuda 500",
+          "nameZh": "迦罗战神500"
         },
         {
-          "name": "Magic Lamp",
-          "nameZh": "阿拉丁"
+          "name": "Fortune Gems 500",
+          "nameZh": "迦罗宝石500"
         },
         {
-          "name": "Witches Night",
-          "nameZh": "魔女之夜"
-        },
-        {
-          "name": "Trial of Phoenix",
-          "nameZh": "凤凰试炼"
-        },
-        {
-          "name": "Zeus",
-          "nameZh": "宙斯"
-        },
-        {
-          "name": "Potion Wizard",
-          "nameZh": "魔药巫师"
-        },
-        {
-          "name": "The Pig House",
-          "nameZh": "三只小猪"
-        },
-        {
-          "name": "Legacy of Egypt",
-          "nameZh": "埃及遗产"
-        },
-        {
-          "name": "Party Star",
-          "nameZh": "派对明星"
-        },
-        {
-          "name": "Lucky Jaguar",
-          "nameZh": "幸运捷豹"
-        },
-        {
-          "name": "Clover Coins 3x3",
-          "nameZh": "幸运草金币3x3"
-        },
-        {
-          "name": "Fortune Pig",
-          "nameZh": "极速猪来了"
-        },
-        {
-          "name": "Ali Baba",
-          "nameZh": "阿里巴巴"
-        },
-        {
-          "name": "Samba",
-          "nameZh": "森巴嘉年华"
-        },
-        {
-          "name": "SevenSevenSeven",
-          "nameZh": "极速777"
+          "name": "Fortune Garuda 1000",
+          "nameZh": "迦罗战神1000"
         }
       ]
     },
@@ -3599,28 +4410,16 @@
       "name": "JDB",
       "games": [
         {
-          "name": "The Llama Adventure",
-          "nameZh": "骆马大冒险"
-        },
-        {
-          "name": "Go Lai Fu",
-          "nameZh": "狗来富"
-        },
-        {
-          "name": "Open Sesame Mega",
-          "nameZh": "芝麻开门MeGa"
-        },
-        {
-          "name": "Magic Ace",
-          "nameZh": "魔幻王牌"
+          "name": "Book Of Mystery",
+          "nameZh": "神秘之书"
         },
         {
           "name": "Bull Treasure",
           "nameZh": "牛运宝藏"
         },
         {
-          "name": "Book Of Mystery",
-          "nameZh": "神秘之书"
+          "name": "Coocoo Farm",
+          "nameZh": "咕咕农场"
         },
         {
           "name": "Big Three Dragons",
@@ -3629,10 +4428,6 @@
         {
           "name": "Caishen Coming",
           "nameZh": "天降财神"
-        },
-        {
-          "name": "Coocoo Farm",
-          "nameZh": "咕咕农场"
         },
         {
           "name": "Dragons Gate",
@@ -3663,6 +4458,13 @@
           "nameZh": "财富灯笼"
         },
         {
+          "name": "Lucky Diamond",
+          "nameZh": "超级钻"
+        },
+        {
+          "name": "Miner Babe"
+        },
+        {
           "name": "Prosperitytiger",
           "nameZh": "虎福生丰"
         },
@@ -3683,6 +4485,10 @@
           "nameZh": "玛雅金疯狂"
         },
         {
+          "name": "Blossom Of Wealth",
+          "nameZh": "花开富贵"
+        },
+        {
           "name": "Fruity Bonanza Combo",
           "nameZh": "星际水果霸Combo"
         },
@@ -3691,12 +4497,19 @@
           "nameZh": "星际水果霸"
         },
         {
-          "name": "Lucky Diamond",
-          "nameZh": "超级钻"
+          "name": "Open Sesame Mega",
+          "nameZh": "芝麻开门MeGa"
         },
         {
-          "name": "Blossom Of Wealth",
-          "nameZh": "花开富贵"
+          "name": "Pop Pop Candy"
+        },
+        {
+          "name": "Magic Ace",
+          "nameZh": "魔幻王牌"
+        },
+        {
+          "name": "Magic Ace Wild Lock",
+          "nameZh": "魔幻王牌 WILD LOCK"
         },
         {
           "name": "Treasure Bowl",
@@ -3711,12 +4524,35 @@
           "nameZh": "财富宝石"
         },
         {
+          "name": "Fortune Treasure",
+          "nameZh": "开运夺宝"
+        },
+        {
+          "name": "Banana Saga",
+          "nameZh": "黄金香蕉帝国"
+        },
+        {
           "name": "Beauty And The Kingdom",
           "nameZh": "江山美人"
         },
         {
           "name": "Billionaire",
           "nameZh": "亿万富翁"
+        },
+        {
+          "name": "Birdsparty Deluxe"
+        },
+        {
+          "name": "Birds Party"
+        },
+        {
+          "name": "Crazy King Kong"
+        },
+        {
+          "name": "Dragon Soar Hyper Wild"
+        },
+        {
+          "name": "Dragon Soar"
         },
         {
           "name": "Dragon Warrior",
@@ -3727,8 +4563,27 @@
           "nameZh": "飞龙在天"
         },
         {
+          "name": "Flirting Scholar Tang",
+          "nameZh": "唐伯虎点秋香1"
+        },
+        {
+          "name": "Formosa Bear",
+          "nameZh": "台湾黑熊"
+        },
+        {
           "name": "Fortune Horse",
           "nameZh": "马上有钱"
+        },
+        {
+          "name": "Four Treasures",
+          "nameZh": "文房四宝"
+        },
+        {
+          "name": "Funky King Kong"
+        },
+        {
+          "name": "Go Lai Fu",
+          "nameZh": "狗来富"
         },
         {
           "name": "Golden Disco",
@@ -3739,6 +4594,17 @@
           "nameZh": "王牌特工"
         },
         {
+          "name": "Koi Trio"
+        },
+        {
+          "name": "Legendary5",
+          "nameZh": "五福临门"
+        },
+        {
+          "name": "Lucky Dragons",
+          "nameZh": "幸运龙"
+        },
+        {
           "name": "Lucky Seven",
           "nameZh": "好运777"
         },
@@ -3747,40 +4613,15 @@
           "nameZh": "麻雀无双"
         },
         {
-          "name": "Super Niubi Deluxe",
-          "nameZh": "超级牛B 豪华版"
+          "name": "Mjolnir"
         },
         {
-          "name": "Triple King Kong",
-          "nameZh": "三倍金刚"
-        },
-        {
-          "name": "Winning MaskIi",
-          "nameZh": "变脸2"
-        },
-        {
-          "name": "Xi Yang Yang",
-          "nameZh": "喜洋羊"
-        },
-        {
-          "name": "Fortune Treasure",
-          "nameZh": "开运夺宝"
-        },
-        {
-          "name": "Open Sesameii",
-          "nameZh": "芝麻开门2"
-        },
-        {
-          "name": "Money bags Man",
+          "name": "Moneybags Man",
           "nameZh": "富豪哥"
         },
         {
-          "name": "Banana Saga",
-          "nameZh": "黄金香蕉帝国"
-        },
-        {
-          "name": "Four Treasures",
-          "nameZh": "文房四宝"
+          "name": "Moonlight Treasure",
+          "nameZh": "月光秘宝"
         },
         {
           "name": "Napoleon",
@@ -3791,48 +4632,48 @@
           "nameZh": "过新年"
         },
         {
-          "name": "Moonlight Treasure",
-          "nameZh": "月光秘宝"
-        },
-        {
-          "name": "Formosa Bear",
-          "nameZh": "台湾黑熊"
-        },
-        {
-          "name": "Wu kong",
-          "nameZh": "悟空"
-        },
-        {
-          "name": "Flirting Scholar Tang",
-          "nameZh": "唐伯虎点秋香1"
-        },
-        {
-          "name": "Lucky Dragons",
-          "nameZh": "幸运龙"
+          "name": "Open Sesameii",
+          "nameZh": "芝麻开门2"
         },
         {
           "name": "Open Sesame",
           "nameZh": "芝麻开门"
         },
         {
-          "name": "Magic Ace Wild Lock",
-          "nameZh": "魔幻王牌 WILD LOCK"
+          "name": "Rooster In Love",
+          "nameZh": "金鸡报喜"
+        },
+        {
+          "name": "Super Niubi Deluxe",
+          "nameZh": "超级牛B 豪华版"
         },
         {
           "name": "Super Niubi",
           "nameZh": "超级牛B"
         },
         {
-          "name": "RoosterIn Love",
-          "nameZh": "金鸡报喜"
+          "name": "The Llama Adventure",
+          "nameZh": "骆马大冒险"
+        },
+        {
+          "name": "Triple King Kong",
+          "nameZh": "三倍金刚"
+        },
+        {
+          "name": "Winning Mask Ii",
+          "nameZh": "变脸2"
         },
         {
           "name": "Winning Mask",
           "nameZh": "变脸"
         },
         {
-          "name": "Legendary 5",
-          "nameZh": "五福临门"
+          "name": "Wukong",
+          "nameZh": "悟空"
+        },
+        {
+          "name": "Xi Yang Yang",
+          "nameZh": "喜洋羊"
         }
       ]
     },
@@ -3840,16 +4681,53 @@
       "name": "FC",
       "games": [
         {
+          "name": "Golden Panther",
+          "nameZh": "金钱豹"
+        },
+        {
+          "name": "Animal Racing",
+          "nameZh": "龟兔赛车"
+        },
+        {
+          "name": "Boxing Riches",
+          "nameZh": "拳拳致富"
+        },
+        {
           "name": "Chilihuahua",
           "nameZh": "霹雳椒娃"
+        },
+        {
+          "name": "Chinese New Year2"
         },
         {
           "name": "Chinese New Year",
           "nameZh": "大过年"
         },
         {
+          "name": "Chinese New Year Moreways"
+        },
+        {
+          "name": "Cowboys",
+          "nameZh": "西部风云"
+        },
+        {
+          "name": "Crazy Buffalo",
+          "nameZh": "疯狂野牛"
+        },
+        {
           "name": "Da Le Men",
           "nameZh": "大乐门"
+        },
+        {
+          "name": "Egypt Bonanza",
+          "nameZh": "埃及秘宝"
+        },
+        {
+          "name": "Fortune Egg"
+        },
+        {
+          "name": "Fortune Goddess",
+          "nameZh": "吠陀女神"
         },
         {
           "name": "Fortune Koi",
@@ -3860,6 +4738,13 @@
           "nameZh": "招财龙炮"
         },
         {
+          "name": "Fortune Sheep",
+          "nameZh": "神财飞羊"
+        },
+        {
+          "name": "Fortune Train"
+        },
+        {
           "name": "Glory Of Rome",
           "nameZh": "罗马竞技"
         },
@@ -3868,16 +4753,44 @@
           "nameZh": "神灯金灵"
         },
         {
+          "name": "Gold Rush",
+          "nameZh": "淘金乐"
+        },
+        {
           "name": "Grand Blue",
           "nameZh": "巨海觅宝"
+        },
+        {
+          "name": "Happy Duo Bao"
+        },
+        {
+          "name": "Hot Pot Party"
         },
         {
           "name": "Legend Of Inca",
           "nameZh": "印加传奇"
         },
         {
+          "name": "Lucky Fortunes3x3",
+          "nameZh": "财富连连 3x3"
+        },
+        {
+          "name": "Lucky Fortunes"
+        },
+        {
+          "name": "Luxury Golden Panther",
+          "nameZh": "豪华金钱豹"
+        },
+        {
+          "name": "Magic Beans",
+          "nameZh": "魔豆"
+        },
+        {
           "name": "Merge Magic",
           "nameZh": "合成与魔法"
+        },
+        {
+          "name": "Night Market2"
         },
         {
           "name": "Night Market",
@@ -3892,70 +4805,6 @@
           "nameZh": "至尊王牌"
         },
         {
-          "name": "Roma Gladiatrix",
-          "nameZh": "帝国竞技场"
-        },
-        {
-          "name": "Win Win Neko",
-          "nameZh": "喵财进宝"
-        },
-        {
-          "name": "Animal Racing",
-          "nameZh": "龟兔赛车"
-        },
-        {
-          "name": "Egypt Bonanza",
-          "nameZh": "埃及秘宝"
-        },
-        {
-          "name": "Boxing Riches",
-          "nameZh": "拳拳致富"
-        },
-        {
-          "name": "Cowboys",
-          "nameZh": "西部风云"
-        },
-        {
-          "name": "Fortune Goddess",
-          "nameZh": "吠陀女神"
-        },
-        {
-          "name": "Fortune Sheep",
-          "nameZh": "神财飞羊"
-        },
-        {
-          "name": "Golden Panther",
-          "nameZh": "金钱豹"
-        },
-        {
-          "name": "Gold Rush",
-          "nameZh": "淘金乐"
-        },
-        {
-          "name": "Luxury Golden Panther",
-          "nameZh": "豪华金钱豹"
-        },
-        {
-          "name": "Three Little Pigs",
-          "nameZh": "三只小猪"
-        },
-        {
-          "name": "War Of The Universe",
-          "nameZh": "宇宙大战"
-        },
-        {
-          "name": "Crazy Buffalo",
-          "nameZh": "疯狂野牛"
-        },
-        {
-          "name": "Lucky Fortunes 3x3",
-          "nameZh": "财富连连 3x3"
-        },
-        {
-          "name": "Magic Beans",
-          "nameZh": "魔豆"
-        },
-        {
           "name": "Pong Pong Hu",
           "nameZh": "碰碰胡"
         },
@@ -3964,7 +4813,17 @@
           "nameZh": "印加女皇"
         },
         {
-          "name": "Sugar Bang Bang 2",
+          "name": "Rich Man"
+        },
+        {
+          "name": "Robin Hood"
+        },
+        {
+          "name": "Roma Gladiatrix",
+          "nameZh": "帝国竞技场"
+        },
+        {
+          "name": "Sugar Bang Bang2",
           "nameZh": "蜜糖爆击2"
         },
         {
@@ -3976,8 +4835,23 @@
           "nameZh": "元素狂潮"
         },
         {
+          "name": "Three Little Pigs",
+          "nameZh": "三只小猪"
+        },
+        {
+          "name": "Treasure Cruise"
+        },
+        {
           "name": "Treasure Raiders",
           "nameZh": "古墓秘宝"
+        },
+        {
+          "name": "War Of The Universe",
+          "nameZh": "宇宙大战"
+        },
+        {
+          "name": "Win Win Neko",
+          "nameZh": "喵财进宝"
         },
         {
           "name": "Zeus",
@@ -3989,376 +4863,391 @@
       "name": "BG",
       "games": [
         {
-          "name": "Bone Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Candy Monsta",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Clover Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Forty Fruity Million",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky 8 Merge Up",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Dama Muerta",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Farm Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Crew",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Alien Fruits 2",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Carnival Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Ducky",
-          "nameZh": "SLOT"
+          "name": "Wild Chicago",
+          "nameZh": "狂野芝加哥"
         },
         {
           "name": "Alien Fruits",
-          "nameZh": "SLOT"
+          "nameZh": "外星水果"
         },
         {
-          "name": "Aztec Magic Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Beer Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Big Atlantis Frenzy",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Bonanza Billion",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Dice Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Book of Panda Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Road 2 Riches",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Savage Buffalo Spirit",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Savage Buffalo Spirit Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Sweet Rush Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Rotating Element",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Chicago",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Beast Band",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Book of Cats Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Book of Kemet",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gangsterz",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gemza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gift Rush",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Halloween Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Luck & Magic",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Oak",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gemhalla",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Joker Queen",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lady Wolf Moon Megaways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Merge Up",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Penny Pelican",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Pop Zen",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Train to Rio Grande",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Potion Spells",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Sakura Riches 60",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Kraken's Hunger",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Soccermania",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Tramp Day",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Cash",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Cash Dice",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Tiger",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Domnitor's Treasure",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Easter Heist",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "All-Star Fruits",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Burning Chilli X",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Disco Party",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Dragon Age Hold & Win (Dragon Age)",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Forgotten",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fortuna TRUEWAYS",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gold Magnate",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Haunted Reels",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "OOF The Goldmine Planet",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Treasure of Anubis",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Card Gang",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Cash x9990",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "God of Wealth Hold And Win",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gold Rush with Johnny Cash",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Hit The Route",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Miss Cherry Fruits",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Monster Hunt",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Royal High-Road",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Slot Machine",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gold of Minos",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Golden Pride",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Hot Chilli Bells",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Panda Luck",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Voodoo People",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild West TRUEWAYS",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Diamond of Jungle",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Miss Cherry Fruits Jackpot Party",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Mice & Magic Wonder Spin",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wild Heart",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Loki Loot",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Olympus Trueways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Mystery Garden",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Tramp Day TRUEWAYS",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lady Lucky Gun",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Grand Mustang",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Crystal Clusters",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Big Tuna Bonanza",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Lager x9990",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Lucky Lu",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fruit Million",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Doomsday Saloon",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Snoop Dogg Dollars",
-          "nameZh": "SLOT"
+          "name": "Aztec Clusters"
         },
         {
           "name": "Aztec Magic Bonanza",
-          "nameZh": "SLOT"
+          "nameZh": "阿兹特克魔法富矿"
+        },
+        {
+          "name": "Aztec Magic Megaways",
+          "nameZh": "阿兹特克魔法"
+        },
+        {
+          "name": "Beast Band",
+          "nameZh": "野兽乐队"
+        },
+        {
+          "name": "Beer Bonanza",
+          "nameZh": "啤酒富矿"
+        },
+        {
+          "name": "Big Atlantis Frenzy",
+          "nameZh": "亚特兰蒂斯狂欢"
+        },
+        {
+          "name": "Bonanza Billion",
+          "nameZh": "十亿富矿"
+        },
+        {
+          "name": "Bone Bonanza",
+          "nameZh": "骸骨富矿"
+        },
+        {
+          "name": "Deep Sea"
+        },
+        {
+          "name": "Train To Rio Grande",
+          "nameZh": "里奥格兰德列车"
+        },
+        {
+          "name": "Sakura Riches 60",
+          "nameZh": "樱花财富60"
+        },
+        {
+          "name": "Krakens Hunger",
+          "nameZh": "克拉肯之怒"
+        },
+        {
+          "name": "Miss Cherry Fruits Jackpot party",
+          "nameZh": "樱桃小姐大奖派对"
+        },
+        {
+          "name": "Diamond Of Jungle",
+          "nameZh": "丛林钻石"
+        },
+        {
+          "name": "Mice & Magic Wonder Spin",
+          "nameZh": "魔法鼠奇幻转盘"
+        },
+        {
+          "name": "Wild Heart",
+          "nameZh": "狂野之心"
+        },
+        {
+          "name": "Loki Loot",
+          "nameZh": "洛基宝藏"
+        },
+        {
+          "name": "Olympus Trueways",
+          "nameZh": "奥林匹斯"
+        },
+        {
+          "name": "Mystery Garden",
+          "nameZh": "神秘花园"
+        },
+        {
+          "name": "Tramp Day Trueways",
+          "nameZh": "流浪汉之日"
+        },
+        {
+          "name": "Dragon Queen Megaways"
+        },
+        {
+          "name": "Lady Lucky Gun",
+          "nameZh": "幸运女枪手"
+        },
+        {
+          "name": "Grand Mustang",
+          "nameZh": "烈焰野马"
+        },
+        {
+          "name": "Crystal Clusters",
+          "nameZh": "水晶宝石"
+        },
+        {
+          "name": "Big Tuna Bonanza",
+          "nameZh": "巨型金枪鱼富矿"
+        },
+        {
+          "name": "Lucky Lager X 9990",
+          "nameZh": "幸运拉格x9990"
+        },
+        {
+          "name": "Fruit Million",
+          "nameZh": "水果百万富翁"
+        },
+        {
+          "name": "Doomsday Saloon",
+          "nameZh": "末日酒馆"
+        },
+        {
+          "name": "Snoop Dogg Dollars",
+          "nameZh": "史努比狗狗财富"
+        },
+        {
+          "name": "Book Of Cats Megaways",
+          "nameZh": "猫咪之书"
+        },
+        {
+          "name": "Book Of Kemet",
+          "nameZh": "凯梅特之书"
+        },
+        {
+          "name": "Candy Monsta",
+          "nameZh": "糖果怪兽"
+        },
+        {
+          "name": "Clover Bonanza",
+          "nameZh": "幸运四叶草"
+        },
+        {
+          "name": "Dice Bonanza",
+          "nameZh": "骰子富矿"
+        },
+        {
+          "name": "Forty Fruity Million",
+          "nameZh": "水果四千万"
+        },
+        {
+          "name": "Gangsterz",
+          "nameZh": "黑帮风云"
+        },
+        {
+          "name": "Gemza",
+          "nameZh": "宝石奇缘"
+        },
+        {
+          "name": "Gift Rush",
+          "nameZh": "礼物狂潮"
+        },
+        {
+          "name": "Halloween Bonanza",
+          "nameZh": "万圣节富矿"
+        },
+        {
+          "name": "Luck And Magic",
+          "nameZh": "幸运魔法"
+        },
+        {
+          "name": "Lucky8 Merge Up",
+          "nameZh": "幸运8合成"
+        },
+        {
+          "name": "Lucky Dama Muerta",
+          "nameZh": "幸运亡灵女郎"
+        },
+        {
+          "name": "Lucky Farm Bonanza",
+          "nameZh": "幸运农场"
+        },
+        {
+          "name": "Lucky Oak",
+          "nameZh": "幸运橡树"
+        },
+        {
+          "name": "Book Of Panda",
+          "nameZh": "熊猫之书"
+        },
+        {
+          "name": "Gemhalla",
+          "nameZh": "宝石英灵殿"
+        },
+        {
+          "name": "Joker Queen",
+          "nameZh": "小丑女王"
+        },
+        {
+          "name": "Lucky Crew",
+          "nameZh": "幸运小队"
+        },
+        {
+          "name": "Lucky Lady Moon Megaways",
+          "nameZh": "狼月女王"
+        },
+        {
+          "name": "Merge Up",
+          "nameZh": "合成大作战"
+        },
+        {
+          "name": "Penny Pelican",
+          "nameZh": "佩妮鹈鹕"
+        },
+        {
+          "name": "Pop Zen",
+          "nameZh": "禅意乐趣"
+        },
+        {
+          "name": "Potion Spells",
+          "nameZh": "魔法药剂"
+        },
+        {
+          "name": "Road2 Riches",
+          "nameZh": "致富之路"
+        },
+        {
+          "name": "Savage Buffalo Spirit",
+          "nameZh": "狂野水牛之魂"
+        },
+        {
+          "name": "Savage Buffalo Spirit Megaways",
+          "nameZh": "狂野水牛之魂"
+        },
+        {
+          "name": "Soccermania",
+          "nameZh": "足球狂热"
+        },
+        {
+          "name": "Sweet Rush Megaways",
+          "nameZh": "甜蜜狂潮"
+        },
+        {
+          "name": "Tramp Day",
+          "nameZh": "流浪汉之日"
+        },
+        {
+          "name": "Wild Cash",
+          "nameZh": "狂野现金"
+        },
+        {
+          "name": "Wild Cash Dice",
+          "nameZh": "狂野现金骰"
+        },
+        {
+          "name": "Wbc Ring Of Riches"
+        },
+        {
+          "name": "Wild Tiger",
+          "nameZh": "狂野之虎"
+        },
+        {
+          "name": "Domnitors Treasure",
+          "nameZh": "统治者的宝藏"
+        },
+        {
+          "name": "Easter Heist",
+          "nameZh": "复活节大劫案"
+        },
+        {
+          "name": "God Of Wealth Hold And Win",
+          "nameZh": "财神锁定赢"
+        },
+        {
+          "name": "Gold Rush With Johnny",
+          "nameZh": "约翰尼·卡什淘金热"
+        },
+        {
+          "name": "Hit The Route",
+          "nameZh": "财富之路"
+        },
+        {
+          "name": "Miss Cherry Fruits",
+          "nameZh": "樱桃小姐"
+        },
+        {
+          "name": "Monster Hunt",
+          "nameZh": "怪兽猎人"
+        },
+        {
+          "name": "Royal High Road",
+          "nameZh": "皇家致富路"
+        },
+        {
+          "name": "Slot Machine",
+          "nameZh": "经典老虎机"
+        },
+        {
+          "name": "Alien Fruits2",
+          "nameZh": "外星水果2"
+        },
+        {
+          "name": "All Star Fruits",
+          "nameZh": "全明星水果"
+        },
+        {
+          "name": "Burning Chilli X",
+          "nameZh": "烈焰辣椒X"
+        },
+        {
+          "name": "Carnival Bonanza",
+          "nameZh": "嘉年华富矿"
+        },
+        {
+          "name": "Disco Party",
+          "nameZh": "迪斯科派对"
+        },
+        {
+          "name": "Dragon Age",
+          "nameZh": "龙之纪元：锁定赢"
+        },
+        {
+          "name": "Forgotten",
+          "nameZh": "遗忘之境"
+        },
+        {
+          "name": "Fortuna Trueways",
+          "nameZh": "幸运女神"
+        },
+        {
+          "name": "Gold Magnate",
+          "nameZh": "黄金大亨"
+        },
+        {
+          "name": "Gold Of Minos",
+          "nameZh": "米诺斯黄金"
+        },
+        {
+          "name": "Golden Pride",
+          "nameZh": "黄金荣耀"
+        },
+        {
+          "name": "Haunted Reels",
+          "nameZh": "幽灵卷轴"
+        },
+        {
+          "name": "Hot Chilli Bells",
+          "nameZh": "火辣椒铃"
+        },
+        {
+          "name": "Lucky Ducky",
+          "nameZh": "幸运鸭"
+        },
+        {
+          "name": "Lucky Lu",
+          "nameZh": "幸运露露"
+        },
+        {
+          "name": "Oof",
+          "nameZh": "OOF黄金矿星"
+        },
+        {
+          "name": "Panda Luck",
+          "nameZh": "熊猫幸运"
+        },
+        {
+          "name": "Rotating Element",
+          "nameZh": "元素轮转"
+        },
+        {
+          "name": "Royal Fruits Multi Lines"
+        },
+        {
+          "name": "Treasure Of Anubis",
+          "nameZh": "阿努比斯宝藏"
+        },
+        {
+          "name": "Voodoo People",
+          "nameZh": "巫毒部落"
+        },
+        {
+          "name": "Wild Card Gang",
+          "nameZh": "狂野王牌帮"
+        },
+        {
+          "name": "Wild Cash X9990",
+          "nameZh": "狂野现金x9990"
+        },
+        {
+          "name": "Wild West Trueways",
+          "nameZh": "狂野西部"
         }
       ]
     },
@@ -4366,408 +5255,408 @@
       "name": "HSD",
       "games": [
         {
-          "name": "Dawn of Kings",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Divine Drop",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Keep'em",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Rusty & Curly",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Bouncy Bombs",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Feel The Beat",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Slayers Inc",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Orb of Destiny",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fist Of Destruction",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Cash Crew",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Beam Boys",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Born Wild",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Dark Summoning",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Xmas Drop",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Eye of the Panda",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Benny The Beer",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Densho",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Le Bandit",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Ronin Stackways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Drop'em",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Vending Machine",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Beast Below",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Mighty Masks",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Temple of Torment",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Stack'em",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Break Bones",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Forest Fortune",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Outlaws Inc.",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "ITERO",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Hand of Anubis",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "The Bowery Boys",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "King Carrot",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Joker Bombs",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Tasty Treats",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Wanted Dead or a Wild",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Aztec Twist",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Chaos Crew",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Cubes",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Frutz",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Hop'n'Pop",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Mystery Motel",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "2 Wild 2 Die",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Mayan Stackways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Cursed Seas",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fear the Dark",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Pray for Three",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Ze Zeus",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Twisted Lab",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Le Zeus",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Spinman",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Tai the Toad",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Keep 'em Cool",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Ultimate Slot of America",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Booze Bash",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Rainbow Princess",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fred's Food Truck",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Miami Mayhem",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Tiger Legends",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Aiko and the Wind Spirit",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Invictus",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "The Luxe",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Marlin Masters: The Big Haul",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Immortal Desire",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Stormforged",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Buffalo Stack'n'Sync",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Rotten",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Dork Unit",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Double Rainbow",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Book of Time",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "RIP City",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Frank's Farm",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Fruit Duel",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gladiator Legends",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Gronk's Gems",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Pug Life",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Toshi Video Club",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Magic Piggy",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Time Spinners",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Alpha Eagle",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Eye Of Medusa",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "The Respinners",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Cash Quest",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Warrior Ways",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Dragon's Domain",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "OmNom",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Bloodthirst",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Cubes 2",
-          "nameZh": "SLOT"
+          "name": "Keepem",
+          "nameZh": "坚守到底"
         },
         {
           "name": "Jelly Slice",
-          "nameZh": "SLOT"
+          "nameZh": "果冻切切乐"
         },
         {
-          "name": "Chaos Crew 2",
-          "nameZh": "SLOT"
+          "name": "Divine Drop",
+          "nameZh": "神圣降临"
         },
         {
-          "name": "Cursed Crypt",
-          "nameZh": "SLOT"
+          "name": "Dawn Of Kings",
+          "nameZh": "王者黎明"
         },
         {
-          "name": "Bullets and Bounty",
-          "nameZh": "SLOT"
+          "name": "Born Wild",
+          "nameZh": "天生狂野"
         },
         {
-          "name": "Stormborn",
-          "nameZh": "SLOT"
+          "name": "Dark Summoning",
+          "nameZh": "暗黑召唤"
+        },
+        {
+          "name": "Xmas Drop",
+          "nameZh": "圣诞惊喜"
+        },
+        {
+          "name": "Eye Of The Panda",
+          "nameZh": "熊猫之眼"
+        },
+        {
+          "name": "Benny The Beer",
+          "nameZh": "啤酒本尼"
+        },
+        {
+          "name": "Chaos Crew2",
+          "nameZh": "混沌小队2"
+        },
+        {
+          "name": "Densho",
+          "nameZh": "Densho 传承"
+        },
+        {
+          "name": "Le Bandit",
+          "nameZh": "大盗"
+        },
+        {
+          "name": "Ronin Stackway",
+          "nameZh": "浪人 Stackways"
+        },
+        {
+          "name": "Drop Em",
+          "nameZh": "极限掉落"
+        },
+        {
+          "name": "Vending Machine",
+          "nameZh": "幸运售货机"
+        },
+        {
+          "name": "Beast Below",
+          "nameZh": "深渊巨兽"
+        },
+        {
+          "name": "Mighty Masks",
+          "nameZh": "神威面具"
+        },
+        {
+          "name": "Temple Of Torment",
+          "nameZh": "苦难神殿"
+        },
+        {
+          "name": "Stack Em",
+          "nameZh": "疯狂堆叠"
+        },
+        {
+          "name": "Break Bones",
+          "nameZh": "碎骨狂徒"
+        },
+        {
+          "name": "Forest Fortune",
+          "nameZh": "森林宝藏"
+        },
+        {
+          "name": "Outlaws Inc",
+          "nameZh": "亡命之徒"
+        },
+        {
+          "name": "Itero",
+          "nameZh": "ITERO"
+        },
+        {
+          "name": "Toshi Video Club",
+          "nameZh": "托希电玩俱乐部"
+        },
+        {
+          "name": "Om Nom",
+          "nameZh": "OmNom"
         },
         {
           "name": "Cash Compass",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "Rocket Reels",
-          "nameZh": "SLOT"
+          "nameZh": "财富罗盘"
         },
         {
           "name": "Let It Snow",
-          "nameZh": "SLOT"
+          "nameZh": "雪花纷飞"
         },
         {
           "name": "Miami Multiplier",
-          "nameZh": "SLOT"
+          "nameZh": "迈阿密倍增"
+        },
+        {
+          "name": "Immortal Desire",
+          "nameZh": "不朽欲望"
+        },
+        {
+          "name": "Eye Of Medusa",
+          "nameZh": "美杜莎之眼"
+        },
+        {
+          "name": "The Respinners",
+          "nameZh": "无限重旋"
+        },
+        {
+          "name": "Cubes 2",
+          "nameZh": "方块狂欢2"
+        },
+        {
+          "name": "Cash Quest",
+          "nameZh": "财富探险"
         },
         {
           "name": "Harvest Wilds",
-          "nameZh": "SLOT"
-        },
-        {
-          "name": "SixSixSix",
-          "nameZh": "SLOT"
+          "nameZh": "狂野丰收"
         },
         {
           "name": "Alchemist Wonders",
-          "nameZh": "SLOT"
+          "nameZh": "炼金奇迹"
         },
         {
           "name": "The Wild wood Curse",
-          "nameZh": "SLOT"
+          "nameZh": "荒野森林诅咒"
         },
         {
           "name": "Bash Bros",
-          "nameZh": "SLOT"
+          "nameZh": "狂暴兄弟"
+        },
+        {
+          "name": "Rusty Curly",
+          "nameZh": "鲁斯蒂与卷毛"
+        },
+        {
+          "name": "Bouncy Bombs",
+          "nameZh": "弹跳炸弹"
+        },
+        {
+          "name": "Feel The Beat",
+          "nameZh": "节奏狂潮"
+        },
+        {
+          "name": "Slayers Inc",
+          "nameZh": "猎杀集团"
+        },
+        {
+          "name": "Orbof Destiny",
+          "nameZh": "命运宝珠"
+        },
+        {
+          "name": "Fist Of Destruction",
+          "nameZh": "毁灭之拳"
+        },
+        {
+          "name": "Cash Crew",
+          "nameZh": "财富小队"
+        },
+        {
+          "name": "Beam Boys",
+          "nameZh": "光束少年"
+        },
+        {
+          "name": "Hand Of Anubis",
+          "nameZh": "阿努比斯之手"
+        },
+        {
+          "name": "Warrior Ways",
+          "nameZh": "战士之道"
+        },
+        {
+          "name": "The Bowery Boys",
+          "nameZh": "鲍威里兄弟"
+        },
+        {
+          "name": "King Carrot",
+          "nameZh": "胡萝卜国王"
+        },
+        {
+          "name": "Joker Bombs",
+          "nameZh": "小丑炸弹"
+        },
+        {
+          "name": "Tasty Treats",
+          "nameZh": "美味诱惑"
+        },
+        {
+          "name": "Wanted Dead Or A Wild",
+          "nameZh": "通缉令：死或狂野"
+        },
+        {
+          "name": "Aztec Twist",
+          "nameZh": "阿兹特克旋转"
+        },
+        {
+          "name": "Chaos Crew",
+          "nameZh": "混沌小队"
+        },
+        {
+          "name": "Cubes",
+          "nameZh": "方块狂欢"
+        },
+        {
+          "name": "Frutz",
+          "nameZh": "Frutz 水果乐"
+        },
+        {
+          "name": "Hop N Pop",
+          "nameZh": "跳跳乐"
+        },
+        {
+          "name": "Mystery Motel",
+          "nameZh": "神秘汽车旅馆"
+        },
+        {
+          "name": "Wild2 Die",
+          "nameZh": "狂野不死"
+        },
+        {
+          "name": "Mayan Stackways",
+          "nameZh": "玛雅 Stackways"
+        },
+        {
+          "name": "Cursed Seas",
+          "nameZh": "诅咒之海"
+        },
+        {
+          "name": "Fear The Dark",
+          "nameZh": "暗夜恐惧"
+        },
+        {
+          "name": "Stormforged",
+          "nameZh": "风暴铸魂"
+        },
+        {
+          "name": "Magic Piggy",
+          "nameZh": "魔法小猪"
+        },
+        {
+          "name": "Bloodthirst",
+          "nameZh": "嗜血狂潮"
+        },
+        {
+          "name": "Franks Farm",
+          "nameZh": "弗兰克农场"
+        },
+        {
+          "name": "R I P City",
+          "nameZh": "亡命之城"
+        },
+        {
+          "name": "Rotten",
+          "nameZh": "腐朽之境"
+        },
+        {
+          "name": "Gronks Gems",
+          "nameZh": "格隆克的宝石"
+        },
+        {
+          "name": "Bookof Time",
+          "nameZh": "时间之书"
+        },
+        {
+          "name": "Pug Life",
+          "nameZh": "巴哥人生"
+        },
+        {
+          "name": "Alpha Eagle",
+          "nameZh": "苍鹰之王"
+        },
+        {
+          "name": "Time Spinners",
+          "nameZh": "时光旋转者"
+        },
+        {
+          "name": "Fruit Duel",
+          "nameZh": "水果对决"
+        },
+        {
+          "name": "Dork Unit",
+          "nameZh": "怪咖小队"
+        },
+        {
+          "name": "Buffalo Stack N Sync",
+          "nameZh": "水牛堆叠"
+        },
+        {
+          "name": "Gladiator Legends",
+          "nameZh": "角斗士传奇"
+        },
+        {
+          "name": "Double Rainbow",
+          "nameZh": "双彩虹"
+        },
+        {
+          "name": "Rocket Reels",
+          "nameZh": "火箭卷轴"
+        },
+        {
+          "name": "Prayfor Three",
+          "nameZh": "三重祈愿"
+        },
+        {
+          "name": "Ze Zeus",
+          "nameZh": "Ze 宙斯"
+        },
+        {
+          "name": "Twisted Lab",
+          "nameZh": "疯狂实验室"
+        },
+        {
+          "name": "Le Zeus",
+          "nameZh": "Le 宙斯"
+        },
+        {
+          "name": "Spinman",
+          "nameZh": "旋转侠"
+        },
+        {
+          "name": "Cursed Crypt",
+          "nameZh": "诅咒墓穴"
+        },
+        {
+          "name": "Dragons Domain",
+          "nameZh": "巨龙领域"
+        },
+        {
+          "name": "Six Six Six",
+          "nameZh": "666.0"
+        },
+        {
+          "name": "Taithe Toad",
+          "nameZh": "蟾蜍泰"
+        },
+        {
+          "name": "Keep Em Cool",
+          "nameZh": "冷静出击"
+        },
+        {
+          "name": "Ultimate Slot Of America",
+          "nameZh": "美国终极老虎机"
+        },
+        {
+          "name": "Booze Bash",
+          "nameZh": "狂欢酒派对"
+        },
+        {
+          "name": "Rainbow Princess",
+          "nameZh": "彩虹公主"
+        },
+        {
+          "name": "Freds Food Truck",
+          "nameZh": "弗雷德餐车"
+        },
+        {
+          "name": "Miami Mayhem",
+          "nameZh": "迈阿密狂潮"
+        },
+        {
+          "name": "Tiger Legends",
+          "nameZh": "猛虎传奇"
+        },
+        {
+          "name": "Aiko Andthe Wind Spirit",
+          "nameZh": "爱子与风之精灵"
+        },
+        {
+          "name": "Invictus",
+          "nameZh": "无敌战神"
+        },
+        {
+          "name": "Bulletsand Bounty",
+          "nameZh": "子弹与赏金"
+        },
+        {
+          "name": "The Luxe",
+          "nameZh": "奢华之境"
+        },
+        {
+          "name": "Stormborn",
+          "nameZh": "风暴之子"
+        },
+        {
+          "name": "Marlin Masters The Big Haul",
+          "nameZh": "旗鱼大师：满载而归"
         }
       ]
     }

@@ -46,13 +46,13 @@ AG 为具有多内容、多钱包和多地区需求的 Slot 平台提供 B2B API
 | 全球服务 | 支持 35 个国家和地区，并采用全球低延迟访问设计 | 为多地区项目缩短访问路径并准备落地范围 |
 | 技术交付 | 范围确认、联调准备、测试、核对与上线支持 | 把 API 接入转化为可验收的实际项目 |
 
-## 一套 API 接入 11 家游戏厂商
+## 一套 API 接入 13 家游戏厂商
 
-AG Slots API 当前整合以下 11 家游戏厂商：
+AG Slots API 当前整合以下 13 家游戏厂商：
 
-**PGSoft · Pragmatic · Evoplay · CP Games · WG Games · JILI · TADA · JDB · FC · BG · HSD**
+**PGSoft · Pragmatic · Evoplay · 3 Oaks Gaming · JILI · CQ9 · CP Games · WG Games · TADA · JDB · FC · BG · HSD**
 
-厂商发现、游戏列表和游戏会话启动通过一套接入流程完成。查看[游戏厂商目录](docs/game-providers.md)、完整的[1,194 条游戏名称映射](docs/game-catalog.md)或结构化的[游戏目录 JSON](data/game-catalog.json)。
+厂商发现、游戏列表和游戏会话启动通过一套接入流程完成。查看[游戏厂商目录](docs/game-providers.md)、完整的[1,459 条游戏名称映射](docs/game-catalog.md)或结构化的[游戏目录 JSON](data/game-catalog.json)。
 
 ## Slots API 接入通常覆盖什么
 
@@ -102,7 +102,7 @@ Slots API 接入把游戏启动、内容和运营连接成一条完整协作路�
 - [AG Company Profile](docs/about-ag.md)
 - [业务与解决方案](docs/business-overview.md)
 - [全球 35 个国家与地区](docs/global-coverage.md)
-- [11 家游戏厂商](docs/game-providers.md)
+- [13 家游戏厂商](docs/game-providers.md)
 - [完整游戏目录映射](docs/game-catalog.md)
 - [公开 API 范围](docs/api-surface.md)
 - [单一钱包与转账钱包](docs/wallet-models.md)

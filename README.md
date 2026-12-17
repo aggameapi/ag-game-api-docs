@@ -44,13 +44,13 @@ Read the complete [AG company profile](docs/about-ag.md), [business overview](do
 | Global delivery | Support across 35 countries and regions with global low-latency access design | Prepare multi-region rollouts with shorter access paths |
 | Technical delivery | Scope review, integration preparation, testing, reconciliation, and launch support | Turn API access into an operationally testable project |
 
-## 11 game providers through one API
+## 13 game providers through one API
 
-The AG Slots API portfolio brings together 11 game providers:
+The AG Slots API portfolio brings together 13 game providers:
 
-**PGSoft · Pragmatic · Evoplay · CP Games · WG Games · JILI · TADA · JDB · FC · BG · HSD**
+**PGSoft · Pragmatic · Evoplay · 3 Oaks Gaming · JILI · CQ9 · CP Games · WG Games · TADA · JDB · FC · BG · HSD**
 
-Provider discovery, game listing, and game-session launch are organized through one integration flow. Explore the [game provider directory](docs/game-providers.md), browse the complete [1,194-entry game catalog mapping](docs/game-catalog.md), or use the structured [game catalog JSON](data/game-catalog.json).
+Provider discovery, game listing, and game-session launch are organized through one integration flow. Explore the [game provider directory](docs/game-providers.md), browse the complete [1,459-entry game catalog mapping](docs/game-catalog.md), or use the structured [game catalog JSON](data/game-catalog.json).
 
 ## What the Slots API integration covers
 
@@ -101,8 +101,8 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 - [About AG](docs/about-ag.md) — company positioning, mission, experience, and operating principles.
 - [Business overview](docs/business-overview.md) — the services, customers, value, and engagement model.
 - [Global coverage](docs/global-coverage.md) — the published list of 35 supported countries and regions.
-- [Game providers](docs/game-providers.md) — all 11 provider names and their place in the unified API flow.
-- [Complete game catalog](docs/game-catalog.md) — 1,194 named games mapped to their providers with available English and Chinese names.
+- [Game providers](docs/game-providers.md) — all 13 provider names and their place in the unified API flow.
+- [Complete game catalog](docs/game-catalog.md) — 1,459 named games mapped to their providers with available English and Chinese names.
 - [Public API surface](docs/api-surface.md) — the 17 public capabilities grouped by responsibility, with two higher-risk paths withheld.
 - [Single wallet and transfer wallet](docs/wallet-models.md) — how the two models change ownership and testing.
 - [Integration workflow](docs/integration-workflow.md) — a bounded path from discovery to launch review.

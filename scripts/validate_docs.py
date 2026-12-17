@@ -113,35 +113,25 @@ EXPECTED_COUNTRIES = [
     "Egypt",
 ]
 
-EXPECTED_PROVIDERS = [
-    "PGSoft",
-    "Pragmatic",
-    "Evoplay",
-    "CP Games",
-    "WG Games",
-    "JILI",
-    "TADA",
-    "JDB",
-    "FC",
-    "BG",
-    "HSD",
-]
-
 EXPECTED_PROVIDER_COUNTS = {
-    "PGSoft": 140,
-    "Pragmatic": 457,
+    "PGSoft": 149,
+    "Pragmatic": 520,
     "Evoplay": 63,
-    "CP Games": 39,
-    "WG Games": 34,
-    "JILI": 94,
-    "TADA": 78,
-    "JDB": 59,
-    "FC": 36,
-    "BG": 93,
+    "3 Oaks Gaming": 60,
+    "JILI": 117,
+    "CQ9": 57,
+    "CP Games": 47,
+    "WG Games": 38,
+    "TADA": 93,
+    "JDB": 69,
+    "FC": 47,
+    "BG": 98,
     "HSD": 101,
 }
 
-PROVIDER_LINE = "PGSoft · Pragmatic · Evoplay · CP Games · WG Games · JILI · TADA · JDB · FC · BG · HSD"
+EXPECTED_PROVIDERS = list(EXPECTED_PROVIDER_COUNTS)
+
+PROVIDER_LINE = "PGSoft · Pragmatic · Evoplay · 3 Oaks Gaming · JILI · CQ9 · CP Games · WG Games · TADA · JDB · FC · BG · HSD"
 CONTROLLED_PUBLIC_PATHS = (
     "/game/v5/cash/" "force/withdraw/all",
     "/game/v5/" "merchant/info",
@@ -219,7 +209,7 @@ def main() -> int:
             "35 countries and regions",
             "global low-latency access",
             PROVIDER_LINE,
-            "1,194-entry game catalog mapping",
+            "1,459-entry game catalog mapping",
         ],
         "README.zh-CN.md": [
             "十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。",
@@ -227,7 +217,7 @@ def main() -> int:
             "35 个国家和地区",
             "全球低延迟访问",
             PROVIDER_LINE,
-            "1,194 条游戏名称映射",
+            "1,459 条游戏名称映射",
         ],
         "docs/about-ag.md": [
             "10 Years. 1 API. 1,200+ Games. More Control.",
@@ -328,10 +318,10 @@ def main() -> int:
         numbers = [int(number) for number, _, _ in rows]
         providers = [provider.strip() for _, provider, _ in rows]
         counts = [int(count) for _, _, count in rows]
-        if numbers != list(range(1, 12)):
-            fail(errors, "docs/game-providers.md: provider numbering must be exactly 1-11")
+        if numbers != list(range(1, 14)):
+            fail(errors, "docs/game-providers.md: provider numbering must be exactly 1-13")
         if providers != EXPECTED_PROVIDERS:
-            fail(errors, "docs/game-providers.md: provider list differs from the confirmed 11-provider set")
+            fail(errors, "docs/game-providers.md: provider list differs from the confirmed 13-provider set")
         if counts != [EXPECTED_PROVIDER_COUNTS[provider] for provider in EXPECTED_PROVIDERS]:
             fail(errors, "docs/game-providers.md: provider counts differ from the catalog")
 
@@ -342,7 +332,7 @@ def main() -> int:
             fail(errors, "data/game-catalog.json: unexpected top-level keys")
         if catalog.get("schemaVersion") != 1:
             fail(errors, "data/game-catalog.json: expected schemaVersion 1")
-        if catalog.get("catalogDate") != "2026-08-07":
+        if catalog.get("catalogDate") != "2026-12-15":
             fail(errors, "data/game-catalog.json: unexpected catalog date")
         if catalog.get("officialWebsite") != OFFICIAL_SITE:
             fail(errors, "data/game-catalog.json: unexpected official website")
@@ -370,10 +360,10 @@ def main() -> int:
                 elif not isinstance(game["nameZh"], str) or not game["nameZh"]:
                     fail(errors, f"data/game-catalog.json: invalid Chinese name at {provider_name} #{index}")
             total_games += len(games)
-        if total_games != 1194:
-            fail(errors, f"data/game-catalog.json: expected 1,194 games, found {total_games}")
-        if missing_chinese != 63:
-            fail(errors, f"data/game-catalog.json: expected 63 English-only games, found {missing_chinese}")
+        if total_games != 1459:
+            fail(errors, f"data/game-catalog.json: expected 1,459 games, found {total_games}")
+        if missing_chinese != 244:
+            fail(errors, f"data/game-catalog.json: expected 244 English-only games, found {missing_chinese}")
 
         generator = subprocess.run(
             ["node", "scripts/generate_game_catalog.mjs", "--check"],
@@ -423,7 +413,7 @@ def main() -> int:
 
     print(
         f"Documentation validation passed: {len(markdown_files)} public Markdown files, "
-        "11 providers, 1,194 mapped games, 17 public endpoint rows, all required links and safety guards valid."
+        "13 providers, 1,459 mapped games, 17 public endpoint rows, all required links and safety guards valid."
     )
     return 0
 

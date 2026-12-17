@@ -12,7 +12,7 @@ This public material is not the complete production protocol and contains no usa
 
 ## Game catalog and sessions
 
-The provider catalog currently organizes **PGSoft, Pragmatic, Evoplay, CP Games, WG Games, JILI, TADA, JDB, FC, BG, and HSD** through the unified discovery and game-session flow. See the [game provider directory](game-providers.md) and [complete game catalog mapping](game-catalog.md).
+The provider catalog currently organizes **PGSoft, Pragmatic, Evoplay, 3 Oaks Gaming, JILI, CQ9, CP Games, WG Games, TADA, JDB, FC, BG, and HSD** through the unified discovery and game-session flow. See the [game provider directory](game-providers.md) and [complete game catalog mapping](game-catalog.md).
 
 | Method | Path | Integration purpose |
 | --- | --- | --- |

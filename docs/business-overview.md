@@ -20,7 +20,7 @@ AG's API direction gives the platform one place to organize its game portfolio, 
 
 One API direction provides access to a catalog of 1,200+ slot games. Catalog and session endpoints help a platform organize its content set and create player game sessions through a unified integration model.
 
-The current provider directory includes **PGSoft, Pragmatic, Evoplay, CP Games, WG Games, JILI, TADA, JDB, FC, BG, and HSD**. The [game provider directory](game-providers.md) connects these names to the catalog and session workflow, while the [complete game catalog mapping](game-catalog.md) organizes 1,194 named entries by provider.
+The current provider directory includes **PGSoft, Pragmatic, Evoplay, 3 Oaks Gaming, JILI, CQ9, CP Games, WG Games, TADA, JDB, FC, BG, and HSD**. The [game provider directory](game-providers.md) connects these names to the catalog and session workflow, while the [complete game catalog mapping](game-catalog.md) organizes 1,459 named entries by provider.
 
 Project onboarding maps the required games, versions, currencies, languages, and regions into a clear delivery list.
 

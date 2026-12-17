@@ -1,26 +1,28 @@
 # Game providers available through the AG Slots API
 
-The AG Slots API brings 11 game providers into one content-discovery and game-session integration flow. Platform teams can use the provider catalog to organize game selection and browse 1,194 named catalog entries before mapping titles into their delivery plan.
+The AG Slots API brings 13 game providers into one content-discovery and game-session integration flow. Platform teams can use the provider catalog to organize game selection and browse 1,459 named catalog entries before mapping titles into their delivery plan.
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-12-17
 
 ## Complete provider directory
 
 | # | Game provider | Mapped games |
 | ---: | --- | ---: |
-| 1 | PGSoft | 140 |
-| 2 | Pragmatic | 457 |
+| 1 | PGSoft | 149 |
+| 2 | Pragmatic | 520 |
 | 3 | Evoplay | 63 |
-| 4 | CP Games | 39 |
-| 5 | WG Games | 34 |
-| 6 | JILI | 94 |
-| 7 | TADA | 78 |
-| 8 | JDB | 59 |
-| 9 | FC | 36 |
-| 10 | BG | 93 |
-| 11 | HSD | 101 |
+| 4 | 3 Oaks Gaming | 60 |
+| 5 | JILI | 117 |
+| 6 | CQ9 | 57 |
+| 7 | CP Games | 47 |
+| 8 | WG Games | 38 |
+| 9 | TADA | 93 |
+| 10 | JDB | 69 |
+| 11 | FC | 47 |
+| 12 | BG | 98 |
+| 13 | HSD | 101 |
 
 Browse the complete [provider-to-game catalog mapping](game-catalog.md) or use the structured [game catalog JSON](../data/game-catalog.json).
 

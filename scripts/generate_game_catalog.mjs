@@ -9,16 +9,18 @@ const dataPath = path.join(root, "data", "game-catalog.json");
 const outputPath = path.join(root, "docs", "game-catalog.md");
 
 const expectedProviderCounts = new Map([
-  ["PGSoft", 140],
-  ["Pragmatic", 457],
+  ["PGSoft", 149],
+  ["Pragmatic", 520],
   ["Evoplay", 63],
-  ["CP Games", 39],
-  ["WG Games", 34],
-  ["JILI", 94],
-  ["TADA", 78],
-  ["JDB", 59],
-  ["FC", 36],
-  ["BG", 93],
+  ["3 Oaks Gaming", 60],
+  ["JILI", 117],
+  ["CQ9", 57],
+  ["CP Games", 47],
+  ["WG Games", 38],
+  ["TADA", 93],
+  ["JDB", 69],
+  ["FC", 47],
+  ["BG", 98],
   ["HSD", 101],
 ]);
 
@@ -38,10 +40,10 @@ function anchorFor(providerName) {
 
 function validateCatalog(catalog) {
   assert(catalog.schemaVersion === 1, "Expected schemaVersion 1");
-  assert(catalog.catalogDate === "2026-08-07", "Unexpected catalog date");
+  assert(catalog.catalogDate === "2026-12-15", "Unexpected catalog date");
   assert(catalog.officialWebsite === "https://aggameapi.com/", "Unexpected official website");
   assert(Array.isArray(catalog.providers), "providers must be an array");
-  assert(catalog.providers.length === expectedProviderCounts.size, "Expected 11 providers");
+  assert(catalog.providers.length === expectedProviderCounts.size, "Expected 13 providers");
 
   let total = 0;
   for (const [index, [expectedName, expectedCount]] of [...expectedProviderCounts].entries()) {
@@ -58,7 +60,7 @@ function validateCatalog(catalog) {
     }
     total += provider.games.length;
   }
-  assert(total === 1194, `Expected 1,194 game rows, found ${total}`);
+  assert(total === 1459, `Expected 1,459 game rows, found ${total}`);
   return total;
 }
 
@@ -66,7 +68,7 @@ function renderCatalog(catalog, total) {
   const lines = [
     "# Complete AG Slots API game catalog mapping",
     "",
-    `This page maps **${total.toLocaleString("en-US")} named catalog entries** across all 11 game providers in the AG Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.`,
+    `This page maps **${total.toLocaleString("en-US")} named catalog entries** across all 13 game providers in the AG Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.`,
     "",
     `**Official website:** [${catalog.officialWebsite}](${catalog.officialWebsite})`,
     "",
@@ -74,11 +76,11 @@ function renderCatalog(catalog, total) {
     ">",
     `> Mapped catalog entries: ${total.toLocaleString("en-US")}`,
     ">",
-    "> Game providers: 11",
+    "> Game providers: 13",
     ">",
     `> Catalog date: ${catalog.catalogDate}`,
     "",
-    "Last reviewed: 2026-08-09",
+    "Last reviewed: 2026-12-17",
     "",
     "## Provider navigation",
     "",

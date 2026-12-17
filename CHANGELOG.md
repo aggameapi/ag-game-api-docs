@@ -6,6 +6,8 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ### Changed
 
+- Synced the dated game catalog with AG GAME website 1.2.0: 13 providers and 1,459 catalog entries in the 2026-12-15 snapshot.
+
 - Kept the V5.0.0 catalog at 17 capabilities while replacing two higher-risk exact paths with controlled-path labels.
 - Clarified that fund-recovery and merchant-configuration details are supplied only through the controlled implementation package.
 - Added validation that prevents either controlled path from returning to public Markdown.
