@@ -14,7 +14,7 @@ This guide complements the official API documentation with company context, solu
 
 > Public guide baseline: AG Game API V5.0.0
 >
-> Last reviewed: 2026-08-16
+> Last reviewed: 2026-12-17
 
 ## About AG
 
@@ -25,13 +25,13 @@ The current business scope includes:
 - **1 API and 1,200+ slot games:** organize game content through a unified integration instead of maintaining a separate technical path for every content source;
 - **flexible RTP configuration:** manage RTP at project level across supported games and versions, aligned with the operating plan;
 - **two wallet models:** support both single-wallet and transfer-wallet integration directions according to the platform architecture;
-- **35 countries and regions:** support project and integration discussions across the published global coverage list;
+- **165 region and currency combinations:** support project and integration discussions across the published global coverage list;
 - **global low-latency access:** use a globally distributed access design to shorten regional delivery paths and support stable cross-region use;
 - **more operational control:** connect game sessions, wallet events, transaction records, reconciliation, and project configuration in one delivery workflow.
 
 Project onboarding aligns game availability, RTP scope, infrastructure, language, currency, and regional delivery with the selected game versions, deployment plan, and network conditions.
 
-Read the complete [AG company profile](docs/about-ag.md), [business overview](docs/business-overview.md), and [35-country coverage](docs/global-coverage.md).
+Read the complete [AG company profile](docs/about-ag.md), [business overview](docs/business-overview.md), and [region and currency coverage](docs/global-coverage.md).
 
 ## Business snapshot
 
@@ -41,7 +41,7 @@ Read the complete [AG company profile](docs/about-ag.md), [business overview](do
 | Platform integration | Game catalog, session launch, wallet, merchant, and record workflows | Connect the core technical path through one integration model |
 | Operational configuration | Flexible RTP configuration across supported games and project plans | Give platform teams more control over operating parameters |
 | Wallet architecture | Single-wallet and transfer-wallet options | Fit the integration to the platform's existing balance and ledger model |
-| Global delivery | Support across 35 countries and regions with global low-latency access design | Prepare multi-region rollouts with shorter access paths |
+| Global delivery | Support across 165 region and currency combinations with global low-latency access design | Prepare multi-region rollouts with shorter access paths |
 | Technical delivery | Scope review, integration preparation, testing, reconciliation, and launch support | Turn API access into an operationally testable project |
 
 ## 13 game providers through one API
@@ -100,7 +100,7 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 
 - [About AG](docs/about-ag.md) — company positioning, mission, experience, and operating principles.
 - [Business overview](docs/business-overview.md) — the services, customers, value, and engagement model.
-- [Global coverage](docs/global-coverage.md) — the published list of 35 supported countries and regions.
+- [Global coverage](docs/global-coverage.md) — the published list of 165 supported region and currency combinations.
 - [Game providers](docs/game-providers.md) — all 13 provider names and their place in the unified API flow.
 - [Complete game catalog](docs/game-catalog.md) — 1,459 named games mapped to their providers with available English and Chinese names.
 - [Public API surface](docs/api-surface.md) — the 17 public capabilities grouped by responsibility, with two higher-risk paths withheld.

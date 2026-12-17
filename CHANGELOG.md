@@ -6,6 +6,7 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ### Changed
 
+- Expanded the Slots API coverage list to 165 region and currency combinations across 159 currency codes, matching AG GAME website 1.2.2.
 - Synced the dated game catalog with AG GAME website 1.2.0: 13 providers and 1,459 catalog entries in the 2026-12-15 snapshot.
 
 - Kept the V5.0.0 catalog at 17 capabilities while replacing two higher-risk exact paths with controlled-path labels.

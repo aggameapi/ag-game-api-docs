@@ -49,7 +49,7 @@ Game records, wallet transactions, callback evidence, and merchant information h
 
 ### Global delivery
 
-AG supports project and integration discussions across 35 countries and regions. Its globally distributed access design is intended to reduce regional delivery paths and provide global low-latency access for slot platforms.
+AG supports project and integration discussions across 165 region and currency combinations. Its globally distributed access design is intended to reduce regional delivery paths and provide global low-latency access for slot platforms.
 
 Project planning maps the deployment region, network conditions, traffic profile, and architecture to an access design, then measures the result during technical testing.
 
@@ -60,7 +60,7 @@ Project planning maps the deployment region, network conditions, traffic profile
 | Existing slot platform | Add content through a unified integration model | Unified API and 1,200+ game portfolio |
 | New platform technology team | Define a usable player, session, wallet, and record path | V5.0.0 API surface and integration workflow |
 | Multi-brand platform | Standardize content and wallet responsibilities across projects | One integration model, wallet choice, and records |
-| Multi-region delivery team | Prepare content, currency, language, and access scope | 35-country support list and global low-latency access design |
+| Multi-region delivery team | Prepare content, currency, language, and access scope | region and currency coverage list and global low-latency access design |
 | Operations and support | Trace a game or money event and resolve uncertain states | Transaction records, game records, logs, and reconciliation |
 
 ## How an AG project progresses
@@ -78,7 +78,7 @@ Project planning maps the deployment region, network conditions, traffic profile
 - a clearer choice between single-wallet and transfer-wallet responsibilities;
 - access to a portfolio of 1,200+ slot games through one API direction;
 - flexible RTP configuration across supported games and project plans;
-- a repeatable delivery model for projects across 35 countries and regions;
+- a repeatable delivery model for projects across 165 region and currency combinations;
 - global low-latency access planning backed by distributed delivery paths;
 - stronger operational evidence for reconciliation and support.
 
@@ -86,4 +86,4 @@ Project planning maps the deployment region, network conditions, traffic profile
 
 Each delivery starts with a defined content list, API version, wallet model, configuration plan, target regions, technical test scope, and operating responsibilities. These inputs give both teams a clear implementation and launch path.
 
-Continue with the [integration workflow](integration-workflow.md), review the [35-country coverage](global-coverage.md), or visit the [official AG website](https://aggameapi.com/).
+Continue with the [integration workflow](integration-workflow.md), review the [region and currency coverage](global-coverage.md), or visit the [official AG website](https://aggameapi.com/).

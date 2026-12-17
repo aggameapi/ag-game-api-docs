@@ -19,7 +19,7 @@ The result is a unified API direction designed around four platform needs:
 1. connect a catalog of 1,200+ slot games through one integration;
 2. choose between single-wallet and transfer-wallet workflows;
 3. apply flexible RTP configuration across supported games, versions, and project plans;
-4. provide global low-latency access through a distributed delivery design for projects across 35 countries and regions.
+4. provide global low-latency access through a distributed delivery design for projects across 165 region and currency combinations.
 
 Beyond exposing endpoints, AG helps teams clarify responsibilities, prepare the integration path, test failure behavior, reconcile records, and move from technical access to an operationally reviewable launch candidate.
 
@@ -51,7 +51,7 @@ This experience shapes a delivery approach that starts with architecture and res
 | Wallet integration | Single-wallet and transfer-wallet directions selected according to the platform's balance and ledger architecture. |
 | Flexible RTP configuration | Project-level RTP configuration across supported games, versions, and operating plans. |
 | Records and reconciliation | Game, wallet, transaction, and merchant records used for operational lookup and evidence-based reconciliation. |
-| Global delivery | Project support across 35 countries and regions with a globally distributed, low-latency access design. |
+| Global delivery | Project support across 165 region and currency combinations with a globally distributed, low-latency access design. |
 | Integration support | Scope review, technical preparation, joint testing, failure verification, and launch-readiness collaboration. |
 
 ## What “More Control” means
@@ -74,11 +74,11 @@ Project onboarding aligns the content, technical configuration, currency, langua
 
 ## Global reach and low-latency access
 
-AG supports project and integration discussions across a published list of 35 countries and regions. The delivery design uses globally distributed access paths intended to reduce cross-region distance and support low-latency access.
+AG supports project and integration discussions across a published list of 165 region and currency combinations. The delivery design uses globally distributed access paths intended to reduce cross-region distance and support low-latency access.
 
 Delivery planning maps deployment region, network routing, traffic profile, and client connectivity to the appropriate access path, then validates the result through project testing.
 
-Review the exact [35-country and region coverage list](global-coverage.md).
+Review the exact [region and currency coverage list](global-coverage.md).
 
 ## Learn more
 

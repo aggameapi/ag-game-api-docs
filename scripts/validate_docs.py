@@ -198,7 +198,7 @@ def main() -> int:
                 fail(errors, f"{relative}: missing official website")
             if "V5.0.0" not in text:
                 fail(errors, f"{relative}: missing public API baseline")
-            if "2026-08-16" not in text:
+            if "2026-12-17" not in text:
                 fail(errors, f"{relative}: missing review date")
 
     exact_copy = {
@@ -206,7 +206,7 @@ def main() -> int:
             "10 Years. 1 API. 1,200+ Games. More Control.",
             "Flexible API solutions built for slot platforms worldwide.",
             "flexible RTP configuration",
-            "35 countries and regions",
+            "165 region and currency combinations",
             "global low-latency access",
             PROVIDER_LINE,
             "1,459-entry game catalog mapping",
@@ -214,7 +214,7 @@ def main() -> int:
         "README.zh-CN.md": [
             "十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。",
             "RTP 灵活可调",
-            "35 个国家和地区",
+            "165 个地区与币种组合",
             "全球低延迟访问",
             PROVIDER_LINE,
             "1,459 条游戏名称映射",
@@ -303,13 +303,20 @@ def main() -> int:
     global_coverage = ROOT / "docs/global-coverage.md"
     if global_coverage.is_file():
         text = global_coverage.read_text(encoding="utf-8")
-        rows = re.findall(r"^\| (\d+) \| ([^|]+?) \|", text, re.MULTILINE)
-        numbers = [int(number) for number, _ in rows]
-        countries = [country.strip() for _, country in rows]
-        if numbers != list(range(1, 36)):
-            fail(errors, "docs/global-coverage.md: country numbering must be exactly 1-35")
-        if countries != EXPECTED_COUNTRIES:
-            fail(errors, "docs/global-coverage.md: country list differs from the confirmed 35-country set")
+        rows = re.findall(
+            r"^\| (\d+) \| ([^|]+?) \| [^|]+? \| `([A-Z]{2,3}_[A-Z]{3})` \|$",
+            text,
+            re.MULTILINE,
+        )
+        numbers = [int(number) for number, _, _ in rows]
+        countries = [country for _, country, _ in rows]
+        codes = [code for _, _, code in rows]
+        if numbers != list(range(1, 166)) or len(set(codes)) != 165:
+            fail(errors, "docs/global-coverage.md: expected 165 numbered, unique currency codes")
+        if len({code.split("_")[1] for code in codes}) != 159:
+            fail(errors, "docs/global-coverage.md: expected 159 distinct currencies")
+        if countries[:len(EXPECTED_COUNTRIES)] != EXPECTED_COUNTRIES:
+            fail(errors, "docs/global-coverage.md: initial region entries or their order changed")
 
     game_providers = ROOT / "docs/game-providers.md"
     if game_providers.is_file():
