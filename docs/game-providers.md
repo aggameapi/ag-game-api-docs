@@ -35,7 +35,7 @@ The V5.0.0 game-content flow connects four practical steps:
 3. **Game listing:** `/game/v5/games` provides paginated game discovery across the selected providers.
 4. **Game-session launch:** `/game/v5/game/url` creates a player session and returns the game launch URL.
 
-This flow gives platform teams one integration model for provider selection, game discovery, and session launch across the 1,200+ game portfolio.
+This flow gives platform teams one integration model for provider selection, game discovery, and session launch across the 1,400+ game portfolio.
 
 ## Provider onboarding workflow
 

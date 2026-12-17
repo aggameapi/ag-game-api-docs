@@ -23,6 +23,7 @@ REQUIRED_FILES = {
     "data/game-catalog.json",
     "scripts/validate_docs.py",
     "scripts/generate_game_catalog.mjs",
+    "examples/README.md",
     "docs/api-surface.md",
     "docs/about-ag.md",
     "docs/about-ag.zh-CN.md",
@@ -37,12 +38,25 @@ REQUIRED_FILES = {
     "docs/faq.md",
 }
 
+EXAMPLE_FILES = {
+    "examples/Providers.java",
+    "examples/providers.py",
+    "examples/providers.php",
+    "examples/providers.mjs",
+    "examples/openapi.json",
+    "examples/postman.json",
+    "examples/mock.py",
+    "examples/test_examples.py",
+}
+REQUIRED_FILES.update(EXAMPLE_FILES)
+
 PUBLIC_MARKDOWN = {
     "README.md",
     "README.zh-CN.md",
     "SECURITY.md",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
+    "examples/README.md",
     "docs/api-surface.md",
     "docs/about-ag.md",
     "docs/about-ag.zh-CN.md",
@@ -177,12 +191,43 @@ def validate_markdown(path: Path, errors: list[str]) -> None:
                 fail(errors, f"{relative}: exposes a controlled API path")
 
 
+def validate_examples(errors: list[str]) -> None:
+    for relative in sorted(EXAMPLE_FILES):
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        for label, pattern in SAFETY_PATTERNS.items():
+            if pattern.search(text):
+                fail(errors, f"{relative}: matched {label}")
+        if any(path in text for path in CONTROLLED_PUBLIC_PATHS):
+            fail(errors, f"{relative}: exposes a controlled API path")
+
+    spec = json.loads((ROOT / "examples/openapi.json").read_text(encoding="utf-8"))
+    collection = json.loads((ROOT / "examples/postman.json").read_text(encoding="utf-8"))
+    host = "http://127.0.0.1:48765"
+    paths = ["/game/v5/providers", "/wallet/win"]
+    if spec["servers"] != [{"url": host}] or set(spec["paths"]) != set(paths):
+        fail(errors, "examples/openapi.json: expected only local exercise routes")
+    requests = [item["request"] for item in collection["item"]]
+    if [r["url"] for r in requests] != [host + p for p in paths for _ in range(2)]:
+        fail(errors, "examples/postman.json: expected only local exercise requests")
+    if any(r["method"] != "POST" for r in requests):
+        fail(errors, "examples/postman.json: unexpected method")
+
+
 def main() -> int:
     errors: list[str] = []
 
     for relative in sorted(REQUIRED_FILES):
         if not (ROOT / relative).is_file():
             fail(errors, f"missing required file: {relative}")
+
+    if errors:
+        print("\n".join(errors))
+        return 1
+    validate_examples(errors)
+    for relative in PUBLIC_MARKDOWN - {"CHANGELOG.md"}:
+        current = (ROOT / relative).read_text(encoding="utf-8")
+        if re.search(r"(?:1,?200\+|1,?458 (?:entries|games)|35[- ]countr|35 个国家)", current, re.I):
+            fail(errors, f"{relative}: outdated public catalog or coverage")
 
     markdown_files = sorted(
         ROOT / relative for relative in REQUIRED_FILES if relative.endswith(".md")
@@ -203,13 +248,16 @@ def main() -> int:
 
     exact_copy = {
         "README.md": [
-            "10 Years. 1 API. 1,200+ Games. More Control.",
+            "10 Years. 1 API. 1,400+ Games. More Control.",
             "Flexible API solutions built for slot platforms worldwide.",
             "flexible RTP configuration",
             "165 region and currency combinations",
             "global low-latency access",
             PROVIDER_LINE,
             "1,459-entry game catalog mapping",
+            "159 currency codes",
+            "2026-12-15",
+            "examples/README.md",
         ],
         "README.zh-CN.md": [
             "十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。",
@@ -218,9 +266,13 @@ def main() -> int:
             "全球低延迟访问",
             PROVIDER_LINE,
             "1,459 条游戏名称映射",
+            "1,400+",
+            "159 种币种代码",
+            "2026-12-15",
+            "examples/README.md",
         ],
         "docs/about-ag.md": [
-            "10 Years. 1 API. 1,200+ Games. More Control.",
+            "10 Years. 1 API. 1,400+ Games. More Control.",
             "Flexible API solutions built for slot platforms worldwide.",
             "RTP configuration is managed at project level",
         ],

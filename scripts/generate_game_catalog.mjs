@@ -72,7 +72,7 @@ function renderCatalog(catalog, total) {
     "",
     `**Official website:** [${catalog.officialWebsite}](${catalog.officialWebsite})`,
     "",
-    "> Portfolio: 1,200+ slot games",
+    "> Portfolio: 1,400+ slot games",
     ">",
     `> Mapped catalog entries: ${total.toLocaleString("en-US")}`,
     ">",

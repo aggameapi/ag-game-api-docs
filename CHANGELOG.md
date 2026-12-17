@@ -4,7 +4,13 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ## [Unreleased]
 
+### Added
+
+- Added a local mock with OpenAPI and Postman files, four provider-list examples and a repeatable settlement callback exercise for the 1.1.0 guide. The referenced API remains V5.0.0.
+
 ### Changed
+
+- Aligned the English and Chinese introductions, company pages and generated catalog with AG GAME 1.3.0's 1,400+ portfolio description. The dated catalog still contains 1,459 entries.
 
 - Expanded the Slots API coverage list to 165 region and currency combinations across 159 currency codes, matching AG GAME website 1.2.2.
 - Synced the dated game catalog with AG GAME website 1.2.0: 13 providers and 1,459 catalog entries in the 2026-12-15 snapshot.

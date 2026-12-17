@@ -2,15 +2,13 @@
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-> **10 Years. 1 API. 1,200+ Games. More Control.**
+> **10 Years. 1 API. 1,400+ Games. More Control.**
 >
 > Flexible API solutions built for slot platforms worldwide.
 
-AG has spent ten years focused on helping slot platforms integrate content, wallet workflows, and operating controls through a more efficient and flexible API solution. One API connects a catalog of 1,200+ slot games with game launch, wallet integration, records, and project-level configuration capabilities.
+AG GAME connects platforms to 13 providers through one Slots API. The [2026-12-15 catalog](docs/game-catalog.md) contains **1,459 entries**. The [coverage table](docs/global-coverage.md) lists **165 region and currency combinations** across **159 currency codes**. Confirm each game version, wallet, market and merchant activation during project onboarding.
 
-This repository is a public, practical guide for platform, engineering, and operations teams evaluating an integration with the AG Game Slots API. It explains the company and business scope, the main integration decisions, and the checks required before launch.
-
-This guide complements the official API documentation with company context, solution architecture, implementation planning, and operational practices.
+Developers can [run the local examples](examples/README.md) in PHP, Node.js, Java or Python, import the OpenAPI and Postman files, and test a repeated wallet callback with synthetic data.
 
 > Public guide baseline: AG Game API V5.0.0
 >
@@ -22,7 +20,7 @@ AG builds B2B API solutions for slot platforms operating across multiple content
 
 The current business scope includes:
 
-- **1 API and 1,200+ slot games:** organize game content through a unified integration instead of maintaining a separate technical path for every content source;
+- **1 API and 1,400+ slot games:** organize game content through a unified integration instead of maintaining a separate technical path for every content source;
 - **flexible RTP configuration:** manage RTP at project level across supported games and versions, aligned with the operating plan;
 - **two wallet models:** support both single-wallet and transfer-wallet integration directions according to the platform architecture;
 - **165 region and currency combinations:** support project and integration discussions across the published global coverage list;
@@ -37,7 +35,7 @@ Read the complete [AG company profile](docs/about-ag.md), [business overview](do
 
 | Focus | What AG provides | Platform value |
 | --- | --- | --- |
-| Content aggregation | One API for a catalog of 1,200+ slot games | Reduce repeated content-integration work |
+| Content aggregation | One API for a catalog of 1,400+ slot games | Reduce repeated content-integration work |
 | Platform integration | Game catalog, session launch, wallet, merchant, and record workflows | Connect the core technical path through one integration model |
 | Operational configuration | Flexible RTP configuration across supported games and project plans | Give platform teams more control over operating parameters |
 | Wallet architecture | Single-wallet and transfer-wallet options | Fit the integration to the platform's existing balance and ledger model |
@@ -102,7 +100,7 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 - [Business overview](docs/business-overview.md) — the services, customers, value, and engagement model.
 - [Global coverage](docs/global-coverage.md) — the published list of 165 supported region and currency combinations.
 - [Game providers](docs/game-providers.md) — all 13 provider names and their place in the unified API flow.
-- [Complete game catalog](docs/game-catalog.md) — 1,459 named games mapped to their providers with available English and Chinese names.
+- [Complete game catalog](docs/game-catalog.md) — 1,459 catalog entries grouped by provider with available English and Chinese names.
 - [Public API surface](docs/api-surface.md) — the 17 public capabilities grouped by responsibility, with two higher-risk paths withheld.
 - [Single wallet and transfer wallet](docs/wallet-models.md) — how the two models change ownership and testing.
 - [Integration workflow](docs/integration-workflow.md) — a bounded path from discovery to launch review.

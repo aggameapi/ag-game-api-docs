@@ -4,7 +4,7 @@ This page maps **1,459 named catalog entries** across all 13 game providers in t
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-> Portfolio: 1,200+ slot games
+> Portfolio: 1,400+ slot games
 >
 > Mapped catalog entries: 1,459
 >

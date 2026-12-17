@@ -1,0 +1,299 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "version": "1.1.0",
+    "title": "AG GAME local catalog and callback exercises",
+    "description": "Local exercise only. Use synthetic data on loopback. The mock uses its own transport status codes and simplified directory format. See the V5.0.0 reference for public integration details."
+  },
+  "externalDocs": {
+    "url": "https://aggameapi.com/en/api-docs/"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:48765"
+    }
+  ],
+  "paths": {
+    "/game/v5/providers": {
+      "post": {
+        "operationId": "listProviders",
+        "summary": "Read the local provider names",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false
+              },
+              "example": {}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Local example succeeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "success",
+                    "code",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "success": true,
+                  "code": "C10000",
+                  "data": [
+                    "PGSoft",
+                    "Pragmatic",
+                    "Evoplay",
+                    "3 Oaks Gaming",
+                    "JILI",
+                    "CQ9",
+                    "CP Games",
+                    "WG Games",
+                    "TADA",
+                    "JDB",
+                    "FC",
+                    "BG",
+                    "HSD"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unexpected fixture input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "success",
+                    "code",
+                    "msg"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "msg": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "success": false,
+                  "code": "C10002",
+                  "msg": "Request parameter error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/wallet/win": {
+      "post": {
+        "operationId": "repeatSettlement",
+        "summary": "Replay the published callback fixture",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "reqTraceId",
+                  "playerId",
+                  "currencyCode",
+                  "gameCode",
+                  "transactionId",
+                  "roundId",
+                  "betId",
+                  "betAmount",
+                  "winAmount",
+                  "isFree",
+                  "isEnd",
+                  "betTime",
+                  "settledTime",
+                  "type"
+                ],
+                "properties": {
+                  "reqTraceId": {
+                    "type": "string"
+                  },
+                  "playerId": {
+                    "type": "string"
+                  },
+                  "currencyCode": {
+                    "type": "string"
+                  },
+                  "gameCode": {
+                    "type": "string"
+                  },
+                  "transactionId": {
+                    "type": "string"
+                  },
+                  "roundId": {
+                    "type": "string"
+                  },
+                  "betId": {
+                    "type": "string"
+                  },
+                  "betAmount": {
+                    "type": "string"
+                  },
+                  "winAmount": {
+                    "type": "string"
+                  },
+                  "isFree": {
+                    "type": "boolean"
+                  },
+                  "isEnd": {
+                    "type": "boolean"
+                  },
+                  "betTime": {
+                    "type": "string"
+                  },
+                  "settledTime": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "reqTraceId": "trace-demo-002",
+                "playerId": "player-demo-001",
+                "currencyCode": "{currency-code}",
+                "gameCode": "{game-code}",
+                "transactionId": "txn-demo-002",
+                "roundId": "round-demo-001",
+                "betId": "bet-demo-001",
+                "betAmount": "10.00",
+                "winAmount": "18.50",
+                "isFree": false,
+                "isEnd": true,
+                "betTime": "2026-08-08T10:00:00Z",
+                "settledTime": "2026-08-08T10:00:08Z",
+                "type": "bet_win"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Local example succeeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "code",
+                    "msg",
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "msg": {
+                      "type": "string"
+                    },
+                    "success": {
+                      "type": "boolean"
+                    },
+                    "data": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "merchantBetId",
+                        "balance"
+                      ],
+                      "properties": {
+                        "merchantBetId": {
+                          "type": "string"
+                        },
+                        "balance": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "code": "C10000",
+                  "msg": "Request succeeded",
+                  "success": true,
+                  "data": {
+                    "merchantBetId": "merchant-bet-demo-001",
+                    "balance": "108.50"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unexpected fixture input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "success",
+                    "code",
+                    "msg"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean"
+                    },
+                    "code": {
+                      "type": "string"
+                    },
+                    "msg": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "success": false,
+                  "code": "C10002",
+                  "msg": "Request parameter error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

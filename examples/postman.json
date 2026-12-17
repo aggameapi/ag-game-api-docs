@@ -1,0 +1,147 @@
+{
+  "info": {
+    "name": "AG GAME local exercises",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Local exercise only. Use synthetic data on loopback. The mock uses its own transport status codes and simplified directory format. See the V5.0.0 reference for public integration details."
+  },
+  "item": [
+    {
+      "name": "Provider names",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:48765/game/v5/providers",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Invalid fixture",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:48765/game/v5/providers",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"invalid\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));",
+              "pm.test(\"Result C10002\", () => pm.expect(pm.response.json().code).to.eql(\"C10002\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "First settlement",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:48765/wallet/win",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"reqTraceId\": \"trace-demo-002\",\n  \"playerId\": \"player-demo-001\",\n  \"currencyCode\": \"{currency-code}\",\n  \"gameCode\": \"{game-code}\",\n  \"transactionId\": \"txn-demo-002\",\n  \"roundId\": \"round-demo-001\",\n  \"betId\": \"bet-demo-001\",\n  \"betAmount\": \"10.00\",\n  \"winAmount\": \"18.50\",\n  \"isFree\": false,\n  \"isEnd\": true,\n  \"betTime\": \"2026-08-08T10:00:00Z\",\n  \"settledTime\": \"2026-08-08T10:00:08Z\",\n  \"type\": \"bet_win\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));",
+              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Repeat settlement",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:48765/wallet/win",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"reqTraceId\": \"trace-demo-003\",\n  \"playerId\": \"player-demo-001\",\n  \"currencyCode\": \"{currency-code}\",\n  \"gameCode\": \"{game-code}\",\n  \"transactionId\": \"txn-demo-002\",\n  \"roundId\": \"round-demo-001\",\n  \"betId\": \"bet-demo-001\",\n  \"betAmount\": \"10.00\",\n  \"winAmount\": \"18.50\",\n  \"isFree\": false,\n  \"isEnd\": true,\n  \"betTime\": \"2026-08-08T10:00:00Z\",\n  \"settledTime\": \"2026-08-08T10:00:08Z\",\n  \"type\": \"bet_win\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));",
+              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

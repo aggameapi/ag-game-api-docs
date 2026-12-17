@@ -2,13 +2,13 @@
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-> **10 Years. 1 API. 1,200+ Games. More Control.**
+> **10 Years. 1 API. 1,400+ Games. More Control.**
 >
 > Flexible API solutions built for slot platforms worldwide.
 
 AG develops B2B API solutions for slot platforms that need to bring game content, wallet workflows, operational configuration, and multi-region delivery into one integration program.
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-12-17
 
 ## Company overview
 
@@ -16,7 +16,7 @@ For ten years, AG has focused on the practical work behind slot-platform integra
 
 The result is a unified API direction designed around four platform needs:
 
-1. connect a catalog of 1,200+ slot games through one integration;
+1. connect a catalog of 1,400+ slot games through one integration;
 2. choose between single-wallet and transfer-wallet workflows;
 3. apply flexible RTP configuration across supported games, versions, and project plans;
 4. provide global low-latency access through a distributed delivery design for projects across 165 region and currency combinations.
@@ -46,7 +46,7 @@ This experience shapes a delivery approach that starts with architecture and res
 
 | Capability | Public description |
 | --- | --- |
-| Unified game access | One API direction for a portfolio of 1,200+ slot games. |
+| Unified game access | One API direction for a portfolio of 1,400+ slot games. |
 | Game sessions | Catalog discovery, session creation, return paths, and session termination within the API flow. |
 | Wallet integration | Single-wallet and transfer-wallet directions selected according to the platform's balance and ledger architecture. |
 | Flexible RTP configuration | Project-level RTP configuration across supported games, versions, and operating plans. |

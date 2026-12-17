@@ -2,13 +2,17 @@
 
 The AG Game API V5.0.0 public documentation groups 17 endpoints by operational responsibility. This orientation map helps an integration team identify the systems and owners involved, then connect them to the implementation package.
 
-Last reviewed: 2026-08-16
+Last reviewed: 2026-12-17
 
 ## Public reference boundary
 
 The public website provides this capability catalog together with the signing method, representative fields, and redacted examples for technical evaluation. Approved endpoint paths and the HMAC algorithm do not make a signing key public: security depends on keeping the key secret and enforcing the protocol on the server. The higher-risk fund-recovery and merchant-configuration capabilities disclose their purpose publicly, while their exact paths are supplied only in the controlled implementation package.
 
 This public material is not the complete production protocol and contains no usable credentials. The real Base URL, merchant credentials, complete field constraints, final callback list, and production configuration are supplied only through the controlled project process. Do not send real player or transaction data through public issues or contact channels.
+
+## Local walkthrough
+
+Use the [loopback examples](../examples/README.md) to read a provider list and replay a synthetic settlement callback. Their OpenAPI and Postman files describe just these exercises. Refer to the [official V5.0.0 reference](https://aggameapi.com/en/api-docs/) for the public fields and error codes.
 
 ## Game catalog and sessions
 

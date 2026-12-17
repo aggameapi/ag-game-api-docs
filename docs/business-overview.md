@@ -4,11 +4,11 @@ AG provides flexible API solutions built for slot platforms worldwide. The busin
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-08-09
+Last reviewed: 2026-12-17
 
 ## Business proposition
 
-**10 Years. 1 API. 1,200+ Games. More Control.**
+**10 Years. 1 API. 1,400+ Games. More Control.**
 
 The proposition is straightforward: a platform can evaluate and deliver slot content through one coordinated technical path across providers, wallet operations, and operating regions.
 
@@ -18,7 +18,7 @@ AG's API direction gives the platform one place to organize its game portfolio, 
 
 ### Slot game aggregation
 
-One API direction provides access to a catalog of 1,200+ slot games. Catalog and session endpoints help a platform organize its content set and create player game sessions through a unified integration model.
+One API direction provides access to a catalog of 1,400+ slot games. Catalog and session endpoints help a platform organize its content set and create player game sessions through a unified integration model.
 
 The current provider directory includes **PGSoft, Pragmatic, Evoplay, 3 Oaks Gaming, JILI, CQ9, CP Games, WG Games, TADA, JDB, FC, BG, and HSD**. The [game provider directory](game-providers.md) connects these names to the catalog and session workflow, while the [complete game catalog mapping](game-catalog.md) organizes 1,459 named entries by provider.
 
@@ -57,7 +57,7 @@ Project planning maps the deployment region, network conditions, traffic profile
 
 | Team | Common need | Relevant AG capability |
 | --- | --- | --- |
-| Existing slot platform | Add content through a unified integration model | Unified API and 1,200+ game portfolio |
+| Existing slot platform | Add content through a unified integration model | Unified API and 1,400+ game portfolio |
 | New platform technology team | Define a usable player, session, wallet, and record path | V5.0.0 API surface and integration workflow |
 | Multi-brand platform | Standardize content and wallet responsibilities across projects | One integration model, wallet choice, and records |
 | Multi-region delivery team | Prepare content, currency, language, and access scope | region and currency coverage list and global low-latency access design |
@@ -76,7 +76,7 @@ Project planning maps the deployment region, network conditions, traffic profile
 
 - a smaller number of integration paths to own and maintain;
 - a clearer choice between single-wallet and transfer-wallet responsibilities;
-- access to a portfolio of 1,200+ slot games through one API direction;
+- access to a portfolio of 1,400+ slot games through one API direction;
 - flexible RTP configuration across supported games and project plans;
 - a repeatable delivery model for projects across 165 region and currency combinations;
 - global low-latency access planning backed by distributed delivery paths;
