@@ -4,6 +4,8 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-26
+
 ### Added
 
 - Added a local mock with OpenAPI and Postman files, four provider-list examples and a repeatable settlement callback exercise for the 1.1.0 guide. The referenced API remains V5.0.0.
@@ -11,10 +13,8 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 ### Changed
 
 - Aligned the English and Chinese introductions, company pages and generated catalog with AG GAME 1.3.0's 1,400+ portfolio description. The dated catalog still contains 1,459 entries.
-
 - Expanded the Slots API coverage list to 165 region and currency combinations across 159 currency codes, matching AG GAME website 1.2.2.
 - Synced the dated game catalog with AG GAME website 1.2.0: 13 providers and 1,459 catalog entries in the 2026-12-15 snapshot.
-
 - Kept the V5.0.0 catalog at 17 capabilities while replacing two higher-risk exact paths with controlled-path labels.
 - Clarified that fund-recovery and merchant-configuration details are supplied only through the controlled implementation package.
 - Added validation that prevents either controlled path from returning to public Markdown.
