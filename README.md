@@ -1,4 +1,4 @@
-# AG Game Slots API Integration Guide
+# AG GAME Slots API Integration Guide
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
@@ -6,13 +6,17 @@
 >
 > Flexible API solutions built for slot platforms worldwide.
 
-AG GAME connects platforms to 13 providers through one Slots API. The [2026-12-15 catalog](docs/game-catalog.md) contains **1,459 entries**. The [coverage table](docs/global-coverage.md) lists **165 region and currency combinations** across **159 currency codes**. Confirm each game version, wallet, market and merchant activation during project onboarding.
+AG GAME is a B2B iGaming content aggregator. Online casino platforms use one Slots API to discover games from 13 providers, launch player sessions and connect a [single wallet (seamless wallet) or transfer wallet](https://aggameapi.com/en/insights/wallet-models-for-slots-api/).
 
-Developers can [run the local examples](examples/README.md) in PHP, Node.js, Java or Python, import the OpenAPI and Postman files, and test a repeated wallet callback with synthetic data.
+The [2026-12-15 catalog](docs/game-catalog.md) lists **1,459 entries**. The [coverage table](docs/global-coverage.md) lists **165 region and currency combinations** across **159 currency codes**. Confirm game versions, wallets, markets and merchant activation during onboarding.
+
+- **Plan a rollout.** [Browse the games](https://aggameapi.com/en/game-catalog/) and use the [integration process](https://aggameapi.com/en/integration-process/) to scope your first launch.
+- **Test a wallet callback.** [Run the local examples](examples/README.md) to list providers in PHP, Node.js, Java or Python. Replay a settlement in Postman and check that the balance changes only once.
+- **Find an answer.** [Integration FAQ](docs/faq.md) · [V5.0.0 reference](https://aggameapi.com/en/api-docs/) · [中文指南](README.zh-CN.md)
 
 > Public guide baseline: AG Game API V5.0.0
 >
-> Last reviewed: 2026-12-17
+> Last reviewed: 2026-12-26
 
 ## About AG
 

@@ -4,7 +4,9 @@ The AG GAME Slots API supports the following 165 region and currency combination
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-12-17
+Check the [online region and currency directory](https://aggameapi.com/en/supported-countries/) for the full code before confirming merchant activation. A currency alone can match multiple regions.
+
+Last reviewed: 2026-12-26
 
 ## Published coverage list
 

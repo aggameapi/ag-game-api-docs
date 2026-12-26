@@ -4,6 +4,11 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-26
+
+- Updated the English and Chinese guides with links to provider profiles, wallet comparisons and onboarding steps.
+- Added a Chinese FAQ and expanded the English FAQ with local testing and duplicate settlement examples. The public API remains V5.0.0.
+
 ## [1.1.0] - 2026-12-26
 
 ### Added

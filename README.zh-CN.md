@@ -1,4 +1,4 @@
-# AG Game Slots API 接入指南
+# AG GAME Slots API 接入指南
 
 **官方网站：** [https://aggameapi.com/](https://aggameapi.com/)
 
@@ -8,13 +8,17 @@
 
 **十年打磨，致力于为全球Slot平台提供更高效、灵活的API解决方案。**
 
-AG GAME 通过一套 Slots API 接入 13 家厂商。[2026-12-15 游戏目录](docs/game-catalog.md)包含 **1,459 条记录**。[地区清单](docs/global-coverage.md)列出 **165 个地区与币种组合**，覆盖 **159 种币种代码**。具体游戏版本、钱包模式、适用市场与商户开通情况在项目接入时确认。
+AG GAME 面向 iGaming 平台提供 B2B 游戏聚合服务。平台可通过一套 Slots API 查询 13 家厂商的游戏、创建游戏会话，并按现有账务系统选择[单一钱包（Single Wallet，也称 Seamless Wallet）或转账钱包](https://aggameapi.com/zh-cn/insights/wallet-models-for-slots-api/)。
 
-开发者可以[运行本地示例](examples/README.md)，使用 PHP、Node.js、Java 或 Python 读取目录，导入 OpenAPI 与 Postman 文件，并用模拟数据验证钱包重复回调。
+[2026-12-15 游戏目录](docs/game-catalog.md)收录 **1,459 条记录**。[地区清单](docs/global-coverage.md)列出 **165 个地区与币种组合**，覆盖 **159 种币种代码**。具体游戏版本、钱包模式、适用市场与商户开通情况在接入时逐项确认。
+
+- **评估接入范围** [浏览游戏目录](https://aggameapi.com/zh-cn/game-catalog/)，再按[接入流程](https://aggameapi.com/zh-cn/integration-process/)准备首批上线清单。
+- **验证钱包回调** [运行本地示例](examples/README.md)，用 PHP、Node.js、Java 或 Python 查询厂商，再用 Postman 重放结算回调，确认余额只变动一次。
+- **查找答案** [中文常见问题](docs/faq.zh-CN.md) · [V5.0.0 技术参考](https://aggameapi.com/zh-cn/api-docs/) · [English guide](README.md)
 
 > 公开指南基线：AG Game API V5.0.0
 >
-> 最后复核：2026-12-17
+> 最后复核：2026-12-26
 
 ## 关于 AG
 
@@ -107,9 +111,9 @@ Slots API 接入把游戏启动、内容和运营连接成一条完整协作路�
 - [典型接入流程](docs/integration-workflow.md)
 - [可靠性与记录核对](docs/reliability-and-reconciliation.md)
 - [接入准备与验收清单](docs/integration-checklist.md)
-- [常见问题](docs/faq.md)
+- [中文常见问题](docs/faq.zh-CN.md) · [English FAQ](docs/faq.md)
 
-主题文档当前以英文维护，中文主入口同步核心定位与导航。
+公司介绍和常见问题提供中英文版本，其余技术专题以英文为主。
 
 ## 安全实践
 
@@ -121,10 +125,10 @@ API 密钥、商户代码、Secret、白名单、生产主机、回调主机、�
 
 ## 官方入口
 
-- [AG 官方网站](https://aggameapi.com/)
-- [中文 AG Game API 文档](https://aggameapi.com/api-docs/)
-- [中文 Slots API 概览](https://aggameapi.com/slots-api/)
-- [支持国家与地区](https://aggameapi.com/supported-countries/)
+- [AG 中文官网](https://aggameapi.com/zh-cn/)
+- [中文 AG Game API 文档](https://aggameapi.com/zh-cn/api-docs/)
+- [中文 Slots API 概览](https://aggameapi.com/zh-cn/slots-api/)
+- [支持国家与地区](https://aggameapi.com/zh-cn/supported-countries/)
 - [English guide](README.md)
 
 项目启动阶段，AG 与平台团队会把所需厂商、游戏、币种、语言、钱包模式和目标地区整理为确认后的交付方案与技术测试范围。

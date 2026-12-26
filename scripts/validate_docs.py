@@ -36,6 +36,7 @@ REQUIRED_FILES = {
     "docs/reliability-and-reconciliation.md",
     "docs/integration-checklist.md",
     "docs/faq.md",
+    "docs/faq.zh-CN.md",
 }
 
 EXAMPLE_FILES = {
@@ -69,6 +70,7 @@ PUBLIC_MARKDOWN = {
     "docs/reliability-and-reconciliation.md",
     "docs/integration-checklist.md",
     "docs/faq.md",
+    "docs/faq.zh-CN.md",
 }
 
 SAFETY_PATTERNS = {
@@ -243,7 +245,7 @@ def main() -> int:
                 fail(errors, f"{relative}: missing official website")
             if "V5.0.0" not in text:
                 fail(errors, f"{relative}: missing public API baseline")
-            if "2026-12-17" not in text:
+            if "2026-12-26" not in text:
                 fail(errors, f"{relative}: missing review date")
 
     exact_copy = {
@@ -329,6 +331,11 @@ def main() -> int:
             "transaction-value limits",
             "reused nonces",
         ],
+        "docs/faq.zh-CN.md": [
+            "不等于完整生产协议",
+            "完整签名",
+            "商户级授权",
+        ],
         "docs/faq.md": [
             "Is it unsafe to publish approved endpoint paths and the HMAC algorithm?",
             "not the complete production protocol",
@@ -375,7 +382,17 @@ def main() -> int:
         text = game_providers.read_text(encoding="utf-8")
         rows = re.findall(r"^\| (\d+) \| ([^|]+?) \| (\d+) \|$", text, re.MULTILINE)
         numbers = [int(number) for number, _, _ in rows]
-        providers = [provider.strip() for _, provider, _ in rows]
+        providers = []
+        for _, link, _ in rows:
+            match = re.fullmatch(r"\[([^]]+)\]\(https://aggameapi\.com/en/providers/([a-z0-9-]+)/\)", link)
+            if not match:
+                fail(errors, f"docs/game-providers.md: invalid profile link: {link}")
+                continue
+            name, slug = match.groups()
+            expected_slug = "3-oaks" if name == "3 Oaks Gaming" else name.lower().replace(" ", "-")
+            if slug != expected_slug:
+                fail(errors, f"docs/game-providers.md: wrong profile for {name}")
+            providers.append(name)
         counts = [int(count) for _, _, count in rows]
         if numbers != list(range(1, 14)):
             fail(errors, "docs/game-providers.md: provider numbering must be exactly 1-13")

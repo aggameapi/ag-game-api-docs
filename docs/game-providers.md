@@ -4,25 +4,25 @@ The AG Slots API brings 13 game providers into one content-discovery and game-se
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-12-17
+Last reviewed: 2026-12-26
 
 ## Complete provider directory
 
 | # | Game provider | Mapped games |
 | ---: | --- | ---: |
-| 1 | PGSoft | 149 |
-| 2 | Pragmatic | 520 |
-| 3 | Evoplay | 63 |
-| 4 | 3 Oaks Gaming | 60 |
-| 5 | JILI | 117 |
-| 6 | CQ9 | 57 |
-| 7 | CP Games | 47 |
-| 8 | WG Games | 38 |
-| 9 | TADA | 93 |
-| 10 | JDB | 69 |
-| 11 | FC | 47 |
-| 12 | BG | 98 |
-| 13 | HSD | 101 |
+| 1 | [PGSoft](https://aggameapi.com/en/providers/pgsoft/) | 149 |
+| 2 | [Pragmatic](https://aggameapi.com/en/providers/pragmatic/) | 520 |
+| 3 | [Evoplay](https://aggameapi.com/en/providers/evoplay/) | 63 |
+| 4 | [3 Oaks Gaming](https://aggameapi.com/en/providers/3-oaks/) | 60 |
+| 5 | [JILI](https://aggameapi.com/en/providers/jili/) | 117 |
+| 6 | [CQ9](https://aggameapi.com/en/providers/cq9/) | 57 |
+| 7 | [CP Games](https://aggameapi.com/en/providers/cp-games/) | 47 |
+| 8 | [WG Games](https://aggameapi.com/en/providers/wg-games/) | 38 |
+| 9 | [TADA](https://aggameapi.com/en/providers/tada/) | 93 |
+| 10 | [JDB](https://aggameapi.com/en/providers/jdb/) | 69 |
+| 11 | [FC](https://aggameapi.com/en/providers/fc/) | 47 |
+| 12 | [BG](https://aggameapi.com/en/providers/bg/) | 98 |
+| 13 | [HSD](https://aggameapi.com/en/providers/hsd/) | 101 |
 
 Browse the complete [provider-to-game catalog mapping](game-catalog.md) or use the structured [game catalog JSON](../data/game-catalog.json).
 

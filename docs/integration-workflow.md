@@ -2,7 +2,9 @@
 
 A reliable integration is easiest to manage as a sequence of scope and evidence gates. Each stage should produce a reviewable output before the next stage adds more configuration or operational risk.
 
-Last reviewed: 2026-08-09
+Use the [official integration process](https://aggameapi.com/en/integration-process/) to plan the rollout with AG GAME. Use the steps below to assign owners and record test results.
+
+Last reviewed: 2026-12-26
 
 ## 1. Scope the first deliverable
 
