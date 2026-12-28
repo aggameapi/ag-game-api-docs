@@ -1,10 +1,12 @@
-# AG business and solutions overview
+<a name="ag-business-and-solutions-overview"></a>
 
-AG provides flexible API solutions built for slot platforms worldwide. The business combines game-content access, technical integration, operating configuration, wallet collaboration, records, and multi-region delivery into one project path.
+# AG GAME business and solutions overview
+
+AG GAME provides flexible API solutions built for slot platforms worldwide. The business combines game-content access, technical integration, operating configuration, wallet collaboration, records, and multi-region delivery into one project path.
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-12-17
+Last reviewed: 2026-12-28
 
 ## Business proposition
 
@@ -12,7 +14,7 @@ Last reviewed: 2026-12-17
 
 The proposition is straightforward: a platform can evaluate and deliver slot content through one coordinated technical path across providers, wallet operations, and operating regions.
 
-AG's API direction gives the platform one place to organize its game portfolio, connect sessions and wallets, configure RTP parameters, inspect records, and prepare multi-region delivery.
+AG GAME's API direction gives the platform one place to organize its game portfolio, connect sessions and wallets, configure RTP parameters, inspect records, and prepare multi-region delivery.
 
 ## Core solution areas
 
@@ -26,11 +28,11 @@ Project onboarding maps the required games, versions, currencies, languages, and
 
 ### API integration and game launch
 
-The public V5.0.0 surface covers provider and game discovery, game-session creation, player logout, wallet collaboration, transaction queries, game records, and merchant information. AG works with the platform to map these interfaces to its existing player, session, ledger, and operations systems.
+The public V5.0.0 surface covers provider and game discovery, game-session creation, player logout, wallet collaboration, transaction queries, game records, and merchant information. AG GAME works with the platform to map these interfaces to its existing player, session, ledger, and operations systems.
 
 ### Wallet solutions
 
-AG supports two wallet integration directions:
+AG GAME supports two wallet integration directions:
 
 - **single wallet**, where the merchant platform normally keeps a unified player balance and handles the configured callbacks;
 - **transfer wallet**, where funds move between the merchant side and a game wallet through explicit operations.
@@ -39,7 +41,7 @@ The selection is based on the platform architecture, balance authority, recovery
 
 ### Flexible RTP configuration
 
-AG supports flexible, project-level RTP configuration across supported games and versions. Each project defines its configuration range, change process, testing, and operating plan.
+AG GAME supports flexible, project-level RTP configuration across supported games and versions. Each project defines its configuration range, change process, testing, and operating plan.
 
 Configuration is delivered through versioned project settings, testing, and a traceable change process.
 
@@ -49,13 +51,13 @@ Game records, wallet transactions, callback evidence, and merchant information h
 
 ### Global delivery
 
-AG supports project and integration discussions across 165 region and currency combinations. Its globally distributed access design is intended to reduce regional delivery paths and provide global low-latency access for slot platforms.
+AG GAME supports project and integration discussions across 165 region and currency combinations. Its globally distributed access design is intended to reduce regional delivery paths and provide global low-latency access for slot platforms.
 
 Project planning maps the deployment region, network conditions, traffic profile, and architecture to an access design, then measures the result during technical testing.
 
 ## Typical customers and use cases
 
-| Team | Common need | Relevant AG capability |
+| Team | Common need | Relevant AG GAME capability |
 | --- | --- | --- |
 | Existing slot platform | Add content through a unified integration model | Unified API and 1,400+ game portfolio |
 | New platform technology team | Define a usable player, session, wallet, and record path | V5.0.0 API surface and integration workflow |
@@ -63,7 +65,9 @@ Project planning maps the deployment region, network conditions, traffic profile
 | Multi-region delivery team | Prepare content, currency, language, and access scope | region and currency coverage list and global low-latency access design |
 | Operations and support | Trace a game or money event and resolve uncertain states | Transaction records, game records, logs, and reconciliation |
 
-## How an AG project progresses
+<a name="how-an-ag-project-progresses"></a>
+
+## How an AG GAME project progresses
 
 1. **Business scope:** identify content, wallet direction, countries or regions, language, currency, and launch priority.
 2. **Architecture review:** map player identity, sessions, balance authority, ledger, callbacks, and records.
@@ -86,4 +90,4 @@ Project planning maps the deployment region, network conditions, traffic profile
 
 Each delivery starts with a defined content list, API version, wallet model, configuration plan, target regions, technical test scope, and operating responsibilities. These inputs give both teams a clear implementation and launch path.
 
-Continue with the [integration workflow](integration-workflow.md), review the [region and currency coverage](global-coverage.md), or visit the [official AG website](https://aggameapi.com/).
+Continue with the [integration workflow](integration-workflow.md), review the [region and currency coverage](global-coverage.md), or visit the [official AG GAME website](https://aggameapi.com/).

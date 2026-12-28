@@ -1,6 +1,6 @@
 # AG GAME Slots API 接入指南
 
-**官方网站：** [https://aggameapi.com/](https://aggameapi.com/)
+**官方网站：** [https://aggameapi.com/](https://aggameapi.com/) · [GitHub 官方账号](https://github.com/aggameapi)
 
 > **10 Years. 1 API. 1,400+ Games. More Control.**
 >
@@ -14,15 +14,18 @@ AG GAME 面向 iGaming 平台提供 B2B 游戏聚合服务。平台可通过一�
 
 - **评估接入范围** [浏览游戏目录](https://aggameapi.com/zh-cn/game-catalog/)，再按[接入流程](https://aggameapi.com/zh-cn/integration-process/)准备首批上线清单。
 - **验证钱包回调** [运行本地示例](examples/README.md)，用 PHP、Node.js、Java 或 Python 查询厂商，再用 Postman 重放结算回调，确认余额只变动一次。
+- **安排免费联调** [确认测试范围与生产开通条件](docs/faq.zh-CN.md#free-testing)，再与项目团队核对测试权限和调用限制。
 - **查找答案** [中文常见问题](docs/faq.zh-CN.md) · [V5.0.0 技术参考](https://aggameapi.com/zh-cn/api-docs/) · [English guide](README.md)
 
-> 公开指南基线：AG Game API V5.0.0
+> 公开指南基线：AG GAME Slots API V5.0.0
 >
-> 最后复核：2026-12-26
+> 最后复核：2026-12-28
 
-## 关于 AG
+<a name="关于-ag"></a>
 
-AG 为具有多内容、多钱包和多地区需求的 Slot 平台提供 B2B API 解决方案。十年持续打磨形成一套统一接入路径，帮助平台减少重复集成，并对内容范围、钱包架构、RTP 配置、记录核对和多地区上线规划拥有更清晰的控制能力。
+## 关于 AG GAME
+
+AG GAME 的 Slots API 让平台通过相同的接口管理不同厂商的游戏、钱包与交易记录。项目团队可以逐项确认首批内容、钱包模式、RTP 配置及地区要求。
 
 当前业务能力包括：
 
@@ -35,11 +38,11 @@ AG 为具有多内容、多钱包和多地区需求的 Slot 平台提供 B2B API
 
 项目启动阶段会结合游戏版本、部署区域和网络条件，确认游戏范围、RTP 配置、访问节点、语言、币种及多地区交付方案。
 
-完整介绍见 [AG 公司介绍](docs/about-ag.zh-CN.md)、[业务介绍](docs/business-overview.md)和[全球 165 个地区与币种组合](docs/global-coverage.md)。
+完整介绍见 [AG GAME 公司介绍](docs/about-ag.zh-CN.md)、[业务介绍](docs/business-overview.md)和[全球 165 个地区与币种组合](docs/global-coverage.md)。
 
 ## 业务能力概览
 
-| 方向 | AG 提供什么 | 为平台带来的价值 |
+| 方向 | AG GAME 提供什么 | 为平台带来的价值 |
 | --- | --- | --- |
 | 内容聚合 | 一套 API 接入经确认的 1,400+ 款 Slot 游戏 | 减少重复内容接入工作 |
 | 平台集成 | 游戏目录、会话启动、钱包、商户与记录流程 | 用一套集成模型连接核心技术路径 |
@@ -50,7 +53,7 @@ AG 为具有多内容、多钱包和多地区需求的 Slot 平台提供 B2B API
 
 ## 一套 API 接入 13 家游戏厂商
 
-AG Slots API 当前整合以下 13 家游戏厂商：
+AG GAME Slots API 当前整合以下 13 家游戏厂商：
 
 **PGSoft · Pragmatic · Evoplay · 3 Oaks Gaming · JILI · CQ9 · CP Games · WG Games · TADA · JDB · FC · BG · HSD**
 
@@ -100,8 +103,8 @@ Slots API 接入把游戏启动、内容和运营连接成一条完整协作路�
 
 ## 内容导航
 
-- [AG 公司介绍](docs/about-ag.zh-CN.md)
-- [AG Company Profile](docs/about-ag.md)
+- [AG GAME 公司介绍](docs/about-ag.zh-CN.md)
+- [AG GAME Company Profile](docs/about-ag.md)
 - [业务与解决方案](docs/business-overview.md)
 - [全球 165 个地区与币种组合](docs/global-coverage.md)
 - [13 家游戏厂商](docs/game-providers.md)
@@ -125,10 +128,10 @@ API 密钥、商户代码、Secret、白名单、生产主机、回调主机、�
 
 ## 官方入口
 
-- [AG 中文官网](https://aggameapi.com/zh-cn/)
-- [中文 AG Game API 文档](https://aggameapi.com/zh-cn/api-docs/)
+- [AG GAME 中文官网](https://aggameapi.com/zh-cn/)
+- [中文 AG GAME Slots API 文档](https://aggameapi.com/zh-cn/api-docs/)
 - [中文 Slots API 概览](https://aggameapi.com/zh-cn/slots-api/)
 - [支持国家与地区](https://aggameapi.com/zh-cn/supported-countries/)
 - [English guide](README.md)
 
-项目启动阶段，AG 与平台团队会把所需厂商、游戏、币种、语言、钱包模式和目标地区整理为确认后的交付方案与技术测试范围。
+项目启动阶段，AG GAME 与平台团队会把所需厂商、游戏、币种、语言、钱包模式和目标地区整理为确认后的交付方案与技术测试范围。

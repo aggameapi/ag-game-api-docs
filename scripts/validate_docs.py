@@ -230,6 +230,26 @@ def main() -> int:
         current = (ROOT / relative).read_text(encoding="utf-8")
         if re.search(r"(?:1,?200\+|1,?458 (?:entries|games)|35[- ]countr|35 个国家)", current, re.I):
             fail(errors, f"{relative}: outdated public catalog or coverage")
+        if re.search(r"\bAG (?:Slots API|Game API|Game Open Platform|GAME GAME)\b", current):
+            fail(errors, f"{relative}: inconsistent AG GAME name")
+
+    # Keep previously published section links working when a brand heading changes.
+    anchors = {
+        "README.md": ["about-ag"],
+        "README.zh-CN.md": ["关于-ag"],
+        "docs/about-ag.md": ["about-ag", "what-ag-provides", "who-ag-works-with"],
+        "docs/about-ag.zh-CN.md": ["关于-ag", "ag-提供什么"],
+        "docs/business-overview.md": ["ag-business-and-solutions-overview", "how-an-ag-project-progresses"],
+        "docs/game-catalog.md": ["complete-ag-slots-api-game-catalog-mapping"],
+        "docs/game-providers.md": ["game-providers-available-through-the-ag-slots-api"],
+        "docs/faq.md": ["free-testing"],
+        "docs/faq.zh-CN.md": ["free-testing"],
+    }
+    for relative, names in anchors.items():
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        for name in names:
+            if text.count(f'<a name="{name}"></a>') != 1:
+                fail(errors, f"{relative}: missing or duplicate anchor #{name}")
 
     markdown_files = sorted(
         ROOT / relative for relative in REQUIRED_FILES if relative.endswith(".md")
@@ -243,9 +263,11 @@ def main() -> int:
             text = path.read_text(encoding="utf-8")
             if OFFICIAL_SITE not in text:
                 fail(errors, f"{relative}: missing official website")
-            if "V5.0.0" not in text:
+            if "(https://github.com/aggameapi)" not in text:
+                fail(errors, f"{relative}: missing official GitHub profile")
+            if "AG GAME Slots API V5.0.0" not in text:
                 fail(errors, f"{relative}: missing public API baseline")
-            if "2026-12-26" not in text:
+            if "2026-12-28" not in text:
                 fail(errors, f"{relative}: missing review date")
 
     exact_copy = {
@@ -334,12 +356,16 @@ def main() -> int:
         "docs/faq.zh-CN.md": [
             "不等于完整生产协议",
             "完整签名",
+            "免费验证技术接入和游戏体验",
+            "生产开通需要单独审批",
             "商户级授权",
         ],
         "docs/faq.md": [
             "Is it unsafe to publish approved endpoint paths and the HMAC algorithm?",
             "not the complete production protocol",
             "full signatures",
+            "free testing of the integration and game experience",
+            "Production access requires separate approval",
         ],
         "SECURITY.md": [
             "Public reference and production boundary",

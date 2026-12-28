@@ -1,4 +1,6 @@
-# About AG
+<a name="about-ag"></a>
+
+# About AG GAME
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
@@ -6,13 +8,13 @@
 >
 > Flexible API solutions built for slot platforms worldwide.
 
-AG develops B2B API solutions for slot platforms that need to bring game content, wallet workflows, operational configuration, and multi-region delivery into one integration program.
+AG GAME is a B2B slot game aggregator. Gaming platforms and operators use one API to access a catalog of 1,400+ games from 13 providers. The [official GitHub repository](https://github.com/aggameapi/ag-game-api-docs) contains the integration guide and local examples.
 
-Last reviewed: 2026-12-17
+Last reviewed: 2026-12-28
 
 ## Company overview
 
-For ten years, AG has focused on the practical work behind slot-platform integration: organizing game content, connecting player sessions, fitting different wallet architectures, preserving transaction evidence, and supporting platforms as they prepare for multiple regions.
+For ten years, AG GAME has focused on the practical work behind slot-platform integration: organizing game content, connecting player sessions, fitting different wallet architectures, preserving transaction evidence, and supporting platforms as they prepare for multiple regions.
 
 The result is a unified API direction designed around four platform needs:
 
@@ -21,11 +23,11 @@ The result is a unified API direction designed around four platform needs:
 3. apply flexible RTP configuration across supported games, versions, and project plans;
 4. provide global low-latency access through a distributed delivery design for projects across 165 region and currency combinations.
 
-Beyond exposing endpoints, AG helps teams clarify responsibilities, prepare the integration path, test failure behavior, reconcile records, and move from technical access to an operationally reviewable launch candidate.
+Beyond exposing endpoints, AG GAME helps teams clarify responsibilities, prepare the integration path, test failure behavior, reconcile records, and move from technical access to an operationally reviewable launch candidate.
 
 ## Our mission
 
-AG's mission is to make slot API integration more efficient, flexible, and controllable for platforms worldwide.
+AG GAME's mission is to make slot API integration more efficient, flexible, and controllable for platforms worldwide.
 
 That means reducing repeated integration work while giving platform teams a clearer way to manage:
 
@@ -38,11 +40,13 @@ That means reducing repeated integration work while giving platform teams a clea
 
 ## Ten years of focused development
 
-“10 Years” represents sustained focus on slot-platform technology and delivery. AG applies that experience to evolving APIs, content, infrastructure, and regional project requirements.
+“10 Years” represents sustained focus on slot-platform technology and delivery. AG GAME applies that experience to evolving APIs, content, infrastructure, and regional project requirements.
 
 This experience shapes a delivery approach that starts with architecture and responsibility, proves the shortest usable path, and then tests failure recovery before launch review.
 
-## What AG provides
+<a name="what-ag-provides"></a>
+
+## What AG GAME provides
 
 | Capability | Public description |
 | --- | --- |
@@ -60,7 +64,9 @@ More control means giving a platform team clearer responsibility and evidence ac
 
 RTP configuration is managed at project level through supported game versions, defined configuration ranges, testing, and a traceable change process.
 
-## Who AG works with
+<a name="who-ag-works-with"></a>
+
+## Who AG GAME works with
 
 The solution is intended for B2B teams such as:
 
@@ -74,7 +80,7 @@ Project onboarding aligns the content, technical configuration, currency, langua
 
 ## Global reach and low-latency access
 
-AG supports project and integration discussions across a published list of 165 region and currency combinations. The delivery design uses globally distributed access paths intended to reduce cross-region distance and support low-latency access.
+AG GAME supports project and integration discussions across a published list of 165 region and currency combinations. The delivery design uses globally distributed access paths intended to reduce cross-region distance and support low-latency access.
 
 Delivery planning maps deployment region, network routing, traffic profile, and client connectivity to the appropriate access path, then validates the result through project testing.
 
@@ -83,7 +89,7 @@ Review the exact [region and currency coverage list](global-coverage.md).
 ## Learn more
 
 - [Business and solutions overview](business-overview.md)
-- [AG Game API public surface](api-surface.md)
+- [AG GAME Slots API public surface](api-surface.md)
 - [Single-wallet and transfer-wallet models](wallet-models.md)
-- [Official AG website](https://aggameapi.com/)
+- [Official AG GAME website](https://aggameapi.com/)
 - [中文公司介绍](about-ag.zh-CN.md)

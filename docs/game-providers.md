@@ -1,10 +1,12 @@
-# Game providers available through the AG Slots API
+<a name="game-providers-available-through-the-ag-slots-api"></a>
 
-The AG Slots API brings 13 game providers into one content-discovery and game-session integration flow. Platform teams can use the provider catalog to organize game selection and browse 1,459 named catalog entries before mapping titles into their delivery plan.
+# Game providers available through the AG GAME Slots API
+
+The AG GAME Slots API brings 13 game providers into one content-discovery and game-session integration flow. Platform teams can use the provider catalog to organize game selection and browse 1,459 named catalog entries before mapping titles into their delivery plan.
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-28
 
 ## Complete provider directory
 
@@ -39,7 +41,7 @@ This flow gives platform teams one integration model for provider selection, gam
 
 ## Provider onboarding workflow
 
-During project onboarding, AG and the platform team:
+During project onboarding, AG GAME and the platform team:
 
 - select the provider and game scope for the first delivery;
 - map game codes, categories, languages, currencies, and launch behavior;
@@ -49,9 +51,9 @@ During project onboarding, AG and the platform team:
 
 ## Related resources
 
-- [AG business and solutions overview](business-overview.md)
+- [AG GAME business and solutions overview](business-overview.md)
 - [Complete game catalog mapping](game-catalog.md)
 - [Public API surface](api-surface.md)
 - [Slots API integration workflow](integration-workflow.md)
-- [AG official website](https://aggameapi.com/)
+- [AG GAME official website](https://aggameapi.com/)
 - [Official game catalog](https://aggameapi.com/en/game-catalog/)

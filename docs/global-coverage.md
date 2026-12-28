@@ -4,9 +4,9 @@ The AG GAME Slots API supports the following 165 region and currency combination
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
-Check the [online region and currency directory](https://aggameapi.com/en/supported-countries/) for the full code before confirming merchant activation. A currency alone can match multiple regions.
+Check the [online region and currency directory](https://aggameapi.com/en/supported-countries/) for the full code before confirming merchant activation. A currency alone can match multiple regions. Verify local permissions and content rights separately for each deployment.
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-28
 
 ## Published coverage list
 
@@ -180,7 +180,7 @@ Last reviewed: 2026-12-26
 
 ## What support across 165 region and currency combinations means
 
-The list identifies where AG can discuss project scope and API integration planning. A project review can cover:
+The list identifies where AG GAME can discuss project scope and API integration planning. A project review can cover:
 
 - the intended content set and game-version availability;
 - language, currency, player-session, and return-path requirements;
@@ -195,6 +195,6 @@ For every region, project onboarding maps the selected game content, versions, c
 
 ## Global low-latency access
 
-AG uses a globally distributed access design to shorten cross-region paths for projects serving different parts of the world. Project testing measures regional routing, network quality, traffic, and client connectivity, then validates the selected low-latency access path.
+AG GAME uses a globally distributed access design to shorten cross-region paths for projects serving different parts of the world. Project testing measures regional routing, network quality, traffic, and client connectivity, then validates the selected low-latency access path.
 
-For project context, visit the [official AG website](https://aggameapi.com/) and review the [business overview](business-overview.md).
+For project context, visit the [official AG GAME website](https://aggameapi.com/) and review the [business overview](business-overview.md).

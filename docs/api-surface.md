@@ -1,8 +1,10 @@
 # Public API surface
 
-The AG Game API V5.0.0 public documentation groups 17 endpoints by operational responsibility. This orientation map helps an integration team identify the systems and owners involved, then connect them to the implementation package.
+The AG GAME Slots API V5.0.0 public documentation groups 17 endpoints by operational responsibility. This orientation map helps an integration team identify the systems and owners involved, then connect them to the implementation package.
 
-Last reviewed: 2026-12-17
+For [free testing](faq.md#free-testing), confirm project access and request limits before connecting to the test environment. Production access requires separate approval.
+
+Last reviewed: 2026-12-28
 
 ## Public reference boundary
 

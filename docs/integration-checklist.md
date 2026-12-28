@@ -2,14 +2,15 @@
 
 Use this checklist to prepare the project technical review and collect implementation evidence.
 
-Last reviewed: 2026-08-10
+Last reviewed: 2026-12-28
 
 ## Scope and ownership
 
 - [ ] First content set and delivery scope are written down.
 - [ ] Target languages, currencies, and market context are identified for review.
-- [ ] Product, engineering, operations, and AG technical owners are named.
+- [ ] Product, engineering, operations, and AG GAME technical owners are named.
 - [ ] Single-wallet or transfer-wallet direction is confirmed.
+- [ ] Owners have agreed on the [free testing scope](faq.md#free-testing), access and request limits.
 - [ ] Later-phase items are recorded.
 
 ## Identity and sessions
@@ -48,6 +49,7 @@ Last reviewed: 2026-08-10
 
 ## Launch readiness
 
+- [ ] Production approval, merchant activation, content rights and commercial terms are documented.
 - [ ] The happy path passes through the real test entrypoint.
 - [ ] Timeout, retry, duplicate, delayed callback, and record-difference cases pass.
 - [ ] The provider and title delivery set is verified in the target environment.

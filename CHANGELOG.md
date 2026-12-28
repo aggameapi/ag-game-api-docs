@@ -4,6 +4,11 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ## [Unreleased]
 
+### 1.1.2
+
+- Unified the AG GAME name across both guide languages and linked both guides to the official GitHub profile and website. Existing page paths and previous section anchors remain available.
+- Clarified how local examples, free project testing and production approval differ. The API remains V5.0.0 with the same 17 capabilities.
+
 ## [1.1.1] - 2026-12-26
 
 - Updated the English and Chinese guides with links to provider profiles, wallet comparisons and onboarding steps.

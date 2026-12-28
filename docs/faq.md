@@ -2,7 +2,7 @@
 
 [中文常见问题](faq.zh-CN.md) · [Integration guide](../README.md) · [AG GAME](https://aggameapi.com/)
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-28
 
 ## What is a slot game aggregator?
 
@@ -23,6 +23,14 @@ With a **single wallet**, also called a **seamless wallet**, the merchant platfo
 ## Can I test without production credentials?
 
 Yes. Start the [local mock](../examples/README.md) with `python3 examples/mock.py` from the repository root. In another terminal run `python3 examples/providers.py`. Expect 13 names starting with PGSoft. The [OpenAPI file](../examples/openapi.json) and [Postman collection](../examples/postman.json) cover two local exercises with synthetic data. They do not test connectivity to AG GAME or merchant permissions.
+
+<a name="free-testing"></a>
+
+## What does free testing include?
+
+AG GAME offers free testing of the integration and game experience in a project test environment. Prepare provider names, game IDs, currency codes and the wallet model. Agree on test credentials and request limits with the project team. The local examples above run independently of that environment.
+
+Production access requires separate approval. Before launch, agree on [commercial terms](https://aggameapi.com/en/slots-api/pricing/) and confirm wallet configuration, merchant activation, content rights and regional requirements for the selected games. See the [launch checklist](integration-checklist.md).
 
 ## What if a settlement callback arrives twice?
 

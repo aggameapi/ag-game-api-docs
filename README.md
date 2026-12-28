@@ -1,6 +1,6 @@
 # AG GAME Slots API Integration Guide
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/) · [Official GitHub profile](https://github.com/aggameapi)
 
 > **10 Years. 1 API. 1,400+ Games. More Control.**
 >
@@ -12,15 +12,18 @@ The [2026-12-15 catalog](docs/game-catalog.md) lists **1,459 entries**. The [cov
 
 - **Plan a rollout.** [Browse the games](https://aggameapi.com/en/game-catalog/) and use the [integration process](https://aggameapi.com/en/integration-process/) to scope your first launch.
 - **Test a wallet callback.** [Run the local examples](examples/README.md) to list providers in PHP, Node.js, Java or Python. Replay a settlement in Postman and check that the balance changes only once.
+- **Plan free integration testing.** [Check what testing covers](docs/faq.md#free-testing) and confirm access and request limits with the project team.
 - **Find an answer.** [Integration FAQ](docs/faq.md) · [V5.0.0 reference](https://aggameapi.com/en/api-docs/) · [中文指南](README.zh-CN.md)
 
-> Public guide baseline: AG Game API V5.0.0
+> Public guide baseline: AG GAME Slots API V5.0.0
 >
-> Last reviewed: 2026-12-26
+> Last reviewed: 2026-12-28
 
-## About AG
+<a name="about-ag"></a>
 
-AG builds B2B API solutions for slot platforms operating across multiple content, wallet, and regional requirements. Its work combines ten years of focused development with one integration layer intended to reduce repeated integration work and give platform teams clearer control over content scope, wallet architecture, RTP configuration, records, and rollout planning.
+## About AG GAME
+
+AG GAME gives platform teams one interface for game catalogs, wallets and transaction records across providers. For each rollout, teams agree on the content, wallet model, RTP configuration and regional requirements.
 
 The current business scope includes:
 
@@ -33,11 +36,11 @@ The current business scope includes:
 
 Project onboarding aligns game availability, RTP scope, infrastructure, language, currency, and regional delivery with the selected game versions, deployment plan, and network conditions.
 
-Read the complete [AG company profile](docs/about-ag.md), [business overview](docs/business-overview.md), and [region and currency coverage](docs/global-coverage.md).
+Read the complete [AG GAME company profile](docs/about-ag.md), [business overview](docs/business-overview.md), and [region and currency coverage](docs/global-coverage.md).
 
 ## Business snapshot
 
-| Focus | What AG provides | Platform value |
+| Focus | What AG GAME provides | Platform value |
 | --- | --- | --- |
 | Content aggregation | One API for a catalog of 1,400+ slot games | Reduce repeated content-integration work |
 | Platform integration | Game catalog, session launch, wallet, merchant, and record workflows | Connect the core technical path through one integration model |
@@ -48,7 +51,7 @@ Read the complete [AG company profile](docs/about-ag.md), [business overview](do
 
 ## 13 game providers through one API
 
-The AG Slots API portfolio brings together 13 game providers:
+The AG GAME Slots API portfolio brings together 13 game providers:
 
 **PGSoft · Pragmatic · Evoplay · 3 Oaks Gaming · JILI · CQ9 · CP Games · WG Games · TADA · JDB · FC · BG · HSD**
 
@@ -100,7 +103,7 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 
 ## Guide map
 
-- [About AG](docs/about-ag.md) — company positioning, mission, experience, and operating principles.
+- [About AG GAME](docs/about-ag.md) — company positioning, mission, experience, and operating principles.
 - [Business overview](docs/business-overview.md) — the services, customers, value, and engagement model.
 - [Global coverage](docs/global-coverage.md) — the published list of 165 supported region and currency combinations.
 - [Game providers](docs/game-providers.md) — all 13 provider names and their place in the unified API flow.
@@ -122,10 +125,10 @@ See [Security policy](SECURITY.md) before reporting a possible exposure.
 
 ## Official resources
 
-- [AG official website](https://aggameapi.com/)
-- [AG Game API documentation](https://aggameapi.com/en/api-docs/)
+- [AG GAME official website](https://aggameapi.com/)
+- [AG GAME Slots API documentation](https://aggameapi.com/en/api-docs/)
 - [Slots API overview](https://aggameapi.com/en/slots-api/)
 - [Supported countries and regions](https://aggameapi.com/en/supported-countries/)
 - [Chinese guide](README.zh-CN.md)
 
-During onboarding, AG and the platform team map the required providers, titles, currencies, languages, wallet mode, and regions into a confirmed delivery plan and technical test scope.
+During onboarding, AG GAME and the platform team map the required providers, titles, currencies, languages, wallet mode, and regions into a confirmed delivery plan and technical test scope.

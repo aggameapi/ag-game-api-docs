@@ -1,6 +1,8 @@
-# Complete AG Slots API game catalog mapping
+<a name="complete-ag-slots-api-game-catalog-mapping"></a>
 
-This page maps **1,459 named catalog entries** across all 13 game providers in the AG Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.
+# Complete AG GAME Slots API game catalog mapping
+
+This page maps **1,459 named catalog entries** across all 13 game providers in the AG GAME Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.
 
 **Official website:** [https://aggameapi.com/](https://aggameapi.com/)
 
@@ -1572,6 +1574,6 @@ Last reviewed: 2026-12-17
 
 - [Game provider directory](game-providers.md)
 - [Public API surface](api-surface.md)
-- [AG business and solutions overview](business-overview.md)
-- [AG official website](https://aggameapi.com/)
+- [AG GAME business and solutions overview](business-overview.md)
+- [AG GAME official website](https://aggameapi.com/)
 - [Official game catalog](https://aggameapi.com/en/game-catalog/)

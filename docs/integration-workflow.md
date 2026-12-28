@@ -4,7 +4,9 @@ A reliable integration is easiest to manage as a sequence of scope and evidence 
 
 Use the [official integration process](https://aggameapi.com/en/integration-process/) to plan the rollout with AG GAME. Use the steps below to assign owners and record test results.
 
-Last reviewed: 2026-12-26
+For [free testing](faq.md#free-testing), confirm project access and request limits before connecting to the test environment. Production access requires separate approval.
+
+Last reviewed: 2026-12-28
 
 ## 1. Scope the first deliverable
 
@@ -49,6 +51,6 @@ Recheck content scope, environment separation, monitoring, alerting, access cont
 | Product or platform owner | Confirm the desired content, market context, priority, and acceptance outcome. |
 | Engineering owner | Implement identity, session, wallet, retry, and record behavior. |
 | Operations owner | Prepare monitoring, reconciliation, incident evidence, and manual handling. |
-| AG technical contact | Map the protocol, environment, account configuration, and integration findings. |
+| AG GAME technical contact | Map the protocol, environment, account configuration, and integration findings. |
 
 Use the [integration checklist](integration-checklist.md) to turn these stages into an implementation and acceptance plan.

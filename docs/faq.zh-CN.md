@@ -2,7 +2,7 @@
 
 [English FAQ](faq.md) · [中文接入指南](../README.zh-CN.md) · [AG GAME 中文官网](https://aggameapi.com/zh-cn/)
 
-最后复核：2026-12-26
+最后复核：2026-12-28
 
 ## 什么是 Slot 游戏聚合商？
 
@@ -23,6 +23,14 @@
 ## 没有生产凭据，可以先测试吗？
 
 可以。在仓库根目录运行 `python3 examples/mock.py` 启动[本地模拟服务](../examples/README.md)，再开一个终端运行 `python3 examples/providers.py`。预期返回 13 家厂商，第一家是 PGSoft。[OpenAPI 文件](../examples/openapi.json)和 [Postman 集合](../examples/postman.json)只覆盖两项本地练习，使用模拟数据。验证实际网络连通性和商户权限仍需项目联调。
+
+<a name="free-testing"></a>
+
+## 免费测试包括什么？
+
+AG GAME 提供项目测试环境，供平台免费验证技术接入和游戏体验。请准备厂商名称、游戏 ID、币种代码和钱包模式，与项目团队确认测试凭据及调用限制。上面的本地示例可以独立运行。
+
+生产开通需要单独审批。上线前请确认[商务与计费条件](https://aggameapi.com/zh-cn/slots-api/pricing/)、钱包配置、商户开通范围、所选游戏的内容授权及当地要求，详见[上线检查清单](integration-checklist.md)。
 
 ## 同一笔结算回调收到两次，余额会变两次吗？
 

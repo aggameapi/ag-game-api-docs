@@ -1,6 +1,6 @@
 # AG GAME local integration exercises
 
-A developer can read provider names, check a rejected request and replay a settlement without an AG account. The examples run on the same computer and require no credentials. Use only the synthetic values supplied here.
+A developer can read provider names, check a rejected request and replay a settlement without an AG GAME account. The examples run on the same computer and require no credentials. Use only the synthetic values supplied here.
 
 The [OpenAPI description](openapi.json) and [Postman collection](postman.json) cover two local exercises. For all 17 capabilities, see the [scope table](../docs/api-surface.md). For representative fields, signing and error codes, see the [V5.0.0 reference](https://aggameapi.com/en/api-docs/). Your implementation package defines live hosts, authentication, field constraints and callback responsibilities.
 
@@ -49,4 +49,4 @@ For the complete procedure, see [reliability and reconciliation](../docs/reliabi
 
 ## Run the checks
 
-Stop the mock with Ctrl+C, then run `python3 examples/test_examples.py` with all four runtimes on your PATH. The tests start their own local server, replay the Postman inputs, simulate a lost response, reject a conflicting amount and exercise both branches of each sample. They make no calls to AG systems.
+Stop the mock with Ctrl+C, then run `python3 examples/test_examples.py` with all four runtimes on your PATH. The tests start their own local server, replay the Postman inputs, simulate a lost response, reject a conflicting amount and exercise both branches of each sample. They make no calls to AG GAME systems.

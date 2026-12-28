@@ -1,6 +1,6 @@
 # Security policy
 
-Last reviewed: 2026-08-16
+Last reviewed: 2026-12-28
 
 ## Public reference and production boundary
 
@@ -21,7 +21,7 @@ Do not place signing keys or other secrets in browser code, client packages, sou
 
 Before production, confirm and test timestamp freshness, nonce uniqueness, replay rejection, merchant-level authorization, rate and transaction limits, idempotency, reconciliation, rotation, revocation, and security monitoring in the final project protocol. This repository does not claim that a server has already enabled those controls.
 
-If a credential or private value is exposed, stop using it and contact the AG technical representative through the existing private project channel.
+If a credential or private value is exposed, stop using it and contact the AG GAME technical representative through the existing private project channel.
 
 ## Documentation security reports
 
