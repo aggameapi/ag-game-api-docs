@@ -4,12 +4,12 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 
 ## [Unreleased]
 
-### 1.2.0
+## [1.2.0] - 2026-12-28
 
 - Added reproducible local test results and a project wallet acceptance matrix.
 - Extended the four Postman requests to check provider data, rejection behavior, business status and settlement identity across retries. Updated the local OpenAPI descriptions. The public protocol remains V5.0.0.
 
-### 1.1.2
+### Brand and testing scope
 
 - Unified the AG GAME name across both guide languages and linked both guides to the official GitHub profile and website. Existing page paths and previous section anchors remain available.
 - Clarified how local examples, free project testing and production approval differ. The API remains V5.0.0 with the same 17 capabilities.
