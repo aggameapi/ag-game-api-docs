@@ -112,6 +112,8 @@ Slots API 接入把游戏启动、内容和运营连接成一条完整协作路�
 - [公开 API 范围](docs/api-surface.md)
 - [单一钱包与转账钱包](docs/wallet-models.md)
 - [典型接入流程](docs/integration-workflow.md)
+- [本地测试结果（英文）](docs/local-test-results.md)，核对四次请求中的错误返回与重复结算。
+- [钱包回调验收表（英文）](docs/wallet-callback-acceptance.md)，标明联调责任和验收依据。
 - [可靠性与记录核对](docs/reliability-and-reconciliation.md)
 - [接入准备与验收清单](docs/integration-checklist.md)
 - [中文常见问题](docs/faq.zh-CN.md) · [English FAQ](docs/faq.md)

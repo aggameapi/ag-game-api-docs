@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "title": "AG GAME local catalog and callback exercises",
     "description": "Local exercise only. Use synthetic data on loopback. The mock uses its own transport status codes and simplified directory format. See the V5.0.0 reference for public integration details."
   },
@@ -18,6 +18,7 @@
       "post": {
         "operationId": "listProviders",
         "summary": "Read the local provider names",
+        "description": "Send an empty JSON object. The local catalog returns 13 names starting with PGSoft. An extra field triggers the sample 400 response.",
         "requestBody": {
           "required": true,
           "content": {
@@ -119,6 +120,7 @@
       "post": {
         "operationId": "repeatSettlement",
         "summary": "Replay the published callback fixture",
+        "description": "Send the supplied synthetic transaction. To exercise a retry, change only reqTraceId to trace-demo-003. Expect the same merchantBetId and a balance of 108.50 until the mock restarts.",
         "requestBody": {
           "required": true,
           "content": {

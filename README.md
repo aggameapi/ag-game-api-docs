@@ -111,6 +111,8 @@ The [integration workflow](docs/integration-workflow.md) expands these stages an
 - [Public API surface](docs/api-surface.md) — the 17 public capabilities grouped by responsibility, with two higher-risk paths withheld.
 - [Single wallet and transfer wallet](docs/wallet-models.md) — how the two models change ownership and testing.
 - [Integration workflow](docs/integration-workflow.md) — a bounded path from discovery to launch review.
+- [Local test results](docs/local-test-results.md) — compare four requests, including a rejection and a replay.
+- [Wallet callback acceptance matrix](docs/wallet-callback-acceptance.md) — assign project tests and record evidence.
 - [Reliability and reconciliation](docs/reliability-and-reconciliation.md) — idempotency, retries, callbacks, and evidence.
 - [Integration checklist](docs/integration-checklist.md) — questions and acceptance cases to prepare before development.
 - [Frequently asked questions](docs/faq.md) — concise answers to common technical and project questions.

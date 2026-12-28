@@ -47,6 +47,13 @@ class Walkthrough(unittest.TestCase):
         self.assertEqual(len(self.httpd.exercise.confirmed), 1)
         self.assertEqual(str(self.httpd.exercise.balance), "108.50")
 
+    def test_retry_fixture(self):
+        collection = json.loads((mock.HERE / "postman.json").read_text(encoding="utf-8"))
+        first, repeat = [json.loads(item["request"]["body"]["raw"]) for item in collection["item"][2:]]
+        self.assertEqual(first, mock.SETTLEMENT)
+        self.assertNotEqual(first["reqTraceId"], repeat["reqTraceId"])
+        self.assertEqual(repeat, {**first, "reqTraceId": repeat["reqTraceId"]})
+
     def test_lost_response_and_conflict(self):
         self.httpd.exercise = mock.Exercise()
         self.send(mock.WALLET, json.dumps(mock.SETTLEMENT))  # Ignore the first result.

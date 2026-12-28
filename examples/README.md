@@ -36,6 +36,8 @@ Import [postman.json](postman.json) into a desktop Postman client and run its fo
 
 The mock handles one published transaction, stores results in memory and resets on restart. A deployed wallet needs durable, atomic transaction handling, authorization, signature verification and concurrent retry tests. Discuss the applicable callback list with the project team.
 
+Run the entire collection in one desktop Collection Runner session. The repeat request compares its input and response to the first settlement using variables scoped to that run. See the [expected results and troubleshooting steps](../docs/local-test-results.md) and [project acceptance matrix](../docs/wallet-callback-acceptance.md).
+
 ## Interpret failures
 
 | Result | Next step |

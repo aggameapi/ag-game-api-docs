@@ -2,7 +2,7 @@
   "info": {
     "name": "AG GAME local exercises",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "description": "Local exercise only. Use synthetic data on loopback. The mock uses its own transport status codes and simplified directory format. See the V5.0.0 reference for public integration details."
+    "description": "Start python3 examples/mock.py on the same computer. Run all four requests in order in one collection run without an environment. Only synthetic loopback data is used. Restart the mock for a fresh opening balance. These exercises cover two local operations. See the V5.0.0 reference for project integration details."
   },
   "item": [
     {
@@ -33,7 +33,13 @@
             "type": "text/javascript",
             "exec": [
               "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
-              "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));"
+              "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));",
+              "pm.test(\"Business status\", () => pm.expect(pm.response.json().success).to.eql(true));",
+              "pm.test(\"13 providers starting with PGSoft\", () => {",
+              "  const names = pm.response.json().data;",
+              "  pm.expect(names).to.be.an(\"array\").with.lengthOf(13);",
+              "  pm.expect(names[0]).to.eql(\"PGSoft\");",
+              "});"
             ]
           }
         }
@@ -67,7 +73,9 @@
             "type": "text/javascript",
             "exec": [
               "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));",
-              "pm.test(\"Result C10002\", () => pm.expect(pm.response.json().code).to.eql(\"C10002\"));"
+              "pm.test(\"Result C10002\", () => pm.expect(pm.response.json().code).to.eql(\"C10002\"));",
+              "pm.test(\"Business status\", () => pm.expect(pm.response.json().success).to.eql(false));",
+              "pm.test(\"Rejected fixture has no list\", () => pm.expect(pm.response.json()).not.to.have.property(\"data\"));"
             ]
           }
         }
@@ -102,7 +110,11 @@
             "exec": [
               "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
               "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));",
-              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));"
+              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));",
+              "pm.test(\"Business status\", () => pm.expect(pm.response.json().success).to.eql(true));",
+              "pm.test(\"Original merchant reference\", () => pm.expect(pm.response.json().data.merchantBetId).to.eql(\"merchant-bet-demo-001\"));",
+              "pm.variables.set(\"firstSettlementInput\", pm.request.body.raw);",
+              "pm.variables.set(\"firstSettlementOutput\", JSON.stringify(pm.response.json().data));"
             ]
           }
         }
@@ -137,7 +149,17 @@
             "exec": [
               "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
               "pm.test(\"Result C10000\", () => pm.expect(pm.response.json().code).to.eql(\"C10000\"));",
-              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));"
+              "pm.test(\"Confirmed balance\", () => pm.expect(pm.response.json().data.balance).to.eql(\"108.50\"));",
+              "pm.test(\"Business status\", () => pm.expect(pm.response.json().success).to.eql(true));",
+              "pm.test(\"Only the request trace changes\", () => {",
+              "  const first = JSON.parse(pm.variables.get(\"firstSettlementInput\"));",
+              "  const retry = JSON.parse(pm.request.body.raw);",
+              "  pm.expect(retry.reqTraceId).to.be.a(\"string\").and.not.eql(first.reqTraceId);",
+              "  pm.expect(retry).to.eql({ ...first, reqTraceId: retry.reqTraceId });",
+              "});",
+              "pm.test(\"Same reference and balance as the first response\", () => {",
+              "  pm.expect(pm.response.json().data).to.eql(JSON.parse(pm.variables.get(\"firstSettlementOutput\")));",
+              "});"
             ]
           }
         }
