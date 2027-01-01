@@ -27,4 +27,4 @@ If a credential or private value is exposed, stop using it and contact the AG GA
 
 For a public documentation error, prepare the affected file, the corrected statement, and a public source or reproducible explanation. Share private evidence through the designated technical channel.
 
-Official website: [https://aggameapi.com/](https://aggameapi.com/)
+Official website: [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=security--home)

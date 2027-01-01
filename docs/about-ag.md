@@ -2,7 +2,7 @@
 
 # About AG GAME
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-about-ag--home)
 
 > **10 Years. 1 API. 1,400+ Games. More Control.**
 >
@@ -91,5 +91,5 @@ Review the exact [region and currency coverage list](global-coverage.md).
 - [Business and solutions overview](business-overview.md)
 - [AG GAME Slots API public surface](api-surface.md)
 - [Single-wallet and transfer-wallet models](wallet-models.md)
-- [Official AG GAME website](https://aggameapi.com/)
+- [Official AG GAME website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-about-ag--home-2)
 - [中文公司介绍](about-ag.zh-CN.md)

@@ -2,7 +2,7 @@
 
 A developer can read provider names, check a rejected request and replay a settlement without an AG GAME account. The examples run on the same computer and require no credentials. Use only the synthetic values supplied here.
 
-The [OpenAPI description](openapi.json) and [Postman collection](postman.json) cover two local exercises. For all 17 capabilities, see the [scope table](../docs/api-surface.md). For representative fields, signing and error codes, see the [V5.0.0 reference](https://aggameapi.com/en/api-docs/). Your implementation package defines live hosts, authentication, field constraints and callback responsibilities.
+The [OpenAPI description](openapi.json) and [Postman collection](postman.json) cover two local exercises. For all 17 capabilities, see the [scope table](../docs/api-surface.md). For representative fields, signing and error codes, see the [V5.0.0 reference](https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=examples-readme--api-docs). Your implementation package defines live hosts, authentication, field constraints and callback responsibilities.
 
 ## Read the provider list
 

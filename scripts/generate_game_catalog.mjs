@@ -41,7 +41,7 @@ function anchorFor(providerName) {
 function validateCatalog(catalog) {
   assert(catalog.schemaVersion === 1, "Expected schemaVersion 1");
   assert(catalog.catalogDate === "2026-12-15", "Unexpected catalog date");
-  assert(catalog.officialWebsite === "https://aggameapi.com/", "Unexpected official website");
+  assert(catalog.officialWebsite === "https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=data-game-catalog--home", "Unexpected official website");
   assert(Array.isArray(catalog.providers), "providers must be an array");
   assert(catalog.providers.length === expectedProviderCounts.size, "Expected 13 providers");
 
@@ -72,7 +72,9 @@ function renderCatalog(catalog, total) {
     "",
     `This page maps **${total.toLocaleString("en-US")} named catalog entries** across all 13 game providers in the AG GAME Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.`,
     "",
-    `**Official website:** [${catalog.officialWebsite}](${catalog.officialWebsite})`,
+    `**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--home)`,
+    "",
+    "[Browse games](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--browse) · [Explore providers](https://aggameapi.com/en/providers/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--providers)",
     "",
     "> Portfolio: 1,400+ slot games",
     ">",
@@ -107,8 +109,8 @@ function renderCatalog(catalog, total) {
     "- [Game provider directory](game-providers.md)",
     "- [Public API surface](api-surface.md)",
     "- [AG GAME business and solutions overview](business-overview.md)",
-    "- [AG GAME official website](https://aggameapi.com/)",
-    "- [Official game catalog](https://aggameapi.com/en/game-catalog/)",
+    "- [AG GAME official website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--home-2)",
+    "- [Official game catalog](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--game-catalog)",
     "",
   );
 

@@ -4,7 +4,7 @@
 
 AG GAME provides flexible API solutions built for slot platforms worldwide. The business combines game-content access, technical integration, operating configuration, wallet collaboration, records, and multi-region delivery into one project path.
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-business-overview--home)
 
 Last reviewed: 2026-12-28
 
@@ -90,4 +90,4 @@ Project planning maps the deployment region, network conditions, traffic profile
 
 Each delivery starts with a defined content list, API version, wallet model, configuration plan, target regions, technical test scope, and operating responsibilities. These inputs give both teams a clear implementation and launch path.
 
-Continue with the [integration workflow](integration-workflow.md), review the [region and currency coverage](global-coverage.md), or visit the [official AG GAME website](https://aggameapi.com/).
+Continue with the [integration workflow](integration-workflow.md), review the [region and currency coverage](global-coverage.md), or visit the [official AG GAME website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-business-overview--home-2).

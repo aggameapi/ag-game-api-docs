@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+from urllib.parse import parse_qs, urlsplit
 import re
 import subprocess
 import sys
@@ -230,6 +231,17 @@ def main() -> int:
         print("\n".join(errors))
         return 1
     validate_examples(errors)
+    placements = set()
+    for relative in sorted(PUBLIC_MARKDOWN | {"examples/openapi.json", "data/game-catalog.json"}):
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        prefix = re.sub(r"[/.]", "-", relative.rsplit(".", 1)[0].lower()) + "--"
+        for link in re.findall(r'(?:\]\(|")' + re.escape(OFFICIAL_SITE) + r'[^)"\s]*', text):
+            params = parse_qs(urlsplit(link[link.index("https:"):]).query)
+            code = params.pop("utm_content", [""])[0]
+            if (params != {"utm_source": ["github"], "utm_medium": ["referral"], "utm_campaign": ["ag-game-api-docs"]}
+                    or not code.startswith(prefix) or code in placements or not re.fullmatch(r"[a-z0-9-]{1,64}", code)):
+                fail(errors, f"{relative}: missing, duplicate or invalid website placement {code}")
+            placements.add(code)
     for relative in PUBLIC_MARKDOWN - {"CHANGELOG.md"}:
         current = (ROOT / relative).read_text(encoding="utf-8")
         if re.search(r"(?:1,?200\+|1,?458 (?:entries|games)|35[- ]countr|35 个国家)", current, re.I):
@@ -414,7 +426,7 @@ def main() -> int:
         numbers = [int(number) for number, _, _ in rows]
         providers = []
         for _, link, _ in rows:
-            match = re.fullmatch(r"\[([^]]+)\]\(https://aggameapi\.com/en/providers/([a-z0-9-]+)/\)", link)
+            match = re.fullmatch(r"\[([^]]+)\]\(https://aggameapi\.com/en/providers/([a-z0-9-]+)/\?[^)]+\)", link)
             if not match:
                 fail(errors, f"docs/game-providers.md: invalid profile link: {link}")
                 continue
@@ -440,7 +452,7 @@ def main() -> int:
             fail(errors, "data/game-catalog.json: expected schemaVersion 1")
         if catalog.get("catalogDate") != "2026-12-15":
             fail(errors, "data/game-catalog.json: unexpected catalog date")
-        if catalog.get("officialWebsite") != OFFICIAL_SITE:
+        if catalog.get("officialWebsite") != "https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=data-game-catalog--home":
             fail(errors, "data/game-catalog.json: unexpected official website")
         providers = catalog.get("providers", [])
         provider_names = [provider.get("name") for provider in providers]

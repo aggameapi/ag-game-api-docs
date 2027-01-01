@@ -2,7 +2,7 @@
 
 # 关于 AG GAME
 
-**官方网站：** [https://aggameapi.com/](https://aggameapi.com/)
+**官方网站：** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-about-ag-zh-cn--home)
 
 > **10 Years. 1 API. 1,400+ Games. More Control.**
 >
@@ -91,5 +91,5 @@ AG GAME 面向已公布的全球 165 个地区与币种组合提供项目评估�
 - [业务与解决方案](business-overview.md)
 - [AG GAME Slots API 公开范围](api-surface.md)
 - [单一钱包与转账钱包](wallet-models.md)
-- [AG GAME 官方网站](https://aggameapi.com/)
+- [AG GAME 官方网站](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-about-ag-zh-cn--home-2)
 - [English company profile](about-ag.md)

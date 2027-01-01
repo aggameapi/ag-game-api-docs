@@ -11,7 +11,7 @@ This repository is a curated public guide. Contributions should improve a real i
 - Use reviewed source material for performance, regional support, pricing, and compatibility statements.
 - Consolidate similar search themes into one substantial page.
 - Use descriptive headings, direct answers, short paragraphs, tables, and checklists where they help the reader.
-- Link the official website as [https://aggameapi.com/](https://aggameapi.com/) using its canonical URL.
+- Link the official website as [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=contributing--home) using its canonical URL.
 
 ## Safety and validation
 

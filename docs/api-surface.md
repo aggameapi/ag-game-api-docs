@@ -14,7 +14,7 @@ This public material is not the complete production protocol and contains no usa
 
 ## Local walkthrough
 
-Use the [loopback examples](../examples/README.md) to read a provider list and replay a synthetic settlement callback. Their OpenAPI and Postman files describe just these exercises. Refer to the [official V5.0.0 reference](https://aggameapi.com/en/api-docs/) for the public fields and error codes.
+Use the [loopback examples](../examples/README.md) to read a provider list and replay a synthetic settlement callback. Their OpenAPI and Postman files describe just these exercises. Refer to the [official V5.0.0 reference](https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-api-surface--api-docs) for the public fields and error codes.
 
 ## Game catalog and sessions
 
@@ -65,6 +65,6 @@ Record queries complement the platform's accounting, monitoring, and audit recor
 
 ## Implementation package
 
-The project implementation package adds environment hosts, credentials, allowlists, complete field schemas, the final callback mapping, and production configuration to the [official API documentation](https://aggameapi.com/en/api-docs/). Signing keys remain in the designated server-side secret store and are not part of this repository.
+The project implementation package adds environment hosts, credentials, allowlists, complete field schemas, the final callback mapping, and production configuration to the [official API documentation](https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-api-surface--api-docs-2). Signing keys remain in the designated server-side secret store and are not part of this repository.
 
 Next: choose the responsibility model in [Single wallet and transfer wallet](wallet-models.md).

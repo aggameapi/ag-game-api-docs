@@ -3,6 +3,9 @@
 All material public-content changes are recorded here. Dates use the Asia/Shanghai project timezone.
 
 ## [Unreleased]
+## [1.3.0] - 2027-01-02
+
+- Added bilingual shortcuts to the game catalog and provider pages. Website links now identify the referring guide and link placement.
 
 ## [1.2.0] - 2026-12-28
 
@@ -48,7 +51,7 @@ All material public-content changes are recorded here. Dates use the Asia/Shangh
 ### Added
 
 - Independent `ag-game-api-docs` public Git repository foundation.
-- English primary README and Chinese mirror with the official `https://aggameapi.com/` website.
+- English primary README and Chinese mirror with the official [AG GAME](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=changelog--home) website.
 - Public guides for the V5.0.0 API surface, wallet models, integration workflow, reliability and reconciliation, integration acceptance, and frequently asked questions.
 - Security, contribution, governance, validation, and publication boundaries.
 - Bilingual AG company positioning built around `10 Years. 1 API. 1,200+ Games. More Control.`

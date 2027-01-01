@@ -2,7 +2,7 @@
 
 The wallet model determines where balance authority lives, how money-changing operations cross system boundaries, and which failures the integration must recover from. The choice should follow the platform's existing ledger and operating model.
 
-A single wallet is also called a **seamless wallet**. To see how a bet affects each ledger, start with the [wallet model comparison](https://aggameapi.com/en/insights/wallet-models-for-slots-api/).
+A single wallet is also called a **seamless wallet**. To see how a bet affects each ledger, start with the [wallet model comparison](https://aggameapi.com/en/insights/wallet-models-for-slots-api/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-wallet-models--wallet-models-for-slots-api).
 
 Last reviewed: 2026-12-26
 

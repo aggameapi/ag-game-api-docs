@@ -1,19 +1,21 @@
 # AG GAME Slots API Integration Guide
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/) · [Official GitHub profile](https://github.com/aggameapi)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--home) · [Official GitHub profile](https://github.com/aggameapi)
+
+**[Browse 1,459 games](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--game-catalog)** · [Explore all 13 providers](https://aggameapi.com/en/providers/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--providers) · [PG Soft](https://aggameapi.com/en/providers/pgsoft/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--pgsoft) · [Pragmatic](https://aggameapi.com/en/providers/pragmatic/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--pragmatic)
 
 > **10 Years. 1 API. 1,400+ Games. More Control.**
 >
 > Flexible API solutions built for slot platforms worldwide.
 
-AG GAME is a B2B iGaming content aggregator. Online casino platforms use one Slots API to discover games from 13 providers, launch player sessions and connect a [single wallet (seamless wallet) or transfer wallet](https://aggameapi.com/en/insights/wallet-models-for-slots-api/).
+AG GAME is a B2B iGaming content aggregator. Online casino platforms use one Slots API to discover games from 13 providers, launch player sessions and connect a [single wallet (seamless wallet) or transfer wallet](https://aggameapi.com/en/insights/wallet-models-for-slots-api/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--wallet-models-for-slots-api).
 
 The [2026-12-15 catalog](docs/game-catalog.md) lists **1,459 entries**. The [coverage table](docs/global-coverage.md) lists **165 region and currency combinations** across **159 currency codes**. Confirm game versions, wallets, markets and merchant activation during onboarding.
 
-- **Plan a rollout.** [Browse the games](https://aggameapi.com/en/game-catalog/) and use the [integration process](https://aggameapi.com/en/integration-process/) to scope your first launch.
+- **Plan a rollout.** [Browse the games](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--game-catalog-2) and use the [integration process](https://aggameapi.com/en/integration-process/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--integration-process) to scope your first launch.
 - **Test a wallet callback.** [Run the local examples](examples/README.md) to list providers in PHP, Node.js, Java or Python. Replay a settlement in Postman and check that the balance changes only once.
 - **Plan free integration testing.** [Check what testing covers](docs/faq.md#free-testing) and confirm access and request limits with the project team.
-- **Find an answer.** [Integration FAQ](docs/faq.md) · [V5.0.0 reference](https://aggameapi.com/en/api-docs/) · [中文指南](README.zh-CN.md)
+- **Find an answer.** [Integration FAQ](docs/faq.md) · [V5.0.0 reference](https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--api-docs) · [中文指南](README.zh-CN.md)
 
 > Public guide baseline: AG GAME Slots API V5.0.0
 >
@@ -127,10 +129,10 @@ See [Security policy](SECURITY.md) before reporting a possible exposure.
 
 ## Official resources
 
-- [AG GAME official website](https://aggameapi.com/)
-- [AG GAME Slots API documentation](https://aggameapi.com/en/api-docs/)
-- [Slots API overview](https://aggameapi.com/en/slots-api/)
-- [Supported countries and regions](https://aggameapi.com/en/supported-countries/)
+- [AG GAME official website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--home-2)
+- [AG GAME Slots API documentation](https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--api-docs-2)
+- [Slots API overview](https://aggameapi.com/en/slots-api/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--slots-api)
+- [Supported countries and regions](https://aggameapi.com/en/supported-countries/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=readme--supported-countries)
 - [Chinese guide](README.zh-CN.md)
 
 During onboarding, AG GAME and the platform team map the required providers, titles, currencies, languages, wallet mode, and regions into a confirmed delivery plan and technical test scope.

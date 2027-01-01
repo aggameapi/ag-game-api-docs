@@ -2,9 +2,9 @@
 
 The AG GAME Slots API supports the following 165 region and currency combinations, spanning 159 distinct currency codes. This coverage helps platform teams plan content, wallet, currency, language, access, and technical-validation requirements for a multi-region project.
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-global-coverage--home)
 
-Check the [online region and currency directory](https://aggameapi.com/en/supported-countries/) for the full code before confirming merchant activation. A currency alone can match multiple regions. Verify local permissions and content rights separately for each deployment.
+Check the [online region and currency directory](https://aggameapi.com/en/supported-countries/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-global-coverage--supported-countries) for the full code before confirming merchant activation. A currency alone can match multiple regions. Verify local permissions and content rights separately for each deployment.
 
 Last reviewed: 2026-12-28
 
@@ -197,4 +197,4 @@ For every region, project onboarding maps the selected game content, versions, c
 
 AG GAME uses a globally distributed access design to shorten cross-region paths for projects serving different parts of the world. Project testing measures regional routing, network quality, traffic, and client connectivity, then validates the selected low-latency access path.
 
-For project context, visit the [official AG GAME website](https://aggameapi.com/) and review the [business overview](business-overview.md).
+For project context, visit the [official AG GAME website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-global-coverage--home-2) and review the [business overview](business-overview.md).

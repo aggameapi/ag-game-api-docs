@@ -6,7 +6,7 @@
     "description": "Local exercise only. Use synthetic data on loopback. The mock uses its own transport status codes and simplified directory format. See the V5.0.0 reference for public integration details."
   },
   "externalDocs": {
-    "url": "https://aggameapi.com/en/api-docs/"
+    "url": "https://aggameapi.com/en/api-docs/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=examples-openapi--api-docs"
   },
   "servers": [
     {

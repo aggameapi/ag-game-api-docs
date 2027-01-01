@@ -4,7 +4,9 @@
 
 This page maps **1,459 named catalog entries** across all 13 game providers in the AG GAME Slots API portfolio. Each game is grouped under its provider and includes the available English and Chinese names.
 
-**Official website:** [https://aggameapi.com/](https://aggameapi.com/)
+**Official website:** [https://aggameapi.com/](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--home)
+
+[Browse games](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--browse) · [Explore providers](https://aggameapi.com/en/providers/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--providers)
 
 > Portfolio: 1,400+ slot games
 >
@@ -1575,5 +1577,5 @@ Last reviewed: 2026-12-17
 - [Game provider directory](game-providers.md)
 - [Public API surface](api-surface.md)
 - [AG GAME business and solutions overview](business-overview.md)
-- [AG GAME official website](https://aggameapi.com/)
-- [Official game catalog](https://aggameapi.com/en/game-catalog/)
+- [AG GAME official website](https://aggameapi.com/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--home-2)
+- [Official game catalog](https://aggameapi.com/en/game-catalog/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-game-catalog--game-catalog)

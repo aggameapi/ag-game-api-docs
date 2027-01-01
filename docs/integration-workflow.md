@@ -2,7 +2,7 @@
 
 A reliable integration is easiest to manage as a sequence of scope and evidence gates. Each stage should produce a reviewable output before the next stage adds more configuration or operational risk.
 
-Use the [official integration process](https://aggameapi.com/en/integration-process/) to plan the rollout with AG GAME. Use the steps below to assign owners and record test results.
+Use the [official integration process](https://aggameapi.com/en/integration-process/?utm_source=github&utm_medium=referral&utm_campaign=ag-game-api-docs&utm_content=docs-integration-workflow--integration-process) to plan the rollout with AG GAME. Use the steps below to assign owners and record test results.
 
 For [free testing](faq.md#free-testing), confirm project access and request limits before connecting to the test environment. Production access requires separate approval.
 
